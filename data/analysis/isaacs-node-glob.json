@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "908e6169a79870d8694124f197f5aa052c6cfe2a",
-  "analyzedCommitDate": "2026-11-12T11:54:22.000Z",
+  "analyzedCommit": "d36d81e82186f99feff62f00d26721bc5f24e375",
+  "analyzedCommitDate": "2026-11-30T17:06:06.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -9,66 +9,66 @@
         "samples": []
       },
       "generic": {
-        "count": 89,
+        "count": 107,
         "samples": [
           {
             "file": "src/glob.ts",
-            "line": 381,
+            "line": 380,
             "column": 29,
             "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
-            "file": "src/ignore.ts",
-            "line": 50,
-            "column": 14,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
-            "file": "src/pattern.ts",
-            "line": 28,
-            "column": 28,
-            "message": "Array type using 'MMPattern[]' is forbidden. Use 'Array<MMPattern>' instead."
+            "file": "src/index.ts",
+            "line": 42,
+            "column": 4,
+            "message": "Array type using 'Path[]' is forbidden. Use 'Array<Path>' instead."
           },
           {
             "file": "src/processor.ts",
-            "line": 114,
-            "column": 14,
-            "message": "Array type using 'Pattern[]' is forbidden. Use 'Array<Pattern>' instead."
+            "line": 101,
+            "column": 10,
+            "message": "Array type using 'Path[]' is forbidden. Use 'Array<Path>' instead."
+          },
+          {
+            "file": "src/processor.ts",
+            "line": 373,
+            "column": 12,
+            "message": "Array type using 'boolean[]' is forbidden. Use 'Array<boolean>' instead."
           },
           {
             "file": "src/walker.ts",
-            "line": 100,
-            "column": 14,
+            "line": 175,
+            "column": 13,
+            "message": "Array type using 'boolean[]' is forbidden. Use 'Array<boolean>' instead."
+          },
+          {
+            "file": "src/walker.ts",
+            "line": 692,
+            "column": 15,
+            "message": "Array type using 'Pattern[]' is forbidden. Use 'Array<Pattern>' instead."
+          },
+          {
+            "file": "test/bash-results.ts",
+            "line": 2,
+            "column": 45,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+          },
+          {
+            "file": "test/ignore.ts",
+            "line": 396,
+            "column": 15,
             "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
-            "file": "src/walker.ts",
-            "line": 447,
-            "column": 25,
-            "message": "Array type using 'Pattern[]' is forbidden. Use 'Array<Pattern>' instead."
-          },
-          {
-            "file": "test/bash-comparison.ts",
-            "line": 19,
-            "column": 26,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
-            "file": "test/cwd-noent.ts",
-            "line": 75,
-            "column": 12,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
             "file": "test/native-fs-glob.ts",
-            "line": 39,
-            "column": 19,
+            "line": 47,
+            "column": 56,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "test/stream.ts",
-            "line": 267,
-            "column": 16,
+            "file": "test/signal.ts",
+            "line": 173,
+            "column": 23,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           }
         ]
@@ -76,25 +76,25 @@
     },
     "consistent-generic-constructors": {
       "constructor": {
+        "count": 0,
+        "samples": []
+      },
+      "type-annotation": {
         "count": 2,
         "samples": [
           {
-            "file": "src/processor.ts",
-            "line": 60,
-            "column": 8,
-            "message": "The generic type arguments should be specified as part of the constructor type arguments."
+            "file": "test/custom-ignore.ts",
+            "line": 59,
+            "column": 24,
+            "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "src/processor.ts",
-            "line": 75,
-            "column": 8,
-            "message": "The generic type arguments should be specified as part of the constructor type arguments."
+            "file": "test/iterate.ts",
+            "line": 239,
+            "column": 25,
+            "message": "The generic type arguments should be specified as part of the type annotation."
           }
         ]
-      },
-      "type-annotation": {
-        "count": 0,
-        "samples": []
       }
     },
     "consistent-indexed-object-style": {
@@ -103,30 +103,36 @@
         "samples": [
           {
             "file": "test/00-setup.ts",
-            "line": 109,
+            "line": 101,
             "column": 23,
             "message": "A record is preferred over an index signature."
           },
           {
             "file": "test/bash-results.ts",
-            "line": 8,
+            "line": 2,
             "column": 29,
             "message": "A record is preferred over an index signature."
           }
         ]
       },
       "index-signature": {
-        "count": 2,
+        "count": 3,
         "samples": [
           {
-            "file": "test/signal.ts",
-            "line": 97,
+            "file": "test/iterate.ts",
+            "line": 166,
             "column": 27,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "test/stream.ts",
-            "line": 261,
+            "file": "test/iterate.ts",
+            "line": 183,
+            "column": 16,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "test/signal.ts",
+            "line": 106,
             "column": 27,
             "message": "An index signature is preferred over a record."
           }
@@ -135,15 +141,22 @@
     },
     "consistent-type-definitions": {
       "interface": {
-        "count": 0,
-        "samples": []
+        "count": 1,
+        "samples": [
+          {
+            "file": "src/walker.ts",
+            "line": 114,
+            "column": 1,
+            "message": "Use `interface` instead of `type`."
+          }
+        ]
       },
       "type": {
         "count": 3,
         "samples": [
           {
             "file": "src/glob.ts",
-            "line": 43,
+            "line": 42,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
@@ -164,36 +177,30 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 4,
+        "count": 3,
         "samples": [
           {
             "file": "test/memfs.ts",
-            "line": 13,
+            "line": 10,
             "column": 39,
             "message": "`import()` type annotations are forbidden."
           },
           {
             "file": "test/memfs.ts",
-            "line": 30,
-            "column": 24,
+            "line": 11,
+            "column": 49,
             "message": "`import()` type annotations are forbidden."
           },
           {
             "file": "test/platform.ts",
-            "line": 37,
+            "line": 40,
             "column": 16,
-            "message": "`import()` type annotations are forbidden."
-          },
-          {
-            "file": "test/realpath.ts",
-            "line": 70,
-            "column": 14,
             "message": "`import()` type annotations are forbidden."
           }
         ]
       },
       "no-type-imports": {
-        "count": 33,
+        "count": 30,
         "samples": [
           {
             "file": "src/glob.ts",
@@ -214,14 +221,14 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "src/pattern.ts",
-            "line": 3,
+            "file": "src/processor.ts",
+            "line": 4,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "src/processor.ts",
-            "line": 6,
+            "file": "src/walker.ts",
+            "line": 7,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -233,13 +240,13 @@
           },
           {
             "file": "test/custom-ignore.ts",
-            "line": 2,
+            "line": 6,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "test/memfs.ts",
-            "line": 13,
+            "line": 10,
             "column": 39,
             "message": "`import()` type annotations are forbidden."
           },
@@ -264,14 +271,14 @@
         "samples": [
           {
             "file": "test/00-setup.ts",
-            "line": 167,
+            "line": 149,
             "column": 3,
             "message": "Expected a function expression."
           }
         ]
       },
       "declaration": {
-        "count": 53,
+        "count": 57,
         "samples": [
           {
             "file": "bench-docker/stage.mjs",
@@ -287,50 +294,50 @@
           },
           {
             "file": "src/walker.ts",
-            "line": 81,
+            "line": 76,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "test/00-setup.ts",
-            "line": 186,
+            "file": "test/custom-fs.ts",
+            "line": 8,
             "column": 9,
             "message": "Expected a function declaration."
           },
           {
-            "file": "test/custom-ignore.ts",
-            "line": 10,
-            "column": 7,
-            "message": "Expected a function declaration."
-          },
-          {
             "file": "test/ignore-root.ts",
-            "line": 92,
-            "column": 11,
+            "line": 51,
+            "column": 9,
             "message": "Expected a function declaration."
           },
           {
-            "file": "test/mark.ts",
-            "line": 9,
+            "file": "test/iterate.ts",
+            "line": 238,
+            "column": 9,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "test/match-base.ts",
+            "line": 8,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "test/native-fs-glob.ts",
-            "line": 33,
+            "file": "test/no-duplicates.ts",
+            "line": 27,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "test/root.ts",
-            "line": 6,
+            "line": 5,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "test/stream.ts",
-            "line": 261,
-            "column": 9,
+            "file": "test/signal.ts",
+            "line": 164,
+            "column": 11,
             "message": "Expected a function declaration."
           }
         ]
@@ -352,7 +359,7 @@
           },
           {
             "file": "test/bash-results.ts",
-            "line": 8,
+            "line": 2,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           }
@@ -361,18 +368,11 @@
     },
     "indent": {
       "2-space": {
-        "count": 1,
-        "samples": [
-          {
-            "file": "tap-snapshots/test/bin.ts.test.cjs",
-            "line": 27,
-            "column": 1,
-            "message": "Expected 2-space indentation, but file uses 29-space indentation."
-          }
-        ]
+        "count": 0,
+        "samples": []
       },
       "4-space": {
-        "count": 56,
+        "count": 57,
         "samples": [
           {
             "file": "bench-docker/stage.mjs",
@@ -387,44 +387,44 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "tap-snapshots/test/bin.ts.test.cjs",
-            "line": 10,
+            "file": "test/00-setup.ts",
+            "line": 19,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/bash-results.ts",
-            "line": 5,
+            "file": "test/custom-ignore.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/dot-relative.ts",
-            "line": 13,
+            "file": "test/follow.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/ignore.ts",
-            "line": 13,
+            "file": "test/iterate.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
             "file": "test/max-depth.ts",
-            "line": 6,
+            "line": 7,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/pattern.ts",
-            "line": 9,
+            "file": "test/oom.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/signal.ts",
-            "line": 6,
+            "file": "test/root.ts",
+            "line": 7,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -437,7 +437,7 @@
         ]
       },
       "tab": {
-        "count": 56,
+        "count": 57,
         "samples": [
           {
             "file": "bench-docker/stage.mjs",
@@ -452,44 +452,44 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "tap-snapshots/test/bin.ts.test.cjs",
-            "line": 10,
+            "file": "test/00-setup.ts",
+            "line": 19,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/bash-results.ts",
-            "line": 5,
+            "file": "test/custom-ignore.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/dot-relative.ts",
-            "line": 13,
+            "file": "test/follow.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/ignore.ts",
-            "line": 13,
+            "file": "test/iterate.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
             "file": "test/max-depth.ts",
-            "line": 6,
+            "line": 7,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/pattern.ts",
-            "line": 9,
+            "file": "test/oom.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/signal.ts",
-            "line": 6,
+            "file": "test/root.ts",
+            "line": 7,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -504,7 +504,7 @@
     },
     "quotes": {
       "double": {
-        "count": 1989,
+        "count": 2111,
         "samples": [
           {
             "file": "bench-docker/stage.mjs",
@@ -514,117 +514,63 @@
           },
           {
             "file": "test/00-setup.ts",
-            "line": 13,
-            "column": 24,
+            "line": 44,
+            "column": 48,
             "message": "Strings must use doublequote."
           },
           {
             "file": "test/bash-results.ts",
-            "line": 95,
+            "line": 112,
             "column": 5,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "test/cwd-test.ts",
-            "line": 3,
-            "column": 31,
+            "file": "test/dot-relative.ts",
+            "line": 60,
+            "column": 19,
             "message": "Strings must use doublequote."
           },
           {
             "file": "test/ignore.ts",
-            "line": 29,
-            "column": 44,
+            "line": 35,
+            "column": 6,
             "message": "Strings must use doublequote."
           },
           {
             "file": "test/ignore.ts",
-            "line": 228,
+            "line": 253,
             "column": 7,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "test/mark.ts",
-            "line": 48,
-            "column": 5,
+            "file": "test/iterate.ts",
+            "line": 158,
+            "column": 6,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "test/normalize.ts",
-            "line": 1,
-            "column": 15,
+            "file": "test/memfs.ts",
+            "line": 6,
+            "column": 24,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "test/root.ts",
-            "line": 36,
+            "file": "test/platform.ts",
+            "line": 72,
             "column": 37,
             "message": "Strings must use doublequote."
           },
           {
             "file": "test/windows-paths-no-escape.ts",
-            "line": 52,
+            "line": 55,
             "column": 32,
             "message": "Strings must use doublequote."
           }
         ]
       },
       "single": {
-        "count": 13,
+        "count": 1,
         "samples": [
-          {
-            "file": "tap-snapshots/test/bin.ts.test.cjs",
-            "line": 8,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/bin.ts.test.cjs",
-            "line": 192,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/pattern.ts.test.cjs",
-            "line": 8,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/pattern.ts.test.cjs",
-            "line": 12,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/pattern.ts.test.cjs",
-            "line": 16,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/root.ts.test.cjs",
-            "line": 22,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/root.ts.test.cjs",
-            "line": 36,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/root.ts.test.cjs",
-            "line": 50,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tap-snapshots/test/root.ts.test.cjs",
-            "line": 78,
-            "column": 9,
-            "message": "Strings must use singlequote."
-          },
           {
             "file": "test/has-magic.ts",
             "line": 18,
@@ -684,7 +630,7 @@
     },
     "semi": {
       "always": {
-        "count": 1973,
+        "count": 2198,
         "samples": [
           {
             "file": "bench-docker/stage.mjs",
@@ -693,56 +639,56 @@
             "message": "Missing semicolon."
           },
           {
-            "file": "src/glob.ts",
-            "line": 614,
-            "column": 16,
+            "file": "src/ignore.ts",
+            "line": 65,
+            "column": 23,
             "message": "Missing semicolon."
           },
           {
             "file": "src/processor.ts",
-            "line": 80,
-            "column": 40,
+            "line": 261,
+            "column": 28,
             "message": "Missing semicolon."
           },
           {
             "file": "src/walker.ts",
-            "line": 422,
-            "column": 18,
+            "line": 548,
+            "column": 17,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/custom-ignore.ts",
-            "line": 39,
-            "column": 63,
+            "file": "test/custom-fs.ts",
+            "line": 5,
+            "column": 33,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/ignore-root.ts",
-            "line": 29,
-            "column": 3,
+            "file": "test/ignore-brace-expand-max.ts",
+            "line": 26,
+            "column": 5,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/match-base.ts",
-            "line": 53,
-            "column": 10,
+            "file": "test/iterate.ts",
+            "line": 183,
+            "column": 43,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/platform.ts",
-            "line": 1,
-            "column": 31,
+            "file": "test/memfs.ts",
+            "line": 6,
+            "column": 71,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/stat.ts",
-            "line": 21,
-            "column": 38,
+            "file": "test/realpath.ts",
+            "line": 78,
+            "column": 51,
             "message": "Missing semicolon."
           },
           {
             "file": "test/windows-paths-no-escape.ts",
-            "line": 52,
+            "line": 55,
             "column": 61,
             "message": "Missing semicolon."
           }

@@ -1,11 +1,11 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "c56cb76d76284e9307b69b1efe53594eee56947b",
-  "analyzedCommitDate": "2026-11-12T10:40:37.000Z",
+  "analyzedCommit": "0c5bcfc7598f6cce7b36999f44c9533ef70385e3",
+  "analyzedCommitDate": "2026-11-20T08:15:23.000Z",
   "checks": {
     "array-type": {
       "array": {
-        "count": 3,
+        "count": 7,
         "samples": [
           {
             "file": "src/packages/dom/index.ts",
@@ -24,11 +24,35 @@
             "line": 196,
             "column": 20,
             "message": "Array type using 'Array<any>' is forbidden. Use 'any[]' instead."
+          },
+          {
+            "file": "src/packages/tour/tour.test.ts",
+            "line": 989,
+            "column": 19,
+            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
+          },
+          {
+            "file": "src/packages/tour/tour.test.ts",
+            "line": 1047,
+            "column": 19,
+            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
+          },
+          {
+            "file": "src/packages/tour/tour.test.ts",
+            "line": 1062,
+            "column": 19,
+            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
+          },
+          {
+            "file": "src/packages/tour/tour.ts",
+            "line": 43,
+            "column": 27,
+            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
           }
         ]
       },
       "generic": {
-        "count": 55,
+        "count": 59,
         "samples": [
           {
             "file": "src/i18n/language.ts",
@@ -44,43 +68,43 @@
           },
           {
             "file": "src/packages/dom/index.test.ts",
-            "line": 1853,
-            "column": 16,
-            "message": "Array type using 'readonly string[]' is forbidden. Use 'ReadonlyArray<string>' instead."
+            "line": 1854,
+            "column": 15,
+            "message": "Array type using 'readonly (string | number)[][]' is forbidden. Use 'ReadonlyArray<(string | number)[]>' instead."
           },
           {
-            "file": "src/packages/dom/index.ts",
-            "line": 448,
-            "column": 41,
-            "message": "Array type using 'readonly ChildDom[]' is forbidden. Use 'ReadonlyArray<ChildDom>' instead."
+            "file": "src/packages/hint/hint.ts",
+            "line": 24,
+            "column": 19,
+            "message": "Array type using 'HintItem[]' is forbidden. Use 'Array<HintItem>' instead."
           },
           {
-            "file": "src/packages/tooltip/tooltip.ts",
-            "line": 316,
-            "column": 23,
+            "file": "src/packages/tooltip/tooltipPosition.test.ts",
+            "line": 3,
+            "column": 27,
             "message": "Array type using 'TooltipPosition[]' is forbidden. Use 'Array<TooltipPosition>' instead."
-          },
-          {
-            "file": "src/packages/tour/components/DisableInteraction.ts",
-            "line": 10,
-            "column": 10,
-            "message": "Array type using 'TourStep[]' is forbidden. Use 'Array<TourStep>' instead."
           },
           {
             "file": "src/packages/tour/components/TourTooltip.ts",
-            "line": 234,
+            "line": 56,
             "column": 10,
             "message": "Array type using 'TourStep[]' is forbidden. Use 'Array<TourStep>' instead."
           },
           {
-            "file": "src/packages/tour/option.ts",
-            "line": 62,
-            "column": 23,
-            "message": "Array type using 'TooltipPosition[]' is forbidden. Use 'Array<TooltipPosition>' instead."
+            "file": "src/packages/tour/exitDuringStepChange.test.ts",
+            "line": 10,
+            "column": 15,
+            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
+          },
+          {
+            "file": "src/packages/tour/steps.test.ts",
+            "line": 280,
+            "column": 20,
+            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
             "file": "src/packages/tour/tour.ts",
-            "line": 31,
+            "line": 34,
             "column": 19,
             "message": "Array type using 'TourStep[]' is forbidden. Use 'Array<TourStep>' instead."
           },
@@ -118,8 +142,15 @@
         ]
       },
       "type-annotation": {
-        "count": 0,
-        "samples": []
+        "count": 1,
+        "samples": [
+          {
+            "file": "src/packages/tour/tour.ts",
+            "line": 57,
+            "column": 45,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          }
+        ]
       }
     },
     "consistent-indexed-object-style": {
@@ -190,7 +221,7 @@
     },
     "consistent-type-definitions": {
       "interface": {
-        "count": 17,
+        "count": 18,
         "samples": [
           {
             "file": "src/i18n/language.ts",
@@ -211,14 +242,14 @@
             "message": "Use `interface` instead of `type`."
           },
           {
-            "file": "src/packages/hint/components/HintsRoot.ts",
-            "line": 11,
-            "column": 8,
+            "file": "src/packages/hint/hint.test.ts",
+            "line": 88,
+            "column": 3,
             "message": "Use `interface` instead of `type`."
           },
           {
-            "file": "src/packages/hint/hintItem.ts",
-            "line": 24,
+            "file": "src/packages/tooltip/tooltip.ts",
+            "line": 305,
             "column": 8,
             "message": "Use `interface` instead of `type`."
           },
@@ -229,8 +260,8 @@
             "message": "Use `interface` instead of `type`."
           },
           {
-            "file": "src/packages/tour/components/FloatingElement.ts",
-            "line": 6,
+            "file": "src/packages/tour/components/DisableInteraction.ts",
+            "line": 8,
             "column": 8,
             "message": "Use `interface` instead of `type`."
           },
@@ -310,7 +341,7 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 64,
+        "count": 66,
         "samples": [
           {
             "file": "src/i18n/language.test.ts",
@@ -331,22 +362,22 @@
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
-            "file": "src/packages/hint/hintItem.ts",
-            "line": 11,
+            "file": "src/packages/hint/option.ts",
+            "line": 1,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
             "file": "src/packages/tooltip/tooltip.ts",
-            "line": 1,
+            "line": 3,
             "column": 1,
-            "message": "Imports Offset are only used as type."
+            "message": "Imports ChildDom and State are only used as type."
           },
           {
-            "file": "src/packages/tour/components/DisableInteraction.ts",
-            "line": 4,
+            "file": "src/packages/tour/components/FloatingElement.ts",
+            "line": 1,
             "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
+            "message": "Imports State are only used as type."
           },
           {
             "file": "src/packages/tour/components/TourTooltip.ts",
@@ -375,12 +406,24 @@
         ]
       },
       "no-type-imports": {
-        "count": 1,
+        "count": 3,
         "samples": [
+          {
+            "file": "src/packages/tour/callback.ts",
+            "line": 1,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
           {
             "file": "src/packages/tour/components/TourTooltip.ts",
             "line": 1,
             "column": 19,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "src/packages/tour/tour.test.ts",
+            "line": 20,
+            "column": 1,
             "message": "Use an `import` instead of an `import type`."
           }
         ]
@@ -453,7 +496,7 @@
         ]
       },
       "declaration": {
-        "count": 147,
+        "count": 160,
         "samples": [
           {
             "file": "example/bootstrap/v3/js/jqBootstrapValidation.js",
@@ -463,50 +506,50 @@
           },
           {
             "file": "example/bootstrap/v3/vendor/bootstrap/js/bootstrap.js",
-            "line": 2075,
+            "line": 2231,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "example/bootstrap/v3/vendor/jquery/jquery.js",
-            "line": 4222,
-            "column": 4,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/packages/dom/index.test.ts",
-            "line": 1497,
-            "column": 13,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/packages/dom/index.test.ts",
-            "line": 2347,
-            "column": 13,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/packages/dom/index.ts",
-            "line": 466,
+            "line": 5784,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/packages/hint/position.ts",
-            "line": 9,
-            "column": 14,
+            "file": "src/packages/dom/index.test.ts",
+            "line": 1947,
+            "column": 13,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "src/packages/dom/index.test.ts",
+            "line": 2520,
+            "column": 13,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "src/packages/hint/components/HintIcon.ts",
+            "line": 42,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "src/packages/tour/components/OverlayLayer.test.ts",
+            "line": 4,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "src/packages/tour/components/TourTooltip.ts",
-            "line": 130,
+            "line": 367,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/packages/tour/start.ts",
-            "line": 10,
-            "column": 14,
+            "file": "src/packages/tour/theme.test.ts",
+            "line": 9,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
@@ -548,7 +591,7 @@
           },
           {
             "file": "src/index.ts",
-            "line": 93,
+            "line": 94,
             "column": 8,
             "message": "Prefer named exports"
           },
@@ -631,7 +674,7 @@
           },
           {
             "file": "src/packages/tour/tour.ts",
-            "line": 30,
+            "line": 33,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -681,7 +724,7 @@
         ]
       },
       "4-space": {
-        "count": 125,
+        "count": 128,
         "samples": [
           {
             "file": "babel.config.js",
@@ -690,14 +733,14 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "src/i18n/fa_IR.ts",
+            "file": "src/i18n/es_ES.ts",
             "line": 2,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "src/option.ts",
-            "line": 6,
+            "file": "src/option.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -720,8 +763,8 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "src/packages/tour/progressbar.cy.ts",
-            "line": 2,
+            "file": "src/packages/tour/position.ts",
+            "line": 9,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -746,7 +789,7 @@
         ]
       },
       "tab": {
-        "count": 128,
+        "count": 131,
         "samples": [
           {
             "file": "babel.config.js",
@@ -755,7 +798,7 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/i18n/de_DE.ts",
+            "file": "src/i18n/ar_SA.ts",
             "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
@@ -773,26 +816,26 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/packages/tooltip/tooltipContent.ts",
-            "line": 7,
+            "file": "src/packages/tooltip/tooltipPosition.test.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/packages/tour/dontShowAgain.ts",
-            "line": 11,
+            "file": "src/packages/tour/dontShowAgain.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/packages/tour/position.ts",
-            "line": 9,
+            "file": "src/packages/tour/position.cy.ts",
+            "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/util/DOMEvent.ts",
-            "line": 11,
+            "file": "src/packages/tour/tour.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -813,7 +856,7 @@
     },
     "quotes": {
       "double": {
-        "count": 854,
+        "count": 856,
         "samples": [
           {
             "file": "example/bootstrap/v3/gulpfile.js",
@@ -835,50 +878,50 @@
           },
           {
             "file": "example/bootstrap/v3/vendor/bootstrap/js/bootstrap.js",
-            "line": 692,
-            "column": 13,
+            "line": 697,
+            "column": 32,
             "message": "Strings must use doublequote."
           },
           {
             "file": "example/bootstrap/v3/vendor/bootstrap/js/bootstrap.js",
-            "line": 1108,
-            "column": 49,
+            "line": 1109,
+            "column": 19,
             "message": "Strings must use doublequote."
           },
           {
             "file": "example/bootstrap/v3/vendor/bootstrap/js/bootstrap.js",
-            "line": 1491,
+            "line": 1494,
             "column": 31,
             "message": "Strings must use doublequote."
           },
           {
             "file": "example/bootstrap/v3/vendor/bootstrap/js/bootstrap.js",
-            "line": 2005,
-            "column": 18,
+            "line": 2006,
+            "column": 19,
             "message": "Strings must use doublequote."
           },
           {
             "file": "example/dynamic-start/resources/step.js",
-            "line": 26,
-            "column": 28,
+            "line": 30,
+            "column": 25,
             "message": "Strings must use doublequote."
           },
           {
             "file": "rollup.config.js",
-            "line": 4,
-            "column": 22,
+            "line": 6,
+            "column": 21,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/packages/tour/tour.test.ts",
-            "line": 611,
-            "column": 8,
+            "line": 1171,
+            "column": 33,
             "message": "Strings must use doublequote."
           }
         ]
       },
       "single": {
-        "count": 4771,
+        "count": 5024,
         "samples": [
           {
             "file": "babel.config.js",
@@ -888,50 +931,50 @@
           },
           {
             "file": "example/bootstrap/v3/vendor/jquery/jquery.js",
-            "line": 1265,
-            "column": 32,
+            "line": 1249,
+            "column": 31,
             "message": "Strings must use singlequote."
           },
           {
             "file": "example/bootstrap/v3/vendor/jquery/jquery.js",
-            "line": 6849,
-            "column": 50,
+            "line": 6931,
+            "column": 51,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/i18n/ar_SA.ts",
+            "file": "src/i18n/ja_JP.ts",
             "line": 6,
             "column": 11,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/packages/dom/index.test.ts",
-            "line": 543,
-            "column": 15,
+            "line": 670,
+            "column": 64,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/packages/dom/index.test.ts",
-            "line": 2440,
-            "column": 31,
+            "file": "src/packages/hint/components/HintsRoot.ts",
+            "line": 71,
+            "column": 44,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/packages/tour/classNames.ts",
-            "line": 6,
-            "column": 37,
+            "file": "src/packages/tour/components/TourRoot.ts",
+            "line": 158,
+            "column": 23,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/packages/tour/onKeyDown.test.ts",
-            "line": 45,
-            "column": 46,
+            "file": "src/packages/tour/option.ts",
+            "line": 114,
+            "column": 7,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/packages/tour/tour.test.ts",
-            "line": 44,
-            "column": 10,
+            "line": 483,
+            "column": 61,
             "message": "Strings must use singlequote."
           },
           {
@@ -1058,60 +1101,60 @@
         ]
       },
       "never": {
-        "count": 7851,
+        "count": 8351,
         "samples": [
           {
-            "file": "cypress.config.ts",
-            "line": 1,
-            "column": 39,
+            "file": "bin/serve-static.js",
+            "line": 13,
+            "column": 29,
             "message": "Extra semicolon."
           },
           {
             "file": "example/bootstrap/v3/vendor/jquery/jquery.js",
-            "line": 2472,
-            "column": 21,
+            "line": 2644,
+            "column": 3,
             "message": "Extra semicolon."
           },
           {
             "file": "example/bootstrap/v3/vendor/jquery/jquery.js",
-            "line": 6092,
-            "column": 9,
+            "line": 6511,
+            "column": 2,
             "message": "Extra semicolon."
           },
           {
             "file": "example/bootstrap/v3/vendor/jquery/jquery.js",
-            "line": 9772,
-            "column": 25,
+            "line": 10433,
+            "column": 6,
             "message": "Extra semicolon."
           },
           {
             "file": "src/packages/dom/index.test.ts",
-            "line": 684,
+            "line": 1025,
+            "column": 9,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "src/packages/hint/hint.test.ts",
+            "line": 29,
+            "column": 60,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "src/packages/tour/components/TourTooltip.ts",
+            "line": 21,
             "column": 23,
             "message": "Extra semicolon."
           },
           {
-            "file": "src/packages/dom/index.ts",
-            "line": 51,
-            "column": 44,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "src/packages/tooltip/tooltipPosition.ts",
-            "line": 15,
-            "column": 28,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "src/packages/tour/option.test.ts",
-            "line": 29,
-            "column": 70,
+            "file": "src/packages/tour/refresh.test.ts",
+            "line": 120,
+            "column": 5,
             "message": "Extra semicolon."
           },
           {
             "file": "src/packages/tour/tour.test.ts",
-            "line": 336,
-            "column": 29,
+            "line": 799,
+            "column": 37,
             "message": "Extra semicolon."
           },
           {

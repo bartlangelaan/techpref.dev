@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "0c2c0b02b7726a7a59ac344b5f7a68608cc2ec44",
-  "analyzedCommitDate": "2026-11-11T17:53:34.000Z",
+  "analyzedCommit": "f1d906d89da2f9627d144df67c9879825b493ffd",
+  "analyzedCommitDate": "2026-12-07T06:30:10.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -34,7 +34,7 @@
         ]
       },
       "generic": {
-        "count": 374,
+        "count": 376,
         "samples": [
           {
             "file": "packages/slate-dom/src/custom-types.ts",
@@ -44,9 +44,9 @@
           },
           {
             "file": "packages/slate-hyperscript/src/creators.ts",
-            "line": 136,
-            "column": 4,
-            "message": "Array type using 'Descendant[]' is forbidden. Use 'Array<Descendant>' instead."
+            "line": 147,
+            "column": 13,
+            "message": "Array type using 'any[]' is forbidden. Use 'Array<any>' instead."
           },
           {
             "file": "packages/slate-react/src/components/slate.tsx",
@@ -56,15 +56,15 @@
           },
           {
             "file": "packages/slate-react/test/decorations.spec.tsx",
-            "line": 53,
-            "column": 33,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+            "line": 55,
+            "column": 47,
+            "message": "Array type using 'HTMLElement[]' is forbidden. Use 'Array<HTMLElement>' instead."
           },
           {
             "file": "packages/slate-react/test/sibling-text-rerenders.spec.tsx",
-            "line": 7,
-            "column": 17,
-            "message": "Array type using 'object[]' is forbidden. Use 'Array<object>' instead."
+            "line": 12,
+            "column": 19,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "packages/slate/src/interfaces/text.ts",
@@ -85,10 +85,10 @@
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "site/examples/ts/input-events.tsx",
-            "line": 64,
-            "column": 42,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+            "file": "site/examples/ts/inlines.tsx",
+            "line": 34,
+            "column": 21,
+            "message": "Array type using 'Descendant[]' is forbidden. Use 'Array<Descendant>' instead."
           },
           {
             "file": "support/types.ts",
@@ -375,7 +375,7 @@
           },
           {
             "file": "packages/slate-react/src/components/editable.tsx",
-            "line": 2508,
+            "line": 2505,
             "column": 8,
             "message": "Use `interface` instead of `type`."
           },
@@ -497,7 +497,7 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 463,
+        "count": 465,
         "samples": [
           {
             "file": "packages/slate-dom/src/custom-types.ts",
@@ -507,9 +507,9 @@
           },
           {
             "file": "packages/slate-react/src/components/leaf.tsx",
-            "line": 9,
+            "line": 14,
             "column": 1,
-            "message": "Imports Element and LeafPosition are only used as type."
+            "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
             "file": "packages/slate-react/test/copy-list-html.spec.tsx",
@@ -518,28 +518,28 @@
             "message": "Imports Descendant, Element, and Range are only used as type."
           },
           {
-            "file": "packages/slate/src/editor/before.ts",
+            "file": "packages/slate/src/editor/after.ts",
             "line": 1,
             "column": 1,
             "message": "Imports EditorInterface are only used as type."
           },
           {
-            "file": "packages/slate/src/editor/point-refs.ts",
-            "line": 1,
+            "file": "packages/slate/src/editor/point-ref.ts",
+            "line": 3,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
-            "file": "packages/slate/src/transforms-node/merge-nodes.ts",
-            "line": 1,
+            "file": "packages/slate/src/transforms-node/lift-nodes.ts",
+            "line": 5,
             "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
+            "message": "Imports Ancestor and NodeEntry are only used as type."
           },
           {
-            "file": "packages/slate/test/interfaces/Editor/disposable-refs.spec.ts",
-            "line": 73,
-            "column": 17,
-            "message": "`import()` type annotations are forbidden."
+            "file": "packages/slate/test/interfaces/CustomTypes/type-guards.ts",
+            "line": 2,
+            "column": 1,
+            "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
             "file": "playwright/integration/examples/paste-html.test.ts",
@@ -549,9 +549,9 @@
           },
           {
             "file": "site/examples/ts/images.tsx",
-            "line": 6,
+            "line": 5,
             "column": 1,
-            "message": "Imports Descendant are only used as type."
+            "message": "Imports PointerEvent are only used as type."
           },
           {
             "file": "support/types.ts",
@@ -694,7 +694,7 @@
         ]
       },
       "declaration": {
-        "count": 2120,
+        "count": 2127,
         "samples": [
           {
             "file": ".yarn/sdks/typescript/lib/tsserver.js",
@@ -703,25 +703,25 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/slate-react/src/utils/move-range.ts",
-            "line": 39,
-            "column": 14,
+            "file": "packages/slate-react/src/utils/text-parent.ts",
+            "line": 3,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/slate/src/transforms-node/wrap-nodes.ts",
-            "line": 64,
+            "line": 54,
             "column": 13,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/slate/test/interfaces/Editor/positions/range/block-reverse.tsx",
+            "file": "packages/slate/test/interfaces/Editor/positions/range/block.tsx",
             "line": 12,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/slate/test/interfaces/Path/isChild/below-grandchild.tsx",
+            "file": "packages/slate/test/interfaces/Path/isChild/equal.tsx",
             "line": 7,
             "column": 14,
             "message": "Expected a function declaration."
@@ -739,14 +739,14 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/slate/test/transforms/wrapNodes/split-inline/whole-inline-at-start.ts",
-            "line": 20,
+            "file": "packages/slate/test/utils/deep-equal/deep-equals-with-array.ts",
+            "line": 16,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
             "file": "site/examples/js/insert-text-noop.jsx",
-            "line": 36,
+            "line": 24,
             "column": 7,
             "message": "Expected a function declaration."
           },
@@ -916,7 +916,7 @@
         ]
       },
       "4-space": {
-        "count": 1644,
+        "count": 1650,
         "samples": [
           {
             "file": ".yarn/sdks/eslint/bin/eslint.js",
@@ -937,13 +937,13 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/slate/test/interfaces/Element/isElementList/empty.tsx",
-            "line": 5,
+            "file": "packages/slate/test/interfaces/Element/isElementList/full-editor.tsx",
+            "line": 4,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/slate/test/interfaces/Path/isChild/before.tsx",
+            "file": "packages/slate/test/interfaces/Path/isChild/below-grandchild.tsx",
             "line": 4,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
@@ -955,19 +955,19 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/slate/test/transforms/delete/voids-false/inline-start.tsx",
+            "file": "packages/slate/test/transforms/delete/voids-false/read-only-inline-after-reverse.tsx",
             "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/slate/test/transforms/move/focus/collapsed-reverse.tsx",
+            "file": "packages/slate/test/transforms/move/focus/distance.tsx",
             "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/slate/test/transforms/wrapNodes/split-inline/nested-following-text-start-backward.ts",
+            "file": "packages/slate/test/transforms/wrapNodes/split-inline/nested-unselected-end.ts",
             "line": 5,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
@@ -981,7 +981,7 @@
         ]
       },
       "tab": {
-        "count": 1644,
+        "count": 1650,
         "samples": [
           {
             "file": ".yarn/sdks/eslint/bin/eslint.js",
@@ -1002,13 +1002,13 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/slate/test/interfaces/Element/isElementList/empty.tsx",
-            "line": 5,
+            "file": "packages/slate/test/interfaces/Element/isElementList/full-editor.tsx",
+            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/slate/test/interfaces/Path/isChild/before.tsx",
+            "file": "packages/slate/test/interfaces/Path/isChild/below-grandchild.tsx",
             "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
@@ -1020,19 +1020,19 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/slate/test/transforms/delete/voids-false/inline-start.tsx",
+            "file": "packages/slate/test/transforms/delete/voids-false/read-only-inline-after-reverse.tsx",
             "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/slate/test/transforms/move/focus/collapsed-reverse.tsx",
+            "file": "packages/slate/test/transforms/move/focus/distance.tsx",
             "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/slate/test/transforms/wrapNodes/split-inline/nested-following-text-start-backward.ts",
+            "file": "packages/slate/test/transforms/wrapNodes/split-inline/nested-unselected-end.ts",
             "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
@@ -1048,7 +1048,7 @@
     },
     "quotes": {
       "double": {
-        "count": 15772,
+        "count": 15845,
         "samples": [
           {
             "file": ".yarn/sdks/eslint/bin/eslint.js",
@@ -1058,50 +1058,50 @@
           },
           {
             "file": "packages/slate-react/src/plugin/with-react.ts",
-            "line": 1,
-            "column": 22,
+            "line": 10,
+            "column": 3,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/slate-react/test/insert-text-data-lines.spec.ts",
-            "line": 126,
-            "column": 53,
+            "line": 170,
+            "column": 15,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/slate/src/utils/get-insertion-point.ts",
-            "line": 50,
-            "column": 37,
+            "file": "packages/slate/src/utils/index.ts",
+            "line": 4,
+            "column": 15,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/slate/test/operations/set_node/remove-omit.tsx",
+            "file": "packages/slate/test/operations/split_node/text.tsx",
             "line": 2,
             "column": 21,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/slate/test/transforms/splitNodes/path/inline-void.tsx",
-            "line": 3,
-            "column": 21,
+            "file": "packages/slate/test/transforms/splitNodes/properties.spec.ts",
+            "line": 35,
+            "column": 11,
             "message": "Strings must use doublequote."
           },
           {
             "file": "playwright/integration/examples/android-format-composition.test.ts",
-            "line": 54,
-            "column": 20,
+            "line": 32,
+            "column": 36,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "playwright/integration/examples/trailing-newline-arrow-up.test.ts",
-            "line": 11,
-            "column": 19,
+            "file": "playwright/integration/examples/tables.test.ts",
+            "line": 84,
+            "column": 31,
             "message": "Strings must use doublequote."
           },
           {
             "file": "site/examples/js/paste-html.jsx",
-            "line": 154,
-            "column": 29,
+            "line": 96,
+            "column": 16,
             "message": "Strings must use doublequote."
           },
           {
@@ -1180,18 +1180,18 @@
     },
     "react-destructuring-assignment": {
       "never": {
-        "count": 115,
+        "count": 116,
         "samples": [
           {
             "file": "packages/slate-react/src/components/editable.tsx",
-            "line": 2580,
+            "line": 2577,
             "column": 35,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
-            "file": "site/components/ExampleLayout.tsx",
-            "line": 26,
-            "column": 17,
+            "file": "packages/slate-react/test/use-slate-selector.spec.tsx",
+            "line": 67,
+            "column": 30,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
@@ -1202,15 +1202,15 @@
           },
           {
             "file": "site/examples/js/iframe.jsx",
-            "line": 94,
-            "column": 16,
+            "line": 80,
+            "column": 20,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
             "file": "site/examples/js/mentions.jsx",
-            "line": 214,
-            "column": 9,
-            "message": "Must never use destructuring props assignment"
+            "line": 198,
+            "column": 14,
+            "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
             "file": "site/examples/js/tables.jsx",
@@ -1226,8 +1226,8 @@
           },
           {
             "file": "site/examples/ts/inlines.tsx",
-            "line": 320,
-            "column": 33,
+            "line": 283,
+            "column": 23,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
@@ -1370,7 +1370,7 @@
     },
     "react-function-component-definition": {
       "function-declaration": {
-        "count": 214,
+        "count": 215,
         "samples": [
           {
             "file": "packages/slate-react/src/components/chunk-tree.tsx",
@@ -1380,8 +1380,8 @@
           },
           {
             "file": "site/components/ExampleLayout.tsx",
-            "line": 26,
-            "column": 17,
+            "line": 22,
+            "column": 14,
             "message": "Function component is not a function declaration"
           },
           {
@@ -1392,14 +1392,14 @@
           },
           {
             "file": "site/examples/js/iframe.jsx",
-            "line": 94,
-            "column": 16,
+            "line": 80,
+            "column": 20,
             "message": "Function component is not a function declaration"
           },
           {
-            "file": "site/examples/js/mentions.jsx",
-            "line": 28,
-            "column": 24,
+            "file": "site/examples/js/markdown-sync.jsx",
+            "line": 178,
+            "column": 14,
             "message": "Function component is not a function declaration"
           },
           {
@@ -1416,8 +1416,8 @@
           },
           {
             "file": "site/examples/ts/inlines.tsx",
-            "line": 270,
-            "column": 30,
+            "line": 82,
+            "column": 24,
             "message": "Function component is not a function declaration"
           },
           {
@@ -1681,7 +1681,7 @@
     },
     "semi": {
       "always": {
-        "count": 24775,
+        "count": 24871,
         "samples": [
           {
             "file": ".yarn/sdks/typescript/lib/tsserver.js",
@@ -1691,50 +1691,50 @@
           },
           {
             "file": "packages/slate-react/src/components/editable.tsx",
-            "line": 2300,
+            "line": 2323,
             "column": 49,
             "message": "Missing semicolon."
           },
           {
             "file": "packages/slate-react/test/editable.spec.tsx",
-            "line": 343,
-            "column": 35,
+            "line": 385,
+            "column": 47,
             "message": "Missing semicolon."
           },
           {
             "file": "packages/slate/src/interfaces/range.ts",
-            "line": 179,
-            "column": 39,
+            "line": 163,
+            "column": 42,
             "message": "Missing semicolon."
           },
           {
-            "file": "packages/slate/test/interfaces/Editor/point/path-start.tsx",
-            "line": 3,
-            "column": 31,
+            "file": "packages/slate/test/interfaces/Editor/path/range.tsx",
+            "line": 16,
+            "column": 2,
             "message": "Missing semicolon."
           },
           {
-            "file": "packages/slate/test/operations/set_selection/remove.tsx",
-            "line": 2,
-            "column": 28,
+            "file": "packages/slate/test/operations/set_node/remove-undefined.tsx",
+            "line": 21,
+            "column": 2,
             "message": "Missing semicolon."
           },
           {
             "file": "packages/slate/test/transforms/moveNodes/voids-true/block.tsx",
-            "line": 3,
-            "column": 31,
+            "line": 18,
+            "column": 2,
             "message": "Missing semicolon."
           },
           {
             "file": "playwright/integration/examples/android-mark-composition.test.ts",
-            "line": 68,
-            "column": 65,
+            "line": 93,
+            "column": 5,
             "message": "Missing semicolon."
           },
           {
             "file": "site/examples/js/embeds.jsx",
-            "line": 39,
-            "column": 34,
+            "line": 27,
+            "column": 2,
             "message": "Missing semicolon."
           },
           {

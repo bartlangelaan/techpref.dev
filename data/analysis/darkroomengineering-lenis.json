@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "bd89165aa6ab64c4ae68242c8d2a5e90b76ff77d",
-  "analyzedCommitDate": "2026-11-13T16:54:10.000Z",
+  "analyzedCommit": "7a8fa4f66bf05f0d5691391b1f642ce196ce5ee2",
+  "analyzedCommitDate": "2026-12-01T15:08:31.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -9,7 +9,7 @@
         "samples": []
       },
       "generic": {
-        "count": 22,
+        "count": 29,
         "samples": [
           {
             "file": "packages/core/src/debounce.ts",
@@ -19,20 +19,14 @@
           },
           {
             "file": "packages/core/src/emitter.ts",
-            "line": 13,
-            "column": 21,
-            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
-          },
-          {
-            "file": "packages/core/src/emitter.ts",
-            "line": 53,
-            "column": 28,
+            "line": 21,
+            "column": 32,
             "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
           },
           {
             "file": "packages/core/src/lenis.ts",
-            "line": 301,
-            "column": 58,
+            "line": 324,
+            "column": 57,
             "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
           },
           {
@@ -42,28 +36,34 @@
             "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
           },
           {
+            "file": "packages/core/test/destroy.test.ts",
+            "line": 10,
+            "column": 18,
+            "message": "Array type using 'Lenis[]' is forbidden. Use 'Array<Lenis>' instead."
+          },
+          {
+            "file": "packages/core/test/reset.test.ts",
+            "line": 50,
+            "column": 17,
+            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
+          },
+          {
             "file": "packages/react/src/store.ts",
             "line": 6,
             "column": 22,
             "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
-            "file": "packages/snap/src/debounce.ts",
-            "line": 1,
-            "column": 47,
-            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
-          },
-          {
             "file": "packages/snap/src/element.ts",
-            "line": 178,
-            "column": 24,
-            "message": "Array type using 'ResizeObserverEntry[]' is forbidden. Use 'Array<ResizeObserverEntry>' instead."
+            "line": 82,
+            "column": 10,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "packages/snap/src/snap.ts",
-            "line": 175,
-            "column": 45,
-            "message": "Array type using 'SnapItem[]' is forbidden. Use 'Array<SnapItem>' instead."
+            "line": 154,
+            "column": 15,
+            "message": "Array type using 'HTMLElement[]' is forbidden. Use 'Array<HTMLElement>' instead."
           },
           {
             "file": "playground/touch-debug/test.ts",
@@ -80,8 +80,26 @@
         "samples": []
       },
       "type-annotation": {
-        "count": 3,
+        "count": 6,
         "samples": [
+          {
+            "file": "packages/core/src/lenis.ts",
+            "line": 33,
+            "column": 38,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "packages/core/src/lenis.ts",
+            "line": 45,
+            "column": 45,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "packages/core/test/helpers.ts",
+            "line": 13,
+            "column": 30,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
           {
             "file": "packages/react/src/provider.tsx",
             "line": 25,
@@ -156,7 +174,7 @@
           },
           {
             "file": "packages/core/src/types.ts",
-            "line": 104,
+            "line": 109,
             "column": 8,
             "message": "Use `interface` instead of `type`."
           },
@@ -203,7 +221,7 @@
         "samples": [
           {
             "file": "packages/core/src/types.ts",
-            "line": 239,
+            "line": 249,
             "column": 3,
             "message": "Use `type` instead of `interface`."
           },
@@ -234,7 +252,7 @@
         "samples": []
       },
       "no-type-imports": {
-        "count": 31,
+        "count": 33,
         "samples": [
           {
             "file": "packages/core/src/animate.ts",
@@ -243,15 +261,15 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/core/src/virtual-scroll.ts",
-            "line": 2,
+            "file": "packages/core/test/nested.test.ts",
+            "line": 4,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "packages/react/src/provider.tsx",
-            "line": 15,
-            "column": 1,
+            "line": 4,
+            "column": 3,
             "message": "Use an `import` instead of an `import type`."
           },
           {
@@ -279,8 +297,8 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/vue/src/provider.ts",
-            "line": 2,
+            "file": "packages/vue/src/store.ts",
+            "line": 1,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -301,7 +319,7 @@
     },
     "func-style": {
       "expression": {
-        "count": 35,
+        "count": 47,
         "samples": [
           {
             "file": "packages/core/src/debounce.ts",
@@ -311,20 +329,26 @@
           },
           {
             "file": "packages/core/src/maths.ts",
-            "line": 46,
+            "line": 58,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/react/src/use-lenis.ts",
-            "line": 52,
-            "column": 8,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "packages/snap/src/element.ts",
-            "line": 18,
+            "file": "packages/core/test/is-scrolling.test.ts",
+            "line": 29,
             "column": 1,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 20,
+            "column": 1,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "packages/snap/src/debounce.ts",
+            "line": 1,
+            "column": 8,
             "message": "Expected a function expression."
           },
           {
@@ -334,20 +358,14 @@
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/snap/test/unsubscribe.test.ts",
-            "line": 18,
-            "column": 1,
+            "file": "packages/vue/src/provider.ts",
+            "line": 102,
+            "column": 5,
             "message": "Expected a function expression."
           },
           {
-            "file": "playground/core/browser.js",
+            "file": "playground/infinite/browser.js",
             "line": 7,
-            "column": 1,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "playground/infinite/test.ts",
-            "line": 10,
             "column": 1,
             "message": "Expected a function expression."
           },
@@ -359,14 +377,14 @@
           },
           {
             "file": "scripts/update-readme.js",
-            "line": 7,
+            "line": 34,
             "column": 1,
             "message": "Expected a function expression."
           }
         ]
       },
       "declaration": {
-        "count": 8,
+        "count": 16,
         "samples": [
           {
             "file": "packages/core/src/lenis.ts",
@@ -375,20 +393,38 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/react/src/provider.tsx",
-            "line": 118,
-            "column": 13,
+            "file": "packages/core/test/auto-raf.test.ts",
+            "line": 26,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/snap/test/unsubscribe.test.ts",
-            "line": 10,
+            "file": "packages/core/test/destroy.test.ts",
+            "line": 18,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "packages/core/test/is-scrolling.test.ts",
+            "line": 120,
+            "column": 9,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 11,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "packages/core/test/reset.test.ts",
+            "line": 25,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/snap/test/unsubscribe.test.ts",
-            "line": 26,
+            "line": 10,
             "column": 7,
             "message": "Expected a function declaration."
           },
@@ -402,12 +438,6 @@
             "file": "packages/vue/src/provider.ts",
             "line": 161,
             "column": 14,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "playground/core/test.ts",
-            "line": 118,
-            "column": 7,
             "message": "Expected a function declaration."
           },
           {
@@ -486,11 +516,11 @@
         ]
       },
       "default": {
-        "count": 10,
+        "count": 11,
         "samples": [
           {
             "file": "packages/core/src/animate.ts",
-            "line": 12,
+            "line": 27,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -514,13 +544,13 @@
           },
           {
             "file": "packages/core/src/lenis.ts",
-            "line": 30,
+            "line": 35,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/core/src/virtual-scroll.ts",
-            "line": 13,
+            "file": "packages/core/test/helpers.ts",
+            "line": 12,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -557,59 +587,59 @@
         "samples": []
       },
       "4-space": {
-        "count": 49,
+        "count": 57,
         "samples": [
           {
             "file": "packages/core/src/animate.ts",
-            "line": 13,
+            "line": 28,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/core/src/maths.ts",
-            "line": 10,
+            "file": "packages/core/src/types.ts",
+            "line": 11,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/react/src/store.ts",
+            "file": "packages/core/test/lock.test.ts",
+            "line": 15,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "packages/react/src/types.ts",
             "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/snap/src/snap.ts",
-            "line": 40,
+            "file": "packages/snap/src/uid.ts",
+            "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/vue/index.ts",
+            "file": "packages/vue/src/provider.ts",
             "line": 3,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "playground/astro.config.mjs",
-            "line": 10,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "playground/infinite/browser.js",
+            "file": "playground/horizontal/browser.js",
             "line": 4,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "playground/react/app.tsx",
-            "line": 6,
+            "file": "playground/nuxt/pages/about.vue",
+            "line": 5,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "playground/vue/setup.ts",
-            "line": 5,
+            "file": "playground/vue/InnerChild.vue",
+            "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -622,59 +652,59 @@
         ]
       },
       "tab": {
-        "count": 49,
+        "count": 57,
         "samples": [
           {
             "file": "packages/core/src/animate.ts",
-            "line": 13,
+            "line": 28,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/core/src/maths.ts",
-            "line": 10,
+            "file": "packages/core/src/types.ts",
+            "line": 11,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/react/src/store.ts",
+            "file": "packages/core/test/lock.test.ts",
+            "line": 15,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "packages/react/src/types.ts",
             "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/snap/src/snap.ts",
-            "line": 40,
+            "file": "packages/snap/src/uid.ts",
+            "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/vue/index.ts",
+            "file": "packages/vue/src/provider.ts",
             "line": 3,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "playground/astro.config.mjs",
-            "line": 10,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "playground/infinite/browser.js",
+            "file": "playground/horizontal/browser.js",
             "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "playground/react/app.tsx",
-            "line": 6,
+            "file": "playground/nuxt/pages/about.vue",
+            "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "playground/vue/setup.ts",
-            "line": 5,
+            "file": "playground/vue/InnerChild.vue",
+            "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -689,7 +719,7 @@
     },
     "quotes": {
       "double": {
-        "count": 575,
+        "count": 798,
         "samples": [
           {
             "file": "packages/core/browser.ts",
@@ -699,50 +729,50 @@
           },
           {
             "file": "packages/core/src/lenis.ts",
-            "line": 501,
-            "column": 44,
+            "line": 795,
+            "column": 45,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/core/src/lenis.ts",
-            "line": 1197,
-            "column": 30,
+            "file": "packages/core/test/auto-raf.test.ts",
+            "line": 4,
+            "column": 23,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/react/src/use-lenis.ts",
-            "line": 3,
-            "column": 39,
+            "file": "packages/core/test/lock.test.ts",
+            "line": 143,
+            "column": 6,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "packages/react/src/provider.tsx",
+            "line": 12,
+            "column": 8,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/snap/test/align.test.ts",
-            "line": 33,
-            "column": 20,
+            "line": 48,
+            "column": 4,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/vue/src/provider.ts",
-            "line": 170,
-            "column": 16,
+            "file": "playground/core/test.ts",
+            "line": 4,
+            "column": 24,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "playground/infinite/browser.js",
-            "line": 3,
-            "column": 10,
-            "message": "Strings must use doublequote."
-          },
-          {
-            "file": "playground/vue/InnerChild.vue",
-            "line": 3,
-            "column": 28,
+            "file": "playground/snap/test.ts",
+            "line": 2,
+            "column": 19,
             "message": "Strings must use doublequote."
           },
           {
             "file": "vite.config.ts",
-            "line": 52,
-            "column": 18,
+            "line": 7,
+            "column": 13,
             "message": "Strings must use doublequote."
           },
           {
@@ -754,8 +784,69 @@
         ]
       },
       "single": {
-        "count": 0,
-        "samples": []
+        "count": 13,
+        "samples": [
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 68,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 87,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 113,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 124,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 138,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 162,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 174,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 187,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 238,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/core/test/nested.test.ts",
+            "line": 252,
+            "column": 6,
+            "message": "Strings must use singlequote."
+          }
+        ]
       }
     },
     "react-destructuring-assignment": {
@@ -815,7 +906,7 @@
     },
     "semi": {
       "always": {
-        "count": 1228,
+        "count": 1850,
         "samples": [
           {
             "file": "packages/core/browser.ts",
@@ -825,50 +916,50 @@
           },
           {
             "file": "packages/core/src/lenis.ts",
-            "line": 228,
-            "column": 58,
+            "line": 472,
+            "column": 20,
             "message": "Missing semicolon."
           },
           {
             "file": "packages/core/src/lenis.ts",
-            "line": 697,
-            "column": 24,
+            "line": 1222,
+            "column": 36,
             "message": "Missing semicolon."
           },
           {
-            "file": "packages/core/src/lenis.ts",
-            "line": 1045,
-            "column": 33,
+            "file": "packages/core/test/auto-raf.test.ts",
+            "line": 44,
+            "column": 39,
             "message": "Missing semicolon."
           },
           {
-            "file": "packages/core/test/wheel.test.ts",
-            "line": 31,
-            "column": 71,
+            "file": "packages/core/test/lock.test.ts",
+            "line": 103,
+            "column": 55,
             "message": "Missing semicolon."
           },
           {
-            "file": "packages/snap/src/element.ts",
-            "line": 136,
-            "column": 34,
-            "message": "Missing semicolon."
-          },
-          {
-            "file": "packages/snap/src/uid.ts",
-            "line": 6,
+            "file": "packages/core/test/nested.test.ts",
+            "line": 182,
             "column": 17,
             "message": "Missing semicolon."
           },
           {
-            "file": "packages/vue/src/provider.ts",
-            "line": 92,
-            "column": 37,
+            "file": "packages/snap/src/element.ts",
+            "line": 21,
+            "column": 34,
             "message": "Missing semicolon."
           },
           {
-            "file": "playground/nuxt/app.vue",
-            "line": 17,
-            "column": 44,
+            "file": "packages/snap/test/align.test.ts",
+            "line": 67,
+            "column": 50,
+            "message": "Missing semicolon."
+          },
+          {
+            "file": "playground/horizontal/browser.js",
+            "line": 12,
+            "column": 27,
             "message": "Missing semicolon."
           },
           {

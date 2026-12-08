@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "c20e119ac2220d17013b73526ea460e32efc30da",
-  "analyzedCommitDate": "2026-11-16T21:59:01.000Z",
+  "analyzedCommit": "ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+  "analyzedCommitDate": "2026-12-02T08:47:22.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -63,14 +63,14 @@
           },
           {
             "file": "apps/worker/src/temporal/workflows.ts",
-            "line": 822,
+            "line": 851,
             "column": 13,
-            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
+            "message": "Array type using 'ReadonlyArray<T>' is forbidden. Use 'readonly T[]' instead."
           }
         ]
       },
       "generic": {
-        "count": 969,
+        "count": 971,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -86,9 +86,9 @@
           },
           {
             "file": "apps/worker/src/ai/pi/turn-error.ts",
-            "line": 64,
-            "column": 31,
-            "message": "Array type using 'readonly string[]' is forbidden. Use 'ReadonlyArray<string>' instead."
+            "line": 68,
+            "column": 26,
+            "message": "Array type using 'readonly SafeDiagnostic[]' is forbidden. Use 'ReadonlyArray<SafeDiagnostic>' instead."
           },
           {
             "file": "apps/worker/src/ai/reconciliation/sast/types.ts",
@@ -99,32 +99,32 @@
           {
             "file": "apps/worker/src/ai/sast/capella/stages/research.ts",
             "line": 129,
-            "column": 28,
-            "message": "Array type using 'readonly string[]' is forbidden. Use 'ReadonlyArray<string>' instead."
+            "column": 48,
+            "message": "Array type using 'string[][]' is forbidden. Use 'Array<string[]>' instead."
           },
           {
             "file": "apps/worker/src/audit/audit-session.ts",
-            "line": 271,
-            "column": 20,
+            "line": 290,
+            "column": 32,
             "message": "Array type using 'readonly PartialReason[]' is forbidden. Use 'ReadonlyArray<PartialReason>' instead."
           },
           {
             "file": "apps/worker/src/services/exact-output-commit.ts",
-            "line": 167,
-            "column": 10,
-            "message": "Array type using 'readonly ExactOutputFile[]' is forbidden. Use 'ReadonlyArray<ExactOutputFile>' instead."
+            "line": 171,
+            "column": 48,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "apps/worker/src/services/renumber-core.ts",
-            "line": 102,
-            "column": 12,
-            "message": "Array type using 'readonly AddExploitInput[]' is forbidden. Use 'ReadonlyArray<AddExploitInput>' instead."
+            "line": 148,
+            "column": 16,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 1804,
-            "column": 21,
-            "message": "Array type using 'AgentName[]' is forbidden. Use 'Array<AgentName>' instead."
+            "line": 1933,
+            "column": 36,
+            "message": "Array type using 'readonly ReconciliationClass[]' is forbidden. Use 'ReadonlyArray<ReconciliationClass>' instead."
           },
           {
             "file": "apps/worker/src/utils/functional.ts",
@@ -147,7 +147,7 @@
           },
           {
             "file": "apps/worker/src/audit/metrics-tracker.ts",
-            "line": 200,
+            "line": 201,
             "column": 23,
             "message": "The generic type arguments should be specified as part of the constructor type arguments."
           },
@@ -194,7 +194,7 @@
           },
           {
             "file": "apps/worker/src/ai/sast/capella/temporal/workflow.ts",
-            "line": 182,
+            "line": 181,
             "column": 23,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
@@ -238,7 +238,7 @@
         ]
       },
       "index-signature": {
-        "count": 323,
+        "count": 325,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -248,14 +248,14 @@
           },
           {
             "file": "apps/cli/src/scan/render.ts",
-            "line": 90,
+            "line": 107,
             "column": 20,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "apps/worker/src/ai/reconciliation/materialize-core.ts",
-            "line": 53,
-            "column": 19,
+            "line": 42,
+            "column": 47,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -283,21 +283,21 @@
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "apps/worker/src/services/findings-renderer.ts",
-            "line": 67,
-            "column": 37,
+            "file": "apps/worker/src/services/finding-order.ts",
+            "line": 18,
+            "column": 40,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "apps/worker/src/session-manager.ts",
-            "line": 21,
-            "column": 31,
+            "file": "apps/worker/src/services/vuln-renderer.ts",
+            "line": 164,
+            "column": 43,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "apps/worker/src/types/run-state.ts",
-            "line": 877,
-            "column": 10,
+            "file": "apps/worker/src/types/workflow-failures.ts",
+            "line": 102,
+            "column": 55,
             "message": "An index signature is preferred over a record."
           }
         ]
@@ -322,7 +322,7 @@
         ]
       },
       "type": {
-        "count": 513,
+        "count": 519,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -332,55 +332,55 @@
           },
           {
             "file": "apps/cli/src/scan/pipeline.ts",
-            "line": 356,
+            "line": 347,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "apps/worker/src/ai/reconciliation/manifest.ts",
-            "line": 26,
+            "file": "apps/worker/src/ai/reconciliation/labels.ts",
+            "line": 12,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "apps/worker/src/ai/sast/capella/collectors.ts",
-            "line": 510,
-            "column": 8,
+            "line": 94,
+            "column": 1,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "apps/worker/src/ai/sast/capella/temporal/activity-types.ts",
-            "line": 114,
+            "line": 112,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "apps/worker/src/ai/sast/sarif-profile.ts",
-            "line": 30,
+            "line": 38,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "apps/worker/src/collectors/recon-collector.ts",
-            "line": 630,
-            "column": 1,
+            "line": 641,
+            "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "apps/worker/src/services/report-finalization.ts",
-            "line": 57,
+            "line": 68,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "apps/worker/src/temporal/reconcile-activity-types.ts",
-            "line": 119,
+            "line": 123,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "apps/worker/src/types/run-state.ts",
-            "line": 832,
+            "file": "apps/worker/src/types/workflow-failures.ts",
+            "line": 131,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           }
@@ -399,7 +399,7 @@
           },
           {
             "file": "apps/worker/src/audit/metrics-tracker.ts",
-            "line": 382,
+            "line": 383,
             "column": 29,
             "message": "`import()` type annotations are forbidden."
           },
@@ -435,7 +435,7 @@
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 370,
+            "line": 390,
             "column": 17,
             "message": "`import()` type annotations are forbidden."
           },
@@ -448,7 +448,7 @@
         ]
       },
       "no-type-imports": {
-        "count": 573,
+        "count": 586,
         "samples": [
           {
             "file": "apps/cli/src/commands/setup.ts",
@@ -458,7 +458,7 @@
           },
           {
             "file": "apps/worker/src/ai/pi/capella-agent-types.ts",
-            "line": 10,
+            "line": 8,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -470,37 +470,37 @@
           },
           {
             "file": "apps/worker/src/ai/sast/capella/collectors.ts",
-            "line": 52,
+            "line": 53,
             "column": 3,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "apps/worker/src/ai/sast/capella/temporal/activities.ts",
-            "line": 69,
+            "line": 72,
             "column": 3,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "apps/worker/src/audit/audit-session.ts",
-            "line": 39,
-            "column": 3,
+            "file": "apps/worker/src/audit/metrics-tracker.ts",
+            "line": 15,
+            "column": 27,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "apps/worker/src/services/agent-execution.ts",
-            "line": 54,
-            "column": 16,
-            "message": "`import()` type annotations are forbidden."
+            "file": "apps/worker/src/services/code-location-join.ts",
+            "line": 10,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "apps/worker/src/services/report-checkpoints.ts",
-            "line": 20,
+            "file": "apps/worker/src/services/report-finalization.ts",
+            "line": 24,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "apps/worker/src/temporal/reconcile-activities.ts",
-            "line": 44,
+            "line": 59,
             "column": 3,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -515,7 +515,7 @@
     },
     "func-style": {
       "expression": {
-        "count": 1547,
+        "count": 1578,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -525,7 +525,7 @@
           },
           {
             "file": "apps/cli/src/exp-php2shell/php-version.ts",
-            "line": 44,
+            "line": 66,
             "column": 1,
             "message": "Expected a function expression."
           },
@@ -537,38 +537,38 @@
           },
           {
             "file": "apps/worker/src/ai/reconciliation/prepare.ts",
-            "line": 73,
-            "column": 8,
+            "line": 108,
+            "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "apps/worker/src/ai/sast/capella/paths.ts",
-            "line": 51,
-            "column": 1,
+            "file": "apps/worker/src/ai/sast/capella/prompt-context.ts",
+            "line": 148,
+            "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "apps/worker/src/ai/sast/capella/validation.ts",
-            "line": 36,
-            "column": 1,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "apps/worker/src/services/code-location-join.ts",
-            "line": 56,
-            "column": 1,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "apps/worker/src/services/queue-validation.ts",
-            "line": 338,
+            "line": 100,
             "column": 8,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "apps/worker/src/services/compaction-core.ts",
+            "line": 214,
+            "column": 1,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "apps/worker/src/services/recon-renderer.ts",
+            "line": 159,
+            "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 1146,
-            "column": 8,
+            "line": 1888,
+            "column": 1,
             "message": "Expected a function expression."
           },
           {
@@ -580,7 +580,7 @@
         ]
       },
       "declaration": {
-        "count": 56,
+        "count": 57,
         "samples": [
           {
             "file": "apps/cli/src/commands/logs.ts",
@@ -590,7 +590,7 @@
           },
           {
             "file": "apps/cli/src/scan/render.ts",
-            "line": 202,
+            "line": 219,
             "column": 9,
             "message": "Expected a function declaration."
           },
@@ -602,13 +602,13 @@
           },
           {
             "file": "apps/worker/src/ai/queue-schemas.ts",
-            "line": 130,
+            "line": 131,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "apps/worker/src/ai/sast/capella/temporal/stage-trace.ts",
-            "line": 22,
+            "line": 25,
             "column": 9,
             "message": "Expected a function declaration."
           },
@@ -626,20 +626,20 @@
           },
           {
             "file": "apps/worker/src/services/queue-validation.ts",
-            "line": 188,
+            "line": 216,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 502,
+            "line": 544,
             "column": 9,
             "message": "Expected a function declaration."
           },
           {
-            "file": "apps/worker/src/temporal/reconcile-activities.ts",
-            "line": 398,
-            "column": 9,
+            "file": "apps/worker/src/temporal/workflows.ts",
+            "line": 1450,
+            "column": 13,
             "message": "Expected a function declaration."
           }
         ]
@@ -674,7 +674,7 @@
           },
           {
             "file": "apps/cli/src/commands/status.ts",
-            "line": 182,
+            "line": 184,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -735,7 +735,7 @@
         "samples": []
       },
       "4-space": {
-        "count": 211,
+        "count": 213,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -744,44 +744,44 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "apps/cli/src/exp-php2shell/run.ts",
-            "line": 19,
+            "file": "apps/cli/src/exp-php2shell/transport.test.ts",
+            "line": 9,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "apps/cli/src/workspaces.ts",
-            "line": 25,
+            "file": "apps/cli/src/ui.ts",
+            "line": 14,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "apps/worker/src/ai/reconciliation/enrich.ts",
+            "file": "apps/worker/src/ai/reconciliation/contracts.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "apps/worker/src/ai/reconciliation/submit-validation.ts",
             "line": 17,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "apps/worker/src/ai/reconciliation/task-formation-schema.ts",
-            "line": 15,
+            "file": "apps/worker/src/ai/sast/capella/temporal/workflow.ts",
+            "line": 16,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "apps/worker/src/ai/sast/capella/tools/confinement.ts",
-            "line": 24,
+            "file": "apps/worker/src/collectors/recon-collector.ts",
+            "line": 32,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "apps/worker/src/collectors/schema.ts",
-            "line": 19,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "apps/worker/src/services/findings-renderer.ts",
-            "line": 21,
+            "file": "apps/worker/src/services/git-manager.ts",
+            "line": 20,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -800,7 +800,7 @@
         ]
       },
       "tab": {
-        "count": 211,
+        "count": 213,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -809,44 +809,44 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "apps/cli/src/exp-php2shell/run.ts",
-            "line": 19,
+            "file": "apps/cli/src/exp-php2shell/transport.test.ts",
+            "line": 9,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "apps/cli/src/workspaces.ts",
-            "line": 25,
+            "file": "apps/cli/src/ui.ts",
+            "line": 14,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "apps/worker/src/ai/reconciliation/enrich.ts",
+            "file": "apps/worker/src/ai/reconciliation/contracts.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "apps/worker/src/ai/reconciliation/submit-validation.ts",
             "line": 17,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "apps/worker/src/ai/reconciliation/task-formation-schema.ts",
-            "line": 15,
+            "file": "apps/worker/src/ai/sast/capella/temporal/workflow.ts",
+            "line": 16,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "apps/worker/src/ai/sast/capella/tools/confinement.ts",
-            "line": 24,
+            "file": "apps/worker/src/collectors/recon-collector.ts",
+            "line": 32,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "apps/worker/src/collectors/schema.ts",
-            "line": 19,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "apps/worker/src/services/findings-renderer.ts",
-            "line": 21,
+            "file": "apps/worker/src/services/git-manager.ts",
+            "line": 20,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -867,7 +867,7 @@
     },
     "quotes": {
       "double": {
-        "count": 11519,
+        "count": 11686,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -877,50 +877,50 @@
           },
           {
             "file": "apps/cli/src/help.ts",
-            "line": 65,
-            "column": 24,
+            "line": 56,
+            "column": 7,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "apps/worker/src/ai/pi/permission-system.ts",
-            "line": 42,
-            "column": 69,
+            "file": "apps/worker/src/ai/pi/capella-agent-executor.ts",
+            "line": 543,
+            "column": 25,
             "message": "Strings must use doublequote."
           },
           {
             "file": "apps/worker/src/ai/reconciliation/sast/cwe-mapper.ts",
-            "line": 59,
+            "line": 57,
             "column": 3,
             "message": "Strings must use doublequote."
           },
           {
             "file": "apps/worker/src/ai/sast/capella/stages/research.ts",
-            "line": 53,
-            "column": 42,
+            "line": 163,
+            "column": 12,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "apps/worker/src/audit/safe-fields.ts",
-            "line": 39,
-            "column": 37,
+            "file": "apps/worker/src/audit/trace.ts",
+            "line": 9,
+            "column": 36,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "apps/worker/src/services/agent-execution.ts",
-            "line": 30,
-            "column": 24,
+            "file": "apps/worker/src/services/code-location-join.ts",
+            "line": 10,
+            "column": 41,
             "message": "Strings must use doublequote."
           },
           {
             "file": "apps/worker/src/services/recon-renderer.ts",
-            "line": 193,
-            "column": 17,
+            "line": 299,
+            "column": 32,
             "message": "Strings must use doublequote."
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 1247,
-            "column": 70,
+            "line": 1649,
+            "column": 44,
             "message": "Strings must use doublequote."
           },
           {
@@ -932,7 +932,7 @@
         ]
       },
       "single": {
-        "count": 50,
+        "count": 54,
         "samples": [
           {
             "file": "apps/cli/src/commands/logs.ts",
@@ -941,15 +941,15 @@
             "message": "Strings must use singlequote."
           },
           {
-            "file": "apps/cli/src/commands/status.ts",
-            "line": 215,
-            "column": 7,
+            "file": "apps/cli/src/config/resolver.ts",
+            "line": 112,
+            "column": 55,
             "message": "Strings must use singlequote."
           },
           {
             "file": "apps/cli/src/help.ts",
-            "line": 32,
-            "column": 30,
+            "line": 74,
+            "column": 7,
             "message": "Strings must use singlequote."
           },
           {
@@ -984,14 +984,14 @@
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 1719,
+            "line": 1820,
             "column": 13,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "apps/worker/src/types/run-state.ts",
-            "line": 848,
-            "column": 5,
+            "file": "apps/worker/src/types/workflow-failures.ts",
+            "line": 114,
+            "column": 26,
             "message": "Strings must use singlequote."
           }
         ]
@@ -1051,7 +1051,7 @@
         "samples": []
       },
       "never": {
-        "count": 13244,
+        "count": 13429,
         "samples": [
           {
             "file": "apps/cli/src/args.ts",
@@ -1061,50 +1061,50 @@
           },
           {
             "file": "apps/cli/src/exp-php2shell/classify.test.ts",
-            "line": 21,
-            "column": 158,
+            "line": 36,
+            "column": 48,
             "message": "Extra semicolon."
           },
           {
-            "file": "apps/worker/src/ai/pi/capella-agent-executor.ts",
-            "line": 27,
-            "column": 53,
+            "file": "apps/worker/src/ai/output-formatters.ts",
+            "line": 275,
+            "column": 36,
             "message": "Extra semicolon."
           },
           {
             "file": "apps/worker/src/ai/reconciliation/materialize.ts",
-            "line": 189,
-            "column": 62,
+            "line": 202,
+            "column": 4,
             "message": "Extra semicolon."
           },
           {
-            "file": "apps/worker/src/ai/sast/capella/sarif-exporter.ts",
-            "line": 308,
-            "column": 96,
+            "file": "apps/worker/src/ai/sast/capella/session-label.ts",
+            "line": 13,
+            "column": 35,
             "message": "Extra semicolon."
           },
           {
             "file": "apps/worker/src/ai/sast/sarif-profile.ts",
-            "line": 108,
-            "column": 72,
+            "line": 196,
+            "column": 36,
             "message": "Extra semicolon."
           },
           {
-            "file": "apps/worker/src/config-parser.ts",
-            "line": 651,
-            "column": 45,
+            "file": "apps/worker/src/paths.ts",
+            "line": 16,
+            "column": 109,
             "message": "Extra semicolon."
           },
           {
             "file": "apps/worker/src/services/prompt-manager.ts",
-            "line": 193,
-            "column": 108,
+            "line": 428,
+            "column": 58,
             "message": "Extra semicolon."
           },
           {
             "file": "apps/worker/src/temporal/activities.ts",
-            "line": 1022,
-            "column": 55,
+            "line": 1314,
+            "column": 7,
             "message": "Extra semicolon."
           },
           {

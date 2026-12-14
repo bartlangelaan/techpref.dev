@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "309b588425128f1d0d105373c3f90979a26bae5e",
-  "analyzedCommitDate": "2026-11-20T05:34:13.000Z",
+  "analyzedCommit": "294ee1320651e2be6599a6ad1c4ae5d9b2611278",
+  "analyzedCommitDate": "2026-12-14T05:16:15.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -16,7 +16,7 @@
         ]
       },
       "generic": {
-        "count": 199,
+        "count": 212,
         "samples": [
           {
             "file": "src/datastore/AppsDataStore.ts",
@@ -32,45 +32,45 @@
           },
           {
             "file": "src/docker/DockerApi.ts",
-            "line": 669,
-            "column": 32,
-            "message": "Array type using 'IAppEnvVar[]' is forbidden. Use 'Array<IAppEnvVar>' instead."
-          },
-          {
-            "file": "src/handlers/users/apps/appdefinition/AppDefinitionHandler.ts",
-            "line": 113,
+            "line": 682,
             "column": 26,
-            "message": "Array type using 'any[]' is forbidden. Use 'Array<any>' instead."
-          },
-          {
-            "file": "src/models/DockerService.ts",
-            "line": 18,
-            "column": 13,
-            "message": "Array type using 'Mount[]' is forbidden. Use 'Array<Mount>' instead."
-          },
-          {
-            "file": "src/routes/user/oneclick/OneClickAppRouter.ts",
-            "line": 150,
-            "column": 44,
-            "message": "Array type using 'IOneClickAppIdentifier[]' is forbidden. Use 'Array<IOneClickAppIdentifier>' instead."
-          },
-          {
-            "file": "src/user/TemplateHelper.ts",
-            "line": 9,
-            "column": 26,
-            "message": "Array type using 'ITemplate[]' is forbidden. Use 'Array<ITemplate>' instead."
-          },
-          {
-            "file": "src/user/system/BackupManager.ts",
-            "line": 611,
-            "column": 25,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "src/utils/DockerComposeToServiceOverride.ts",
-            "line": 20,
-            "column": 33,
-            "message": "Array type using 'any[]' is forbidden. Use 'Array<any>' instead."
+            "file": "src/handlers/users/apps/appdefinition/AppDefinitionHandler.ts",
+            "line": 151,
+            "column": 12,
+            "message": "Array type using 'IAppTag[]' is forbidden. Use 'Array<IAppTag>' instead."
+          },
+          {
+            "file": "src/models/ICaptainDefinition.ts",
+            "line": 3,
+            "column": 23,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+          },
+          {
+            "file": "src/user/ImageMaker.ts",
+            "line": 264,
+            "column": 18,
+            "message": "Array type using 'IAppEnvVar[]' is forbidden. Use 'Array<IAppEnvVar>' instead."
+          },
+          {
+            "file": "src/user/oneclick/OneClickDeploymentJobRegistry.ts",
+            "line": 4,
+            "column": 12,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+          },
+          {
+            "file": "src/user/system/LoadBalancerManager.ts",
+            "line": 282,
+            "column": 24,
+            "message": "Array type using 'IServerBlockDetails[]' is forbidden. Use 'Array<IServerBlockDetails>' instead."
+          },
+          {
+            "file": "tests/DockerComposeToServiceOverride.test.ts",
+            "line": 110,
+            "column": 14,
+            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
             "file": "tests/utils.test.ts",
@@ -94,7 +94,7 @@
         ]
       },
       "type-annotation": {
-        "count": 10,
+        "count": 12,
         "samples": [
           {
             "file": "src/datastore/ProjectsDataStore.ts",
@@ -103,9 +103,15 @@
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "src/docker/DockerBuildOutput.ts",
-            "line": 76,
-            "column": 40,
+            "file": "src/docker/DockerApi.ts",
+            "line": 120,
+            "column": 45,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "src/docker/DockerApi.ts",
+            "line": 1837,
+            "column": 44,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
@@ -133,12 +139,6 @@
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "tests/BuildTriggerInjection.test.ts",
-            "line": 27,
-            "column": 41,
-            "message": "The generic type arguments should be specified as part of the type annotation."
-          },
-          {
             "file": "tests/CircularQueue.test.ts",
             "line": 4,
             "column": 40,
@@ -146,7 +146,7 @@
           },
           {
             "file": "tests/OneClickTemplateCompatibility.test.ts",
-            "line": 67,
+            "line": 70,
             "column": 36,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
@@ -196,42 +196,66 @@
         ]
       },
       "index-signature": {
-        "count": 6,
+        "count": 20,
         "samples": [
           {
-            "file": "src/handlers/users/apps/appdefinition/AppDefinitionHandler.ts",
-            "line": 178,
-            "column": 12,
+            "file": "src/datastore/JsonFileStore.ts",
+            "line": 49,
+            "column": 19,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "src/user/system/CertbotManager.ts",
-            "line": 579,
-            "column": 26,
+            "file": "src/models/IOneClickAppModels.ts",
+            "line": 42,
+            "column": 29,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "tests/EjsTemplates.test.ts",
-            "line": 5,
-            "column": 27,
-            "message": "An index signature is preferred over a record."
-          },
-          {
-            "file": "tests/LoadBalancerManagerRedirect.test.ts",
-            "line": 7,
+            "file": "src/utils/DockerComposeCapabilities.ts",
+            "line": 32,
             "column": 13,
             "message": "An index signature is preferred over a record."
           },
           {
+            "file": "src/utils/DockerComposeCapabilities.ts",
+            "line": 44,
+            "column": 37,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "tests/EjsTemplates.test.ts",
+            "line": 83,
+            "column": 16,
+            "message": "An index signature is preferred over a record."
+          },
+          {
             "file": "tests/LoadBalancerManagerRedirect.test.ts",
-            "line": 22,
+            "line": 25,
             "column": 22,
             "message": "An index signature is preferred over a record."
           },
           {
+            "file": "tests/LoadBalancerManagerRedirect.test.ts",
+            "line": 33,
+            "column": 18,
+            "message": "An index signature is preferred over a record."
+          },
+          {
             "file": "tests/OneClickAppDeployRoute.test.ts",
-            "line": 87,
+            "line": 93,
             "column": 37,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "tests/OneClickTemplateCompatibility.test.ts",
+            "line": 208,
+            "column": 9,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "tests/ShadowConfigStore.test.ts",
+            "line": 415,
+            "column": 33,
             "message": "An index signature is preferred over a record."
           }
         ]
@@ -254,7 +278,7 @@
         "samples": [
           {
             "file": "src/docker/DockerApi.ts",
-            "line": 64,
+            "line": 65,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
@@ -317,7 +341,7 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 177,
+        "count": 186,
         "samples": [
           {
             "file": "src/api/ApiStatusCodes.ts",
@@ -327,49 +351,49 @@
           },
           {
             "file": "src/docker/DockerApi.ts",
-            "line": 13,
+            "line": 14,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
             "file": "src/injection/InjectionExtractor.ts",
-            "line": 2,
+            "line": 3,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
-            "file": "src/routes/user/oneclick/OneClickAppRouter.ts",
-            "line": 6,
+            "file": "src/routes/user/pro/ProRouter.ts",
+            "line": 5,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
             "file": "src/user/ImageMaker.ts",
-            "line": 45,
+            "line": 47,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
-            "file": "src/user/UserManager.ts",
+            "file": "src/user/events/EventLogger.ts",
             "line": 1,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
             "file": "src/user/oneclick/OneClickAppDeploymentHelper.ts",
-            "line": 11,
+            "line": 18,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
-            "file": "src/user/system/CertbotManager.ts",
-            "line": 3,
+            "file": "src/user/system/DiskCleanupManager.ts",
+            "line": 4,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
-            "file": "src/utils/CaptainInstaller.ts",
-            "line": 2,
+            "file": "src/utils/Logger.ts",
+            "line": 1,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
@@ -382,30 +406,36 @@
         ]
       },
       "no-type-imports": {
-        "count": 19,
+        "count": 27,
         "samples": [
           {
-            "file": "src/docker/ServiceRuntime.ts",
-            "line": 3,
+            "file": "src/datastore/AppsDataStore.ts",
+            "line": 23,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "src/datastore/RegistriesDataStore.ts",
+            "line": 10,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "src/utils/DockerComposeCapabilities.ts",
+            "line": 2,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "tests/AppRuntime.test.ts",
-            "line": 5,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "tests/AppRuntime.test.ts",
-            "line": 15,
+            "line": 10,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "tests/DiskUsage.test.ts",
             "line": 2,
-            "column": 1,
+            "column": 17,
             "message": "Use an `import` instead of an `import type`."
           },
           {
@@ -416,19 +446,13 @@
           },
           {
             "file": "tests/DiskUsage.test.ts",
-            "line": 11,
+            "line": 13,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "tests/LoadBalancerManagerRedirect.test.ts",
-            "line": 2,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "tests/LoadBalancerManagerRenewal.test.ts",
-            "line": 1,
+            "line": 3,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -439,9 +463,9 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "tests/OneClickAppDeployRoute.test.ts",
-            "line": 3,
-            "column": 1,
+            "file": "tests/ShadowConfigStore.test.ts",
+            "line": 15,
+            "column": 17,
             "message": "Use an `import` instead of an `import type`."
           }
         ]
@@ -449,59 +473,59 @@
     },
     "func-style": {
       "expression": {
-        "count": 111,
+        "count": 154,
         "samples": [
           {
-            "file": "dev-scripts/test-disk-usage-bind-mount.js",
-            "line": 33,
+            "file": "dev-scripts/test-compose-command-entrypoint-docker.js",
+            "line": 52,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/docker/DockerApi.ts",
-            "line": 445,
-            "column": 21,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "src/docker/ServiceRuntime.ts",
-            "line": 45,
-            "column": 1,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "src/injection/Injector.ts",
-            "line": 110,
+            "file": "src/datastore/JsonFileStore.ts",
+            "line": 71,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/user/ImageMaker.ts",
-            "line": 488,
+            "file": "src/docker/DockerBuildOutput.ts",
+            "line": 204,
+            "column": 1,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "src/handlers/users/apps/appdefinition/AppDefinitionHandler.ts",
+            "line": 237,
+            "column": 8,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "src/user/ServiceManager.ts",
+            "line": 182,
             "column": 9,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/user/system/CertbotManager.ts",
-            "line": 25,
+            "file": "src/user/system/SelfHostedDockerRegistry.ts",
+            "line": 91,
+            "column": 9,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "src/utils/DockerComposeCapabilities.ts",
+            "line": 41,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/utils/CaptainInstaller.ts",
-            "line": 270,
-            "column": 1,
-            "message": "Expected a function expression."
-          },
-          {
             "file": "src/utils/TemplateHelperVersionPrinter.ts",
-            "line": 7,
+            "line": 76,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "tests/LoadBalancerManagerRedirect.test.ts",
-            "line": 6,
+            "line": 21,
             "column": 1,
             "message": "Expected a function expression."
           },
@@ -514,8 +538,20 @@
         ]
       },
       "declaration": {
-        "count": 9,
+        "count": 20,
         "samples": [
+          {
+            "file": "dev-scripts/test-compose-command-entrypoint-docker.js",
+            "line": 29,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "dev-scripts/test-compose-command-entrypoint-docker.js",
+            "line": 38,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
           {
             "file": "src/datastore/ProjectsDataStore.ts",
             "line": 149,
@@ -523,45 +559,33 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/docker/DockerApi.ts",
-            "line": 1852,
-            "column": 23,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/user/ServiceManager.ts",
-            "line": 498,
-            "column": 15,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/user/ServiceManager.ts",
-            "line": 668,
-            "column": 15,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/user/oneclick/OneClickAppDeployManager.ts",
-            "line": 205,
-            "column": 19,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "src/utils/ComposeAppConfig.ts",
-            "line": 17,
+            "file": "src/routes/user/oneclick/OneClickAppRouter.ts",
+            "line": 33,
             "column": 11,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/BuildTriggerInjection.test.ts",
-            "line": 26,
-            "column": 13,
+            "file": "src/user/ServiceManager.ts",
+            "line": 669,
+            "column": 15,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/LoadBalancerManagerRedirect.test.ts",
-            "line": 27,
-            "column": 7,
+            "file": "src/utils/DockerComposeToServiceOverride.ts",
+            "line": 269,
+            "column": 11,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "tests/ClusterSsh.test.ts",
+            "line": 32,
+            "column": 15,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "tests/OneClickAppDeployRoute.test.ts",
+            "line": 188,
+            "column": 11,
             "message": "Expected a function declaration."
           },
           {
@@ -569,13 +593,19 @@
             "line": 13,
             "column": 11,
             "message": "Expected a function declaration."
+          },
+          {
+            "file": "tests/ShadowConfigStore.test.ts",
+            "line": 27,
+            "column": 7,
+            "message": "Expected a function declaration."
           }
         ]
       }
     },
     "import-export-preference": {
       "named": {
-        "count": 63,
+        "count": 64,
         "samples": [
           {
             "file": "eslint.config.mjs",
@@ -584,26 +614,26 @@
             "message": "Prefer named exports"
           },
           {
-            "file": "src/datastore/ProDataStore.ts",
-            "line": 89,
+            "file": "src/datastore/JsonFileStore.ts",
+            "line": 112,
             "column": 8,
             "message": "Prefer named exports"
           },
           {
-            "file": "src/models/DockerService.ts",
-            "line": 108,
+            "file": "src/models/CapRoverTheme.ts",
+            "line": 5,
             "column": 8,
             "message": "Prefer named exports"
           },
           {
-            "file": "src/routes/user/apps/AppsRouter.ts",
-            "line": 19,
+            "file": "src/routes/user/UserRouter.ts",
+            "line": 139,
             "column": 8,
             "message": "Prefer named exports"
           },
           {
-            "file": "src/routes/user/registeries/RegistriesRouter.ts",
-            "line": 141,
+            "file": "src/routes/user/pro/ProRouter.ts",
+            "line": 160,
             "column": 8,
             "message": "Prefer named exports"
           },
@@ -640,7 +670,7 @@
         ]
       },
       "default": {
-        "count": 10,
+        "count": 13,
         "samples": [
           {
             "file": "src/api/CaptainError.ts",
@@ -649,8 +679,8 @@
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "src/models/GoAccessInfo.ts",
-            "line": 1,
+            "file": "src/datastore/StartupConfigBackup.ts",
+            "line": 38,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -673,14 +703,8 @@
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "src/user/events/IEventsEmitter.ts",
-            "line": 3,
-            "column": 1,
-            "message": "Prefer default export on a file with single export."
-          },
-          {
             "file": "src/user/events/emitter/AnalyticsLogger.ts",
-            "line": 6,
+            "line": 7,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -693,6 +717,12 @@
           {
             "file": "src/utils/CaptainInstaller.ts",
             "line": 275,
+            "column": 1,
+            "message": "Prefer default export on a file with single export."
+          },
+          {
+            "file": "src/utils/DockerComposeCapabilities.ts",
+            "line": 41,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -718,19 +748,13 @@
         ]
       },
       "4-space": {
-        "count": 12,
+        "count": 16,
         "samples": [
           {
             "file": "src/docker/DockerApi.ts",
-            "line": 751,
+            "line": 762,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 34-space indentation."
-          },
-          {
-            "file": "src/docker/ServiceRuntime.ts",
-            "line": 80,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 10-space indentation."
           },
           {
             "file": "src/handlers/users/apps/appdata/AppDataHandler.ts",
@@ -739,20 +763,20 @@
             "message": "Expected 4-space indentation, but file uses 22-space indentation."
           },
           {
-            "file": "src/models/IOneClickAppModels.ts",
-            "line": 26,
+            "file": "src/models/AppDefinition.ts",
+            "line": 119,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 14-space indentation."
           },
           {
             "file": "src/user/oneclick/OneClickAppDeployManager.ts",
-            "line": 216,
+            "line": 234,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 42-space indentation."
           },
           {
             "file": "src/user/system/CaptainManager.ts",
-            "line": 823,
+            "line": 913,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 18-space indentation."
           },
@@ -763,8 +787,14 @@
             "message": "Expected 4-space indentation, but file uses 30-space indentation."
           },
           {
+            "file": "src/utils/ClusterSsh.ts",
+            "line": 74,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 38-space indentation."
+          },
+          {
             "file": "tests/AppRuntime.test.ts",
-            "line": 334,
+            "line": 342,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 22-space indentation."
           },
@@ -783,7 +813,7 @@
         ]
       },
       "tab": {
-        "count": 152,
+        "count": 169,
         "samples": [
           {
             "file": "dev-scripts/clear-custom-nginx.js",
@@ -792,50 +822,50 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/docker/DockerUtils.ts",
-            "line": 9,
+            "file": "src/docker/DockerApi.ts",
+            "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/models/GoAccessInfo.ts",
+            "file": "src/models/DockerService.ts",
             "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/models/UserJwt.ts",
-            "line": 2,
+            "file": "src/routes/login/LoginRouter.ts",
+            "line": 8,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/server.ts",
-            "line": 17,
+            "file": "src/user/FeatureFlags.ts",
+            "line": 7,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/user/oneclick/OneClickAppDeploymentHelper.ts",
+            "file": "src/user/system/BackupManager.ts",
+            "line": 30,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "src/utils/FileSystemUtils.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "tests/CustomDomainUniqueness.test.ts",
             "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/utils/ComposeAppConfig.ts",
-            "line": 8,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "tests/CertCommandGenerator.test.ts",
-            "line": 2,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "tests/LoadBalancerManagerRenewal.test.ts",
-            "line": 8,
+            "file": "tests/OneClickAppDeployManager.test.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -850,7 +880,7 @@
     },
     "quotes": {
       "double": {
-        "count": 4100,
+        "count": 5654,
         "samples": [
           {
             "file": "dev-scripts/clear-custom-nginx.js",
@@ -859,51 +889,51 @@
             "message": "Strings must use doublequote."
           },
           {
-            "file": "src/docker/DockerBuildOutput.ts",
-            "line": 241,
-            "column": 29,
+            "file": "src/docker/DockerApi.ts",
+            "line": 1675,
+            "column": 39,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "src/routes/user/system/SystemRouter.ts",
-            "line": 11,
-            "column": 48,
-            "message": "Strings must use doublequote."
-          },
-          {
-            "file": "src/user/pro/OtpAuthenticator.ts",
-            "line": 16,
-            "column": 59,
-            "message": "Strings must use doublequote."
-          },
-          {
-            "file": "src/user/system/VersionManager.ts",
+            "file": "src/server.ts",
             "line": 6,
-            "column": 20,
+            "column": 23,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/AppRuntime.test.ts",
-            "line": 75,
-            "column": 11,
+            "file": "src/user/system/DiskCleanupManager.ts",
+            "line": 4,
+            "column": 23,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/CustomDomainUniqueness.test.ts",
-            "line": 31,
-            "column": 60,
+            "file": "src/utils/GitHelper.ts",
+            "line": 129,
+            "column": 31,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/LoadBalancerManagerRenewal.test.ts",
-            "line": 55,
-            "column": 13,
+            "file": "tests/ComposeAppConfig.test.ts",
+            "line": 200,
+            "column": 54,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/ProjectNames.test.ts",
-            "line": 32,
-            "column": 9,
+            "file": "tests/DownloadRouter.test.ts",
+            "line": 27,
+            "column": 10,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "tests/OneClickAppDeployManager.test.ts",
+            "line": 471,
+            "column": 21,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "tests/ProjectSorter.test.ts",
+            "line": 131,
+            "column": 34,
             "message": "Strings must use doublequote."
           },
           {
@@ -915,12 +945,12 @@
         ]
       },
       "single": {
-        "count": 56,
+        "count": 63,
         "samples": [
           {
-            "file": "jest.config.js",
-            "line": 6,
-            "column": 9,
+            "file": "dev-scripts/test-compose-command-entrypoint-docker.js",
+            "line": 263,
+            "column": 30,
             "message": "Strings must use singlequote."
           },
           {
@@ -930,45 +960,45 @@
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/app.ts",
+            "file": "src/datastore/AppsDataStore.ts",
             "line": 163,
-            "column": 13,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "src/user/oneclick/OneClickAppDeployManager.ts",
-            "line": 82,
-            "column": 24,
+            "column": 33,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/user/pro/ProManager.ts",
-            "line": 201,
-            "column": 53,
+            "line": 138,
+            "column": 45,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "src/utils/CaptainInstaller.ts",
+            "line": 188,
+            "column": 21,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "src/utils/DockerComposeToServiceOverride.ts",
+            "line": 323,
+            "column": 20,
             "message": "Strings must use singlequote."
           },
           {
             "file": "tests/GitHelper.test.ts",
-            "line": 32,
+            "line": 36,
+            "column": 19,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "tests/GitHelper.test.ts",
+            "line": 60,
             "column": 17,
             "message": "Strings must use singlequote."
           },
           {
             "file": "tests/GitHelper.test.ts",
-            "line": 55,
+            "line": 167,
             "column": 15,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tests/GitHelper.test.ts",
-            "line": 152,
-            "column": 15,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "tests/GitHelper.test.ts",
-            "line": 168,
-            "column": 19,
             "message": "Strings must use singlequote."
           },
           {
@@ -1030,7 +1060,7 @@
     },
     "semi": {
       "always": {
-        "count": 7377,
+        "count": 8944,
         "samples": [
           {
             "file": "dev-scripts/clear-pro-config.js",
@@ -1040,50 +1070,50 @@
           },
           {
             "file": "src/datastore/RegistriesDataStore.ts",
-            "line": 284,
-            "column": 35,
+            "line": 71,
+            "column": 47,
             "message": "Missing semicolon."
           },
           {
-            "file": "src/injection/Injector.ts",
-            "line": 58,
-            "column": 47,
+            "file": "src/injection/InjectionExtractor.ts",
+            "line": 27,
+            "column": 10,
             "message": "Missing semicolon."
           },
           {
             "file": "src/routes/user/system/SystemRouter.ts",
-            "line": 17,
-            "column": 42,
+            "line": 398,
+            "column": 26,
             "message": "Missing semicolon."
           },
           {
-            "file": "src/user/ServiceManager.ts",
-            "line": 429,
-            "column": 47,
+            "file": "src/user/UserManagerProvider.ts",
+            "line": 2,
+            "column": 58,
             "message": "Missing semicolon."
           },
           {
-            "file": "src/user/system/BackupManager.ts",
-            "line": 625,
-            "column": 19,
+            "file": "src/user/system/CertbotManager.ts",
+            "line": 233,
+            "column": 23,
             "message": "Missing semicolon."
           },
           {
-            "file": "src/user/system/LoadBalancerManager.ts",
-            "line": 487,
-            "column": 40,
+            "file": "src/utils/DockerComposeToServiceOverride.ts",
+            "line": 230,
+            "column": 64,
             "message": "Missing semicolon."
           },
           {
-            "file": "tests/AppRuntime.test.ts",
-            "line": 77,
-            "column": 2,
+            "file": "tests/DiskUsage.test.ts",
+            "line": 267,
+            "column": 59,
             "message": "Missing semicolon."
           },
           {
-            "file": "tests/OneClickAppDeployManager.test.ts",
-            "line": 207,
-            "column": 19,
+            "file": "tests/OneClickAppRouter.test.ts",
+            "line": 469,
+            "column": 46,
             "message": "Missing semicolon."
           },
           {

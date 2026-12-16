@@ -1,11 +1,11 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "2a343ed2a4ffbea73fb83862ee1e317662292481",
-  "analyzedCommitDate": "2026-11-20T17:34:58.000Z",
+  "analyzedCommit": "e3309646b9165cffa3e0af305d9c01f6167bc2da",
+  "analyzedCommitDate": "2026-12-15T01:01:51.000Z",
   "checks": {
     "array-type": {
       "array": {
-        "count": 37,
+        "count": 38,
         "samples": [
           {
             "file": "packages/bench/error-construction-breakdown.ts",
@@ -38,10 +38,10 @@
             "message": "Array type using 'Array<any>' is forbidden. Use 'any[]' instead."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/assignability.test.ts",
-            "line": 62,
-            "column": 43,
-            "message": "Array type using 'Array<unknown>' is forbidden. Use 'unknown[]' instead."
+            "file": "packages/zod/src/v4/classic/tests/detached-methods.test.ts",
+            "line": 171,
+            "column": 17,
+            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/to-json-schema.test.ts",
@@ -63,14 +63,14 @@
           },
           {
             "file": "packages/zod/src/v4/mini/schemas.ts",
-            "line": 1381,
+            "line": 1401,
             "column": 12,
             "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
           }
         ]
       },
       "generic": {
-        "count": 646,
+        "count": 684,
         "samples": [
           {
             "file": "packages/bench/bench-invalid.ts",
@@ -79,52 +79,52 @@
             "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
           },
           {
-            "file": "packages/bench/validate-abort-sweep.ts",
-            "line": 17,
-            "column": 14,
-            "message": "Array type using 'Case[]' is forbidden. Use 'Array<Case>' instead."
-          },
-          {
-            "file": "packages/zod/src/v3/benchmarks/index.ts",
-            "line": 13,
+            "file": "packages/bench/validate-vs-safeparse.ts",
+            "line": 177,
             "column": 13,
-            "message": "Array type using 'Benchmark.Suite[]' is forbidden. Use 'Array<Benchmark.Suite>' instead."
+            "message": "Array type using 'Row[]' is forbidden. Use 'Array<Row>' instead."
           },
           {
-            "file": "packages/zod/src/v4/classic/from-json-schema.ts",
-            "line": 245,
-            "column": 18,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
-            "file": "packages/zod/src/v4/classic/tests/error.test.ts",
-            "line": 1030,
-            "column": 17,
+            "file": "packages/zod/src/v3/helpers/parseUtil.ts",
+            "line": 44,
+            "column": 9,
             "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
-            "file": "packages/zod/src/v4/core/checks.ts",
-            "line": 25,
-            "column": 13,
-            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
+            "file": "packages/zod/src/v4/classic/schemas.ts",
+            "line": 1812,
+            "column": 32,
+            "message": "Array type using 'core.$ZodType[]' is forbidden. Use 'Array<core.$ZodType>' instead."
           },
           {
-            "file": "packages/zod/src/v4/core/json-schema.ts",
-            "line": 96,
-            "column": 38,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+            "file": "packages/zod/src/v4/classic/tests/function.test.ts",
+            "line": 78,
+            "column": 61,
+            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
+          },
+          {
+            "file": "packages/zod/src/v4/core/compile.ts",
+            "line": 600,
+            "column": 58,
+            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
+          },
+          {
+            "file": "packages/zod/src/v4/core/memoizer.ts",
+            "line": 54,
+            "column": 79,
+            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
           },
           {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 4736,
+            "line": 4776,
             "column": 80,
             "message": "Array type using 'checks.$ZodCheck[]' is forbidden. Use 'Array<checks.$ZodCheck>' instead."
           },
           {
             "file": "packages/zod/src/v4/core/util.ts",
-            "line": 963,
-            "column": 15,
-            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
+            "line": 964,
+            "column": 81,
+            "message": "Array type using 'errors.$ZodRawIssue[]' is forbidden. Use 'Array<errors.$ZodRawIssue>' instead."
           },
           {
             "file": "scripts/write-stub-package-jsons.ts",
@@ -137,7 +137,7 @@
     },
     "consistent-generic-constructors": {
       "constructor": {
-        "count": 8,
+        "count": 9,
         "samples": [
           {
             "file": "packages/zod/src/v3/types.ts",
@@ -147,7 +147,13 @@
           },
           {
             "file": "packages/zod/src/v4/core/compile.ts",
-            "line": 766,
+            "line": 399,
+            "column": 12,
+            "message": "The generic type arguments should be specified as part of the constructor type arguments."
+          },
+          {
+            "file": "packages/zod/src/v4/core/compile.ts",
+            "line": 1086,
             "column": 26,
             "message": "The generic type arguments should be specified as part of the constructor type arguments."
           },
@@ -159,7 +165,7 @@
           },
           {
             "file": "packages/zod/src/v4/core/memoizer.ts",
-            "line": 100,
+            "line": 140,
             "column": 16,
             "message": "The generic type arguments should be specified as part of the constructor type arguments."
           },
@@ -177,20 +183,20 @@
           },
           {
             "file": "packages/zod/src/v4/core/util.ts",
-            "line": 644,
+            "line": 670,
             "column": 30,
             "message": "The generic type arguments should be specified as part of the constructor type arguments."
           },
           {
             "file": "packages/zod/src/v4/core/util.ts",
-            "line": 645,
+            "line": 671,
             "column": 28,
             "message": "The generic type arguments should be specified as part of the constructor type arguments."
           }
         ]
       },
       "type-annotation": {
-        "count": 36,
+        "count": 39,
         "samples": [
           {
             "file": "packages/bench/compile-vs-arktype.ts",
@@ -211,32 +217,32 @@
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/recursive-types.test.ts",
-            "line": 554,
-            "column": 35,
+            "file": "packages/zod/src/v4/classic/tests/in-out.test.ts",
+            "line": 42,
+            "column": 28,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "packages/zod/src/v4/core/errors.ts",
+            "line": 259,
+            "column": 55,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
             "file": "packages/zod/src/v4/core/json-schema-processors.ts",
-            "line": 214,
-            "column": 29,
-            "message": "The generic type arguments should be specified as part of the type annotation."
-          },
-          {
-            "file": "packages/zod/src/v4/core/json-schema-processors.ts",
-            "line": 657,
+            "line": 660,
             "column": 27,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 2908,
+            "line": 2917,
             "column": 28,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
             "file": "packages/zod/src/v4/core/to-json-schema.ts",
-            "line": 317,
+            "line": 320,
             "column": 29,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
@@ -267,7 +273,7 @@
           },
           {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 1945,
+            "line": 1951,
             "column": 7,
             "message": "A record is preferred over an index signature."
           },
@@ -322,7 +328,7 @@
         ]
       },
       "index-signature": {
-        "count": 360,
+        "count": 376,
         "samples": [
           {
             "file": "packages/bench/compile-object-build.ts",
@@ -332,20 +338,20 @@
           },
           {
             "file": "packages/bench/compile-validate-vs-parse.ts",
-            "line": 63,
-            "column": 25,
+            "line": 86,
+            "column": 24,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "packages/zod/src/v4/classic/schemas.ts",
-            "line": 1614,
+            "line": 1639,
             "column": 15,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/object.test.ts",
-            "line": 560,
-            "column": 37,
+            "line": 223,
+            "column": 44,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -356,18 +362,18 @@
           },
           {
             "file": "packages/zod/src/v4/core/json-schema.ts",
-            "line": 71,
-            "column": 22,
+            "line": 60,
+            "column": 11,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "packages/zod/src/v4/core/tests/compile.test.ts",
-            "line": 1734,
-            "column": 14,
+            "line": 1291,
+            "column": 15,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "packages/zod/src/v4/locales/az.ts",
+            "file": "packages/zod/src/v4/locales/ar.ts",
             "line": 6,
             "column": 18,
             "message": "An index signature is preferred over a record."
@@ -389,7 +395,7 @@
     },
     "consistent-type-definitions": {
       "interface": {
-        "count": 109,
+        "count": 110,
         "samples": [
           {
             "file": "packages/bench/compile-output.ts",
@@ -422,20 +428,20 @@
             "message": "Use `interface` instead of `type`."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/error.test.ts",
-            "line": 1023,
-            "column": 5,
-            "message": "Use `interface` instead of `type`."
-          },
-          {
-            "file": "packages/zod/src/v4/classic/tests/recursive-types.test.ts",
-            "line": 470,
+            "file": "packages/zod/src/v4/classic/tests/from-json-schema.test.ts",
+            "line": 585,
             "column": 3,
             "message": "Use `interface` instead of `type`."
           },
           {
+            "file": "packages/zod/src/v4/classic/tests/to-json-schema-methods.test.ts",
+            "line": 339,
+            "column": 7,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 1940,
+            "line": 1946,
             "column": 1,
             "message": "Use `interface` instead of `type`."
           },
@@ -454,7 +460,7 @@
         ]
       },
       "type": {
-        "count": 707,
+        "count": 708,
         "samples": [
           {
             "file": "packages/bench/compile-matrix.ts",
@@ -464,49 +470,49 @@
           },
           {
             "file": "packages/zod/src/v3/types.ts",
-            "line": 3691,
+            "line": 3811,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/zod/src/v4/classic/schemas.ts",
-            "line": 1484,
+            "line": 1505,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/zod/src/v4/core/checks.ts",
-            "line": 547,
+            "line": 552,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "packages/zod/src/v4/core/memoizer.ts",
-            "line": 12,
-            "column": 1,
-            "message": "Use `type` instead of `interface`."
-          },
-          {
-            "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 962,
+            "file": "packages/zod/src/v4/core/json-schema.ts",
+            "line": 146,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 2821,
+            "line": 964,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 5060,
+            "line": 2812,
+            "column": 8,
+            "message": "Use `type` instead of `interface`."
+          },
+          {
+            "file": "packages/zod/src/v4/core/schemas.ts",
+            "line": 5100,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/zod/src/v4/mini/schemas.ts",
-            "line": 402,
+            "line": 385,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
@@ -599,7 +605,7 @@
     },
     "func-style": {
       "expression": {
-        "count": 983,
+        "count": 1016,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -608,50 +614,50 @@
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/bench/memory/retainers.ts",
-            "line": 35,
-            "column": 8,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "packages/zod/src/v3/tests/optional.test.ts",
-            "line": 6,
+            "file": "packages/bench/memory/snapshot.ts",
+            "line": 36,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
+            "file": "packages/zod/src/v3/types.ts",
+            "line": 673,
+            "column": 8,
+            "message": "Expected a function expression."
+          },
+          {
             "file": "packages/zod/src/v4/classic/schemas.ts",
-            "line": 2005,
+            "line": 2367,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "packages/zod/src/v4/core/api.ts",
-            "line": 1021,
+            "line": 1157,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "packages/zod/src/v4/core/compile.ts",
-            "line": 2150,
+            "line": 2292,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/zod/src/v4/core/tests/compile-generative.test.ts",
-            "line": 366,
+            "file": "packages/zod/src/v4/core/tests/compile-differential.test.ts",
+            "line": 1142,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/zod/src/v4/core/visit.ts",
-            "line": 59,
-            "column": 3,
+            "file": "packages/zod/src/v4/core/util.ts",
+            "line": 1217,
+            "column": 33,
             "message": "Expected a function expression."
           },
           {
             "file": "packages/zod/src/v4/mini/schemas.ts",
-            "line": 557,
+            "line": 494,
             "column": 8,
             "message": "Expected a function expression."
           },
@@ -664,7 +670,7 @@
         ]
       },
       "declaration": {
-        "count": 518,
+        "count": 527,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -674,49 +680,49 @@
           },
           {
             "file": "packages/bench/validate-abort-sweep.ts",
-            "line": 74,
+            "line": 78,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/zod/src/v3/tests/function.test.ts",
-            "line": 132,
+            "file": "packages/zod/src/v3/tests/object-augmentation.test.ts",
+            "line": 23,
             "column": 9,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/zod/src/v3/tests/primitive.test.ts",
-            "line": 328,
+            "line": 338,
             "column": 9,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/cyclic-data.test.ts",
-            "line": 414,
-            "column": 9,
+            "line": 554,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/to-json-schema.test.ts",
-            "line": 3437,
-            "column": 9,
+            "line": 32,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/zod/src/v4/core/json-schema-processors.ts",
-            "line": 340,
+            "line": 275,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
             "file": "packages/zod/src/v4/core/schemas.ts",
-            "line": 1869,
-            "column": 7,
+            "line": 280,
+            "column": 13,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/zod/src/v4/locales/hy.ts",
-            "line": 24,
+            "file": "packages/zod/src/v4/locales/hu.ts",
+            "line": 5,
             "column": 7,
             "message": "Expected a function declaration."
           },
@@ -898,7 +904,7 @@
         ]
       },
       "4-space": {
-        "count": 497,
+        "count": 498,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -931,14 +937,14 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/description.test.ts",
-            "line": 14,
+            "file": "packages/zod/src/v4/classic/tests/describe-meta-checks.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/string.test.ts",
-            "line": 16,
+            "file": "packages/zod/src/v4/classic/tests/string-formats.test.ts",
+            "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -963,7 +969,7 @@
         ]
       },
       "tab": {
-        "count": 497,
+        "count": 498,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -996,14 +1002,14 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/description.test.ts",
-            "line": 14,
+            "file": "packages/zod/src/v4/classic/tests/describe-meta-checks.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/string.test.ts",
-            "line": 16,
+            "file": "packages/zod/src/v4/classic/tests/string-formats.test.ts",
+            "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -1030,7 +1036,7 @@
     },
     "quotes": {
       "double": {
-        "count": 667,
+        "count": 671,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -1046,38 +1052,38 @@
           },
           {
             "file": "packages/zod/src/v3/tests/string.test.ts",
-            "line": 108,
+            "line": 109,
             "column": 5,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/codec.test.ts",
-            "line": 398,
+            "line": 407,
             "column": 55,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/string.test.ts",
-            "line": 137,
+            "line": 132,
             "column": 5,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/string.test.ts",
-            "line": 229,
+            "line": 224,
             "column": 5,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/template-literal.test.ts",
-            "line": 592,
-            "column": 69,
+            "line": 588,
+            "column": 68,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/zod/src/v4/core/tests/compile-differential.test.ts",
-            "line": 782,
-            "column": 16,
+            "line": 736,
+            "column": 31,
             "message": "Strings must use doublequote."
           },
           {
@@ -1095,7 +1101,7 @@
         ]
       },
       "single": {
-        "count": 29090,
+        "count": 29429,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -1104,51 +1110,51 @@
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/resolution/src/index.cts",
-            "line": 17,
-            "column": 31,
+            "file": "packages/resolution/src/index.ts",
+            "line": 7,
+            "column": 21,
             "message": "Strings must use singlequote."
           },
           {
             "file": "packages/zod/src/v3/types.ts",
-            "line": 1097,
-            "column": 35,
+            "line": 1400,
+            "column": 33,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/error-utils.test.ts",
-            "line": 834,
-            "column": 35,
+            "file": "packages/zod/src/v4/classic/tests/error.test.ts",
+            "line": 251,
+            "column": 23,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/zod/src/v4/classic/tests/prefault.test.ts",
-            "line": 143,
-            "column": 27,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "packages/zod/src/v4/classic/tests/to-json-schema.test.ts",
-            "line": 3585,
+            "file": "packages/zod/src/v4/classic/tests/pipe.test.ts",
+            "line": 55,
             "column": 6,
             "message": "Strings must use singlequote."
           },
           {
+            "file": "packages/zod/src/v4/classic/tests/to-json-schema.test.ts",
+            "line": 3575,
+            "column": 90,
+            "message": "Strings must use singlequote."
+          },
+          {
             "file": "packages/zod/src/v4/core/tests/compile-differential.test.ts",
-            "line": 321,
-            "column": 9,
+            "line": 307,
+            "column": 6,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/zod/src/v4/locales/ckb.ts",
-            "line": 82,
-            "column": 12,
+            "file": "packages/zod/src/v4/locales/ca.ts",
+            "line": 104,
+            "column": 137,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/zod/src/v4/locales/ro.ts",
-            "line": 29,
-            "column": 11,
+            "file": "packages/zod/src/v4/locales/pt.ts",
+            "line": 136,
+            "column": 48,
             "message": "Strings must use singlequote."
           },
           {
@@ -1613,7 +1619,7 @@
         ]
       },
       "never": {
-        "count": 36056,
+        "count": 36650,
         "samples": [
           {
             "file": ".claude/skills/triage/scripts/reindex.mjs",
@@ -1623,50 +1629,50 @@
           },
           {
             "file": "packages/zod/src/v3/ZodError.ts",
-            "line": 211,
-            "column": 27,
+            "line": 279,
+            "column": 4,
             "message": "Extra semicolon."
           },
           {
-            "file": "packages/zod/src/v3/tests/transformer.test.ts",
-            "line": 91,
-            "column": 55,
+            "file": "packages/zod/src/v3/tests/tuple.test.ts",
+            "line": 64,
+            "column": 33,
             "message": "Extra semicolon."
           },
           {
             "file": "packages/zod/src/v4/classic/tests/cyclic-data.test.ts",
-            "line": 48,
-            "column": 14,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/zod/src/v4/classic/tests/index.test.ts",
-            "line": 653,
+            "line": 411,
             "column": 3,
             "message": "Extra semicolon."
           },
           {
+            "file": "packages/zod/src/v4/classic/tests/index.test.ts",
+            "line": 795,
+            "column": 31,
+            "message": "Extra semicolon."
+          },
+          {
             "file": "packages/zod/src/v4/classic/tests/string.test.ts",
-            "line": 476,
-            "column": 64,
+            "line": 584,
+            "column": 60,
             "message": "Extra semicolon."
           },
           {
             "file": "packages/zod/src/v4/core/compile.ts",
-            "line": 1228,
-            "column": 102,
+            "line": 1502,
+            "column": 18,
             "message": "Extra semicolon."
           },
           {
             "file": "packages/zod/src/v4/core/tests/compile.test.ts",
-            "line": 825,
-            "column": 38,
+            "line": 697,
+            "column": 37,
             "message": "Extra semicolon."
           },
           {
-            "file": "packages/zod/src/v4/locales/ms.ts",
-            "line": 15,
-            "column": 35,
+            "file": "packages/zod/src/v4/locales/lt.ts",
+            "line": 211,
+            "column": 159,
             "message": "Extra semicolon."
           },
           {

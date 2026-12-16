@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "31115e00186f6443919b376c6835d1a3c2644b61",
-  "analyzedCommitDate": "2026-11-20T11:22:04.000Z",
+  "analyzedCommit": "76ab8b1a32d60405758219de7ac9c06da6dc1481",
+  "analyzedCommitDate": "2026-12-15T21:47:22.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -9,7 +9,7 @@
         "samples": []
       },
       "generic": {
-        "count": 278,
+        "count": 288,
         "samples": [
           {
             "file": "cli/src/android/common.ts",
@@ -19,51 +19,51 @@
           },
           {
             "file": "cli/src/common.ts",
-            "line": 311,
-            "column": 52,
+            "line": 319,
+            "column": 61,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "cli/src/cordova.ts",
-            "line": 389,
-            "column": 21,
+            "line": 402,
+            "column": 91,
             "message": "Array type using 'any[]' is forbidden. Use 'Array<any>' instead."
           },
           {
-            "file": "cli/src/framework-configs.ts",
-            "line": 98,
-            "column": 43,
+            "file": "cli/src/ios/common.ts",
+            "line": 31,
+            "column": 17,
+            "message": "Array type using 'CheckFunction[]' is forbidden. Use 'Array<CheckFunction>' instead."
+          },
+          {
+            "file": "cli/src/tasks/migrate-edge-to-edge.ts",
+            "line": 9,
+            "column": 12,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "cli/src/tasks/copy.ts",
-            "line": 250,
-            "column": 42,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+            "file": "cli/src/util/cli.ts",
+            "line": 11,
+            "column": 26,
+            "message": "Array type using 'any[]' is forbidden. Use 'Array<any>' instead."
           },
           {
-            "file": "cli/src/telemetry.ts",
-            "line": 494,
-            "column": 16,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
-            "file": "cli/src/util/fs.ts",
-            "line": 38,
-            "column": 83,
+            "file": "cli/src/util/iosplugin.ts",
+            "line": 12,
+            "column": 66,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "cli/src/util/spm.ts",
-            "line": 60,
-            "column": 95,
+            "line": 406,
+            "column": 68,
             "message": "Array type using 'Plugin[]' is forbidden. Use 'Array<Plugin>' instead."
           },
           {
-            "file": "cli/test/run-context/fixtures.ts",
-            "line": 47,
-            "column": 24,
-            "message": "Array type using 'readonly RunContextFixture[]' is forbidden. Use 'ReadonlyArray<RunContextFixture>' instead."
+            "file": "cli/test/xcode.spec.ts",
+            "line": 241,
+            "column": 49,
+            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
             "file": "core/src/web-plugin.ts",
@@ -87,7 +87,7 @@
         ]
       },
       "type-annotation": {
-        "count": 4,
+        "count": 8,
         "samples": [
           {
             "file": "cli/src/run-context/declared.ts",
@@ -102,9 +102,27 @@
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
+            "file": "cli/src/util/capacitor-package.ts",
+            "line": 199,
+            "column": 24,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
             "file": "cli/src/util/cordova-ios.ts",
-            "line": 436,
+            "line": 435,
             "column": 27,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "core/display-features.ts",
+            "line": 74,
+            "column": 23,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "core/display-features.ts",
+            "line": 175,
+            "column": 35,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
@@ -112,13 +130,19 @@
             "line": 48,
             "column": 36,
             "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "core/src/tests/http-bridge.spec.ts",
+            "line": 37,
+            "column": 30,
+            "message": "The generic type arguments should be specified as part of the type annotation."
           }
         ]
       }
     },
     "consistent-indexed-object-style": {
       "record": {
-        "count": 30,
+        "count": 31,
         "samples": [
           {
             "file": "cli/src/cordova.ts",
@@ -134,13 +158,13 @@
           },
           {
             "file": "cli/src/declarations.ts",
-            "line": 570,
-            "column": 27,
+            "line": 593,
+            "column": 28,
             "message": "A record is preferred over an index signature."
           },
           {
             "file": "cli/src/declarations.ts",
-            "line": 856,
+            "line": 915,
             "column": 21,
             "message": "A record is preferred over an index signature."
           },
@@ -164,8 +188,8 @@
           },
           {
             "file": "core/src/definitions-internal.ts",
-            "line": 140,
-            "column": 14,
+            "line": 27,
+            "column": 7,
             "message": "A record is preferred over an index signature."
           },
           {
@@ -183,18 +207,12 @@
         ]
       },
       "index-signature": {
-        "count": 11,
+        "count": 15,
         "samples": [
           {
             "file": "cli/src/run-context/registry.ts",
             "line": 31,
             "column": 39,
-            "message": "An index signature is preferred over a record."
-          },
-          {
-            "file": "cli/src/run-context/version.ts",
-            "line": 73,
-            "column": 30,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -210,9 +228,9 @@
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "cli/src/telemetry.ts",
-            "line": 273,
-            "column": 12,
+            "file": "cli/src/util/xcode.ts",
+            "line": 182,
+            "column": 60,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -224,13 +242,19 @@
           {
             "file": "cli/test/telemetry.spec.ts",
             "line": 24,
-            "column": 29,
+            "column": 59,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "cli/test/telemetry.spec.ts",
-            "line": 24,
-            "column": 59,
+            "file": "cli/test/update.ios.spm-plugins.spec.ts",
+            "line": 53,
+            "column": 12,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "cli/test/update.ios.spm-plugins.spec.ts",
+            "line": 75,
+            "column": 20,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -240,9 +264,9 @@
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "cli/test/xcode.spec.ts",
-            "line": 252,
-            "column": 38,
+            "file": "core/src/tests/http-bridge.spec.ts",
+            "line": 38,
+            "column": 28,
             "message": "An index signature is preferred over a record."
           }
         ]
@@ -261,7 +285,7 @@
         ]
       },
       "type": {
-        "count": 84,
+        "count": 90,
         "samples": [
           {
             "file": "cli/src/android/network-security-config.ts",
@@ -271,32 +295,32 @@
           },
           {
             "file": "cli/src/definitions.ts",
-            "line": 28,
+            "line": 32,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "cli/src/ipc.ts",
-            "line": 18,
+            "file": "cli/src/plugin.ts",
+            "line": 26,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "cli/src/tasks/build.ts",
+            "file": "cli/src/tasks/copy.ts",
+            "line": 279,
+            "column": 1,
+            "message": "Use `type` instead of `interface`."
+          },
+          {
+            "file": "cli/src/util/capacitor-package.ts",
+            "line": 291,
+            "column": 1,
+            "message": "Use `type` instead of `interface`."
+          },
+          {
+            "file": "core/display-features.ts",
             "line": 8,
-            "column": 8,
-            "message": "Use `type` instead of `interface`."
-          },
-          {
-            "file": "cli/src/telemetry.ts",
-            "line": 30,
-            "column": 8,
-            "message": "Use `type` instead of `interface`."
-          },
-          {
-            "file": "cli/src/util/subprocess.ts",
-            "line": 3,
-            "column": 8,
+            "column": 1,
             "message": "Use `type` instead of `interface`."
           },
           {
@@ -306,14 +330,14 @@
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "core/src/definitions-internal.ts",
-            "line": 3,
+            "file": "core/src/core-plugins.ts",
+            "line": 620,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "core/src/definitions-internal.ts",
-            "line": 190,
+            "line": 143,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
@@ -332,7 +356,7 @@
         "samples": []
       },
       "no-type-imports": {
-        "count": 124,
+        "count": 128,
         "samples": [
           {
             "file": "cli/src/android/add.ts",
@@ -347,43 +371,43 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "cli/src/ios/common.ts",
-            "line": 13,
+            "file": "cli/src/ios/doctor.ts",
+            "line": 2,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "cli/src/tasks/add.ts",
-            "line": 21,
+            "line": 22,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "cli/src/tasks/migrate-to-modern-project.ts",
+            "file": "cli/src/tasks/migrate.ts",
+            "line": 8,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "cli/src/util/iosplugin.ts",
             "line": 5,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "cli/src/util/cordova-ios.ts",
+            "file": "cli/test/capacitor-package.spec.ts",
             "line": 5,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "cli/src/util/xcode.ts",
-            "line": 4,
+            "file": "cli/test/run-cleartext-revert.spec.ts",
+            "line": 1,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "cli/test/migrate-swiftui-scan.spec.ts",
-            "line": 4,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "core/src/core-plugins.ts",
+            "file": "core/src/definitions.ts",
             "line": 1,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
@@ -399,58 +423,58 @@
     },
     "func-style": {
       "expression": {
-        "count": 504,
+        "count": 512,
         "samples": [
           {
             "file": "android/capacitor/src/main/assets/native-bridge.js",
-            "line": 809,
+            "line": 793,
             "column": 9,
             "message": "Expected a function expression."
           },
           {
             "file": "cli/src/common.ts",
-            "line": 138,
+            "line": 146,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "cli/src/cordova.ts",
-            "line": 464,
+            "line": 474,
+            "column": 8,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "cli/src/run-context/declared.ts",
+            "line": 23,
+            "column": 8,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "cli/src/tasks/migrate-debug-xcconfig.ts",
+            "line": 41,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "cli/src/plugin.ts",
-            "line": 196,
-            "column": 8,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "cli/src/tasks/list.ts",
-            "line": 12,
-            "column": 8,
-            "message": "Expected a function expression."
-          },
-          {
             "file": "cli/src/tasks/migrate.ts",
-            "line": 587,
+            "line": 714,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "cli/src/util/capacitor-package.ts",
-            "line": 165,
+            "line": 350,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "cli/src/util/spm.ts",
-            "line": 212,
+            "line": 259,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "cli/test/run-context/no-values.spec.ts",
+            "file": "cli/test/telemetry.spec.ts",
             "line": 19,
             "column": 1,
             "message": "Expected a function expression."
@@ -464,59 +488,59 @@
         ]
       },
       "declaration": {
-        "count": 146,
+        "count": 199,
         "samples": [
           {
-            "file": "android/capacitor/src/main/assets/native-bridge.js",
-            "line": 38,
+            "file": "android/capacitor/src/main/assets/display-features.js",
+            "line": 12,
             "column": 11,
             "message": "Expected a function declaration."
           },
           {
             "file": "android/capacitor/src/main/assets/native-bridge.js",
-            "line": 564,
-            "column": 31,
+            "line": 145,
+            "column": 15,
             "message": "Expected a function declaration."
           },
           {
-            "file": "cli/src/util/fs.ts",
-            "line": 10,
-            "column": 14,
+            "file": "cli/src/tasks/copy.ts",
+            "line": 216,
+            "column": 11,
             "message": "Expected a function declaration."
           },
           {
             "file": "core/cordova.js",
-            "line": 630,
+            "line": 875,
             "column": 13,
             "message": "Expected a function declaration."
           },
           {
             "file": "core/native-bridge.ts",
-            "line": 286,
-            "column": 9,
+            "line": 63,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "core/src/runtime.ts",
-            "line": 21,
-            "column": 9,
+            "file": "core/src/core-plugins.ts",
+            "line": 321,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "core/src/tests/plugin.spec.ts",
-            "line": 443,
-            "column": 9,
+            "file": "core/src/tests/display-features.spec.ts",
+            "line": 125,
+            "column": 11,
             "message": "Expected a function declaration."
           },
           {
-            "file": "ios/Sources/Capacitor/assets/native-bridge.js",
-            "line": 67,
+            "file": "ios/Sources/Capacitor/assets/display-features.js",
+            "line": 62,
             "column": 11,
             "message": "Expected a function declaration."
           },
           {
             "file": "ios/Sources/Capacitor/assets/native-bridge.js",
-            "line": 822,
+            "line": 308,
             "column": 19,
             "message": "Expected a function declaration."
           },
@@ -650,7 +674,7 @@
         ]
       },
       "4-space": {
-        "count": 145,
+        "count": 149,
         "samples": [
           {
             "file": "cli/src/android/add.ts",
@@ -665,43 +689,43 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "cli/src/run-context/types.ts",
+            "file": "cli/src/run-context/unknown.ts",
+            "line": 16,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "cli/src/tasks/migrate.ts",
+            "line": 26,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "cli/src/util/js.ts",
+            "line": 4,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "cli/test/android-cleartext.spec.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "cli/test/migrate-swiftui-scene-delegate.spec.ts",
+            "line": 41,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "cli/test/util.ts",
             "line": 18,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "cli/src/tasks/migrate-to-modern-project.ts",
-            "line": 9,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "cli/src/util/fs.ts",
-            "line": 7,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "cli/test/add.android.spec.ts",
-            "line": 4,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "cli/test/migrate-swiftui-detect.spec.ts",
-            "line": 6,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "cli/test/update.android.spec.ts",
-            "line": 4,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "core/src/tests/convert-file-src.spec.ts",
+            "file": "core/src/tests/events.spec.ts",
             "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
@@ -715,10 +739,10 @@
         ]
       },
       "tab": {
-        "count": 147,
+        "count": 153,
         "samples": [
           {
-            "file": "android/capacitor/src/main/assets/native-bridge.js",
+            "file": "android/capacitor/src/main/assets/display-features.js",
             "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
@@ -730,44 +754,44 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "cli/src/run-context/signals.ts",
-            "line": 11,
+            "file": "cli/src/run-context/types.ts",
+            "line": 18,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "cli/src/tasks/migrate-to-modern-project.ts",
-            "line": 9,
+            "file": "cli/src/tasks/migrate.ts",
+            "line": 26,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "cli/src/util/fs.ts",
-            "line": 7,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "cli/test/add.android.spec.ts",
+            "file": "cli/src/util/js.ts",
             "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "cli/test/migrate-swiftui-detect.spec.ts",
+            "file": "cli/test/android-cleartext.spec.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "cli/test/migrate-swiftui-scene-delegate.spec.ts",
+            "line": 18,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "cli/test/xcode.spec.ts",
             "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "cli/test/update.ios.spec.ts",
-            "line": 4,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "core/src/tests/events.spec.ts",
-            "line": 6,
+            "file": "core/src/tests/http-bridge.spec.ts",
+            "line": 12,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -782,60 +806,60 @@
     },
     "quotes": {
       "double": {
-        "count": 6280,
+        "count": 6756,
         "samples": [
           {
-            "file": "android/capacitor/src/main/assets/native-bridge.js",
+            "file": "android/capacitor/src/main/assets/display-features.js",
             "line": 6,
             "column": 5,
             "message": "Strings must use doublequote."
           },
           {
             "file": "cli/src/config.ts",
-            "line": 98,
-            "column": 97,
+            "line": 339,
+            "column": 10,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "cli/src/ios/update.ts",
-            "line": 210,
-            "column": 24,
+            "file": "cli/src/plugin.ts",
+            "line": 198,
+            "column": 35,
             "message": "Strings must use doublequote."
           },
           {
             "file": "cli/src/tasks/migrate.ts",
-            "line": 134,
+            "line": 490,
+            "column": 30,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "cli/src/util/xcode.ts",
+            "line": 6,
             "column": 24,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "cli/src/util/npm.ts",
-            "line": 20,
-            "column": 17,
+            "file": "cli/test/migrate-debug-xcconfig.spec.ts",
+            "line": 133,
+            "column": 61,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "cli/test/init.spec.ts",
+            "file": "cli/test/run-context/fixtures.ts",
             "line": 28,
-            "column": 28,
+            "column": 76,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "cli/test/migrate-swiftui-strip-guard.spec.ts",
-            "line": 10,
-            "column": 38,
+            "file": "cli/test/util.ts",
+            "line": 99,
+            "column": 33,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "cli/test/telemetry.spec.ts",
-            "line": 226,
-            "column": 36,
-            "message": "Strings must use doublequote."
-          },
-          {
-            "file": "core/src/core-plugins.ts",
-            "line": 189,
-            "column": 48,
+            "file": "core/src/tests/display-features.spec.ts",
+            "line": 6,
+            "column": 37,
             "message": "Strings must use doublequote."
           },
           {
@@ -847,7 +871,7 @@
         ]
       },
       "single": {
-        "count": 186,
+        "count": 183,
         "samples": [
           {
             "file": "android/capacitor/src/main/assets/native-bridge.js",
@@ -856,56 +880,56 @@
             "message": "Strings must use singlequote."
           },
           {
-            "file": "cli/src/config.ts",
-            "line": 409,
-            "column": 15,
+            "file": "cli/src/common.ts",
+            "line": 416,
+            "column": 48,
             "message": "Strings must use singlequote."
           },
           {
             "file": "cli/src/tasks/copy.ts",
-            "line": 257,
-            "column": 11,
+            "line": 236,
+            "column": 9,
             "message": "Strings must use singlequote."
           },
           {
             "file": "cli/src/tasks/migrate-swiftui.ts",
-            "line": 152,
+            "line": 151,
             "column": 11,
             "message": "Strings must use singlequote."
           },
           {
             "file": "cli/src/tasks/migrate.ts",
-            "line": 291,
-            "column": 23,
+            "line": 296,
+            "column": 15,
             "message": "Strings must use singlequote."
           },
           {
             "file": "cli/src/tasks/migrate.ts",
-            "line": 589,
-            "column": 5,
+            "line": 553,
+            "column": 79,
             "message": "Strings must use singlequote."
           },
           {
             "file": "cli/src/util/cordova-ios.ts",
-            "line": 240,
-            "column": 45,
+            "line": 133,
+            "column": 7,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "cli/test/build.ios.spec.ts",
-            "line": 19,
-            "column": 23,
+            "file": "cli/test/capacitor-package.spec.ts",
+            "line": 326,
+            "column": 20,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "cli/test/migrate-swiftui-scan.spec.ts",
-            "line": 161,
-            "column": 54,
+            "file": "cli/test/migrate-swiftui-stock-app-delegate.spec.ts",
+            "line": 142,
+            "column": 6,
             "message": "Strings must use singlequote."
           },
           {
             "file": "ios/Sources/Capacitor/assets/native-bridge.js",
-            "line": 995,
+            "line": 979,
             "column": 34,
             "message": "Strings must use singlequote."
           }
@@ -966,59 +990,59 @@
         "samples": []
       },
       "never": {
-        "count": 8891,
+        "count": 9781,
         "samples": [
           {
-            "file": "android/capacitor/src/main/assets/native-bridge.js",
-            "line": 1035,
+            "file": "android/capacitor/src/main/assets/display-features.js",
+            "line": 239,
             "column": 7,
             "message": "Extra semicolon."
           },
           {
             "file": "cli/src/common.ts",
-            "line": 274,
-            "column": 62,
+            "line": 214,
+            "column": 20,
             "message": "Extra semicolon."
           },
           {
-            "file": "cli/src/plugin.ts",
-            "line": 179,
-            "column": 25,
+            "file": "cli/src/run-context/signals.ts",
+            "line": 70,
+            "column": 32,
             "message": "Extra semicolon."
           },
           {
-            "file": "cli/src/tasks/migrate.ts",
-            "line": 669,
+            "file": "cli/src/tasks/sync.ts",
+            "line": 31,
+            "column": 109,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "cli/test/android-cleartext.spec.ts",
+            "line": 50,
+            "column": 61,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "cli/test/migrate-edge-to-edge.spec.ts",
+            "line": 91,
+            "column": 39,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "cli/test/telemetry.spec.ts",
+            "line": 301,
             "column": 6,
             "message": "Extra semicolon."
           },
           {
-            "file": "cli/src/util/spm.ts",
-            "line": 322,
-            "column": 31,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "cli/test/migrate-android-gradle.spec.ts",
-            "line": 207,
-            "column": 52,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "cli/test/npm.spec.ts",
-            "line": 127,
-            "column": 48,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "core/cordova.js",
-            "line": 1067,
+            "file": "core/native-bridge.ts",
+            "line": 231,
             "column": 6,
             "message": "Extra semicolon."
           },
           {
             "file": "core/src/tests/plugin.spec.ts",
-            "line": 29,
+            "line": 71,
             "column": 24,
             "message": "Extra semicolon."
           },

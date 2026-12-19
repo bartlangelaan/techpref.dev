@@ -1,11 +1,11 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "0f87d4695dbd90ca661b6f42c508acf846bf5f51",
-  "analyzedCommitDate": "2026-11-26T01:12:38.000Z",
+  "analyzedCommit": "c946b424e4ac480d30887017422732e9c15a00d8",
+  "analyzedCommitDate": "2026-12-19T01:11:04.000Z",
   "checks": {
     "array-type": {
       "array": {
-        "count": 175,
+        "count": 176,
         "samples": [
           {
             "file": "src/browser/glossary.ts",
@@ -38,10 +38,10 @@
             "message": "Array type using 'Array<SerializedWebSocketClient>' is forbidden. Use 'SerializedWebSocketClient[]' instead."
           },
           {
-            "file": "test/protocols/graphql/graphql-subscription.node.test.ts",
-            "line": 189,
-            "column": 57,
-            "message": "Array type using 'Array<unknown>' is forbidden. Use 'unknown[]' instead."
+            "file": "test/protocols/graphql/batched-queries.apollo.node.test.ts",
+            "line": 17,
+            "column": 53,
+            "message": "Array type using 'Array<RequestHandler>' is forbidden. Use 'RequestHandler[]' instead."
           },
           {
             "file": "test/protocols/http/response/response-cookies.node.test.ts",
@@ -170,7 +170,7 @@
           },
           {
             "file": "src/ws/ws.ts",
-            "line": 179,
+            "line": 180,
             "column": 51,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
@@ -351,7 +351,7 @@
           },
           {
             "file": "src/ws/ws.ts",
-            "line": 98,
+            "line": 99,
             "column": 8,
             "message": "Use `interface` instead of `type`."
           },
@@ -443,24 +443,24 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 20,
+        "count": 21,
         "samples": [
           {
-            "file": "test/msw-api/setup-worker/stop-multiple-tabs.pw.test.ts",
-            "line": 6,
+            "file": "test/msw-api/setup-worker/scenarios/navigation-multiple-tabs.pw.test.ts",
+            "line": 8,
             "column": 13,
             "message": "`import()` type annotations are forbidden."
           },
           {
-            "file": "test/protocols/http/navigate.pw.test.ts",
-            "line": 39,
-            "column": 13,
-            "message": "`import()` type annotations are forbidden."
+            "file": "test/protocols/graphql/batched-queries.apollo.node.test.ts",
+            "line": 7,
+            "column": 1,
+            "message": "Imports RequestHandler are only used as type."
           },
           {
             "file": "test/protocols/http/navigate.pw.test.ts",
-            "line": 41,
-            "column": 26,
+            "line": 40,
+            "column": 18,
             "message": "`import()` type annotations are forbidden."
           },
           {
@@ -477,13 +477,13 @@
           },
           {
             "file": "test/setup/playwright.ts",
-            "line": 61,
-            "column": 24,
+            "line": 60,
+            "column": 28,
             "message": "`import()` type annotations are forbidden."
           },
           {
             "file": "test/setup/playwright.ts",
-            "line": 63,
+            "line": 62,
             "column": 23,
             "message": "`import()` type annotations are forbidden."
           },
@@ -508,7 +508,7 @@
         ]
       },
       "no-type-imports": {
-        "count": 318,
+        "count": 326,
         "samples": [
           {
             "file": "config/plugins/rolldown/copy-worker-plugin.ts",
@@ -517,51 +517,51 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "src/core/experimental/frames/network-frame.ts",
-            "line": 3,
+            "file": "src/core/experimental/frames/websocket-frame.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "src/core/utils/internal/parse-multipart-data.ts",
-            "line": 2,
+            "file": "src/core/utils/response-decorators.ts",
+            "line": 1,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "src/graphql/graphql.ts",
-            "line": 1,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "src/node/glossary.ts",
-            "line": 3,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "src/ws/websocket-indexeddb-client-store.ts",
-            "line": 2,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "test/msw-api/setup-worker/stop/removes-all-listeners.pw.test.ts",
-            "line": 1,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "test/setup/playwright.ts",
-            "line": 11,
+            "line": 8,
             "column": 3,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "test/third-party/axios-upload.browser.test.ts",
+            "file": "src/node/glossary.ts",
+            "line": 6,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "src/ws/websocket-memory-client-store.ts",
             "line": 2,
             "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "test/msw-api/setup-worker/stop-multiple-tabs.pw.test.ts",
+            "line": 6,
+            "column": 13,
+            "message": "`import()` type annotations are forbidden."
+          },
+          {
+            "file": "test/setup/playwright.ts",
+            "line": 6,
+            "column": 3,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "test/third-party/axios-error-response.node.test.ts",
+            "line": 2,
+            "column": 17,
             "message": "Use an `import` instead of an `import type`."
           },
           {
@@ -575,7 +575,7 @@
     },
     "func-style": {
       "expression": {
-        "count": 213,
+        "count": 217,
         "samples": [
           {
             "file": "cli/init.js",
@@ -590,38 +590,38 @@
             "message": "Expected a function expression."
           },
           {
-            "file": "src/core/utils/internal/parse-multipart-data.ts",
-            "line": 46,
+            "file": "src/core/utils/internal/to-readonly-array.ts",
+            "line": 4,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "src/graphql/graphql-handler.test.ts",
-            "line": 25,
+            "line": 35,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/graphql/parse-graphql-request.ts",
-            "line": 121,
-            "column": 1,
+            "file": "src/http/http-handler.test.ts",
+            "line": 712,
+            "column": 3,
             "message": "Expected a function expression."
           },
           {
             "file": "src/ws/utils/attach-websocket-logger.ts",
-            "line": 238,
+            "line": 282,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "test/modules/node/esm-node.test.ts",
-            "line": 26,
+            "file": "test/msw-api/context/delay.node.test.ts",
+            "line": 21,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "test/protocols/http/response/generator.node.test.ts",
-            "line": 7,
+            "file": "test/protocols/sse/sse.server.connect.browser.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected a function expression."
           },
@@ -662,7 +662,7 @@
           },
           {
             "file": "src/ws/websocket-client-manager.ts",
-            "line": 134,
+            "line": 162,
             "column": 11,
             "message": "Expected a function declaration."
           },
@@ -825,14 +825,14 @@
         "samples": [
           {
             "file": "src/browser/sources/service-worker-source.ts",
-            "line": 239,
+            "line": 240,
             "column": 1,
             "message": "Expected 2-space indentation, but file uses 5-space indentation."
           }
         ]
       },
       "4-space": {
-        "count": 450,
+        "count": 455,
         "samples": [
           {
             "file": "cli/index.js",
@@ -847,20 +847,20 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "src/graphql/graphql-handler.ts",
-            "line": 3,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "src/ws/websocket-handler.test.ts",
+            "file": "src/graphql/graphql-subscription-event.ts",
             "line": 4,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/msw-api/setup-server/scenarios/graphql.node.test.ts",
-            "line": 8,
+            "file": "src/ws/websocket-handler.ts",
+            "line": 4,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "test/msw-api/setup-server/scenarios/http.node.test.ts",
+            "line": 11,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -871,20 +871,20 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/protocols/http/query-params-warning.test.ts",
-            "line": 7,
+            "file": "test/protocols/http/query.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/protocols/http/response/response-cookies.browser.test.ts",
-            "line": 6,
+            "file": "test/protocols/http/response/response-cookies.node.test.ts",
+            "line": 8,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "test/regressions/2799-vite-virtual-module.test.ts",
-            "line": 9,
+            "file": "test/regressions/2803-xhr-cors.node.test.ts",
+            "line": 8,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -897,7 +897,7 @@
         ]
       },
       "tab": {
-        "count": 450,
+        "count": 455,
         "samples": [
           {
             "file": "cli/index.js",
@@ -912,20 +912,20 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/graphql/graphql-handler.ts",
-            "line": 3,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "src/ws/websocket-handler.test.ts",
+            "file": "src/graphql/graphql-subscription-event.ts",
             "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/msw-api/setup-server/scenarios/graphql.node.test.ts",
-            "line": 8,
+            "file": "src/ws/websocket-handler.ts",
+            "line": 4,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "test/msw-api/setup-server/scenarios/http.node.test.ts",
+            "line": 11,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -936,20 +936,20 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/protocols/http/query-params-warning.test.ts",
-            "line": 7,
+            "file": "test/protocols/http/query.test.ts",
+            "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/protocols/http/response/response-cookies.browser.test.ts",
-            "line": 6,
+            "file": "test/protocols/http/response/response-cookies.node.test.ts",
+            "line": 8,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "test/regressions/2799-vite-virtual-module.test.ts",
-            "line": 9,
+            "file": "test/regressions/2803-xhr-cors.node.test.ts",
+            "line": 8,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -964,7 +964,7 @@
     },
     "quotes": {
       "double": {
-        "count": 10930,
+        "count": 11069,
         "samples": [
           {
             "file": "cli/index.js",
@@ -974,32 +974,32 @@
           },
           {
             "file": "src/core/utils/internal/parse-multipart-data.test.ts",
-            "line": 6,
-            "column": 6,
+            "line": 71,
+            "column": 21,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/http/http-response.test.ts",
-            "line": 79,
-            "column": 38,
+            "line": 136,
+            "column": 25,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "src/ws/websocket-upgrade.ts",
-            "line": 47,
-            "column": 14,
-            "message": "Strings must use doublequote."
-          },
-          {
-            "file": "test/msw-api/setup-server/scenarios/on-unhandled-request/callback.node.test.ts",
-            "line": 33,
+            "file": "test/e2e/cli-init.node.test.ts",
+            "line": 70,
             "column": 35,
             "message": "Strings must use doublequote."
           },
           {
+            "file": "test/msw-api/setup-server/scenarios/relative-url.node.test.ts",
+            "line": 18,
+            "column": 6,
+            "message": "Strings must use doublequote."
+          },
+          {
             "file": "test/protocols/graphql/graphql-subscription.node.test.ts",
-            "line": 110,
-            "column": 40,
+            "line": 13,
+            "column": 33,
             "message": "Strings must use doublequote."
           },
           {
@@ -1010,14 +1010,14 @@
           },
           {
             "file": "test/protocols/sse/sse.finalize.browser.test.ts",
-            "line": 62,
-            "column": 36,
+            "line": 144,
+            "column": 50,
             "message": "Strings must use doublequote."
           },
           {
             "file": "test/setup/playwright.ts",
-            "line": 253,
-            "column": 13,
+            "line": 158,
+            "column": 15,
             "message": "Strings must use doublequote."
           },
           {
@@ -1029,18 +1029,18 @@
         ]
       },
       "single": {
-        "count": 67,
+        "count": 69,
         "samples": [
           {
             "file": "src/browser/sources/service-worker-source.ts",
-            "line": 522,
+            "line": 523,
             "column": 7,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/core/utils/http-status-messages.ts",
-            "line": 46,
-            "column": 8,
+            "file": "src/core/utils/internal/json-parse.test.ts",
+            "line": 4,
+            "column": 20,
             "message": "Strings must use singlequote."
           },
           {
@@ -1051,26 +1051,26 @@
           },
           {
             "file": "src/http/http-response.test.ts",
-            "line": 146,
+            "line": 147,
             "column": 43,
             "message": "Strings must use singlequote."
           },
           {
             "file": "test/e2e/cli-init.node.test.ts",
-            "line": 312,
-            "column": 5,
+            "line": 382,
+            "column": 7,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "test/protocols/graphql/events.node.test.ts",
-            "line": 28,
-            "column": 17,
+            "file": "test/msw-api/setup-worker/scenarios/navigation-multiple-tabs.pw.test.ts",
+            "line": 166,
+            "column": 52,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "test/protocols/http/query-params-warning.test.ts",
-            "line": 23,
-            "column": 5,
+            "file": "test/protocols/http/navigate.pw.test.ts",
+            "line": 461,
+            "column": 34,
             "message": "Strings must use singlequote."
           },
           {
@@ -1080,9 +1080,9 @@
             "message": "Strings must use singlequote."
           },
           {
-            "file": "test/third-party/axios-timeout.node.test.ts",
-            "line": 20,
-            "column": 6,
+            "file": "test/regressions/many-request-handlers.node.test.ts",
+            "line": 162,
+            "column": 14,
             "message": "Strings must use singlequote."
           },
           {
@@ -1144,7 +1144,7 @@
     },
     "semi": {
       "always": {
-        "count": 16136,
+        "count": 16412,
         "samples": [
           {
             "file": "cli/index.js",
@@ -1154,50 +1154,50 @@
           },
           {
             "file": "src/core/handlers/request-handler.ts",
-            "line": 285,
-            "column": 33,
+            "line": 453,
+            "column": 10,
             "message": "Missing semicolon."
           },
           {
             "file": "src/http/http-handler.test.ts",
-            "line": 628,
-            "column": 20,
+            "line": 744,
+            "column": 26,
             "message": "Missing semicolon."
           },
           {
-            "file": "src/ws/websocket-handler.ts",
-            "line": 162,
-            "column": 79,
+            "file": "src/ws/websocket-indexeddb-client-store.ts",
+            "line": 128,
+            "column": 6,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/msw-api/setup-server/scenarios/fall-through.node.test.ts",
-            "line": 32,
-            "column": 61,
+            "file": "test/msw-api/setup-server/scenarios/graphql.node.test.ts",
+            "line": 69,
+            "column": 25,
             "message": "Missing semicolon."
           },
           {
             "file": "test/protocols/graphql/batched-queries.batched-execute.node.test.ts",
-            "line": 175,
-            "column": 71,
+            "line": 51,
+            "column": 3,
             "message": "Missing semicolon."
           },
           {
             "file": "test/protocols/http/request/body/body-text.test.ts",
-            "line": 54,
-            "column": 37,
+            "line": 57,
+            "column": 44,
             "message": "Missing semicolon."
           },
           {
-            "file": "test/protocols/sse/sse.use.browser.test.ts",
-            "line": 40,
-            "column": 35,
+            "file": "test/protocols/websocket/on-unhandled-request/callback.node.test.ts",
+            "line": 33,
+            "column": 5,
             "message": "Missing semicolon."
           },
           {
             "file": "test/regressions/many-request-handlers.node.test.ts",
-            "line": 98,
-            "column": 40,
+            "line": 19,
+            "column": 3,
             "message": "Missing semicolon."
           },
           {

@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "2878d8d69e53a753a8bd2845f08314dbb46c4547",
-  "analyzedCommitDate": "2026-11-27T16:02:45.000Z",
+  "analyzedCommit": "912af1732bc034ec5ecc200dfe94e49f83c1412c",
+  "analyzedCommitDate": "2026-12-16T14:58:55.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -9,7 +9,7 @@
         "samples": []
       },
       "generic": {
-        "count": 374,
+        "count": 380,
         "samples": [
           {
             "file": "src/ASTParserFacade.ts",
@@ -18,15 +18,15 @@
             "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
-            "file": "src/code-transformers/CodeTransformersRunner.ts",
-            "line": 52,
-            "column": 31,
-            "message": "Array type using 'CodeTransformer[]' is forbidden. Use 'Array<CodeTransformer>' instead."
+            "file": "src/cli/utils/SourceCodeFileUtils.ts",
+            "line": 164,
+            "column": 89,
+            "message": "Array type using 'IFileData[]' is forbidden. Use 'Array<IFileData>' instead."
           },
           {
             "file": "src/custom-nodes/control-flow-flattening-nodes/BlockStatementControlFlowFlatteningNode.ts",
-            "line": 41,
-            "column": 28,
+            "line": 35,
+            "column": 50,
             "message": "Array type using 'number[]' is forbidden. Use 'Array<number>' instead."
           },
           {
@@ -43,27 +43,27 @@
           },
           {
             "file": "src/node-transformers/converting-transformers/object-expression-extractors/BasePropertiesExtractor.ts",
-            "line": 113,
-            "column": 27,
-            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
+            "line": 146,
+            "column": 37,
+            "message": "Array type using 'ESTree.ExpressionStatement[]' is forbidden. Use 'Array<ESTree.ExpressionStatement>' instead."
           },
           {
             "file": "src/node-transformers/simplifying-transformers/AbstractStatementSimplifyTransformer.ts",
-            "line": 167,
-            "column": 8,
+            "line": 76,
+            "column": 34,
             "message": "Array type using 'ESTree.Statement[]' is forbidden. Use 'Array<ESTree.Statement>' instead."
           },
           {
             "file": "src/node/NodeFactory.ts",
-            "line": 655,
-            "column": 23,
-            "message": "Array type using 'ESTree.VariableDeclarator[]' is forbidden. Use 'Array<ESTree.VariableDeclarator>' instead."
+            "line": 602,
+            "column": 71,
+            "message": "Array type using 'ESTree.Statement[]' is forbidden. Use 'Array<ESTree.Statement>' instead."
           },
           {
             "file": "src/utils/AbstractTransformerNamesGroupsBuilder.ts",
-            "line": 54,
-            "column": 30,
-            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
+            "line": 53,
+            "column": 33,
+            "message": "Array type using 'TTransformerName[]' is forbidden. Use 'Array<TTransformerName>' instead."
           },
           {
             "file": "src/utils/RandomGenerator.ts",
@@ -188,8 +188,26 @@
         ]
       },
       "index-signature": {
-        "count": 9,
+        "count": 13,
         "samples": [
+          {
+            "file": "src/analyzers/scope-analyzer/ScopeAnalyzer.ts",
+            "line": 56,
+            "column": 57,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "src/analyzers/scope-analyzer/ScopeAnalyzer.ts",
+            "line": 57,
+            "column": 13,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "src/analyzers/scope-analyzer/ScopeAnalyzer.ts",
+            "line": 65,
+            "column": 33,
+            "message": "An index signature is preferred over a record."
+          },
           {
             "file": "src/container/InversifyContainerFacade.ts",
             "line": 97,
@@ -200,12 +218,6 @@
             "file": "src/container/InversifyContainerFacade.ts",
             "line": 98,
             "column": 57,
-            "message": "An index signature is preferred over a record."
-          },
-          {
-            "file": "src/container/InversifyContainerFacade.ts",
-            "line": 101,
-            "column": 46,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -224,12 +236,6 @@
             "file": "src/container/InversifyContainerFacade.ts",
             "line": 114,
             "column": 47,
-            "message": "An index signature is preferred over a record."
-          },
-          {
-            "file": "src/container/InversifyContainerFacade.ts",
-            "line": 117,
-            "column": 62,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -320,7 +326,7 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 1239,
+        "count": 1242,
         "samples": [
           {
             "file": "index.ts",
@@ -336,37 +342,37 @@
           },
           {
             "file": "src/custom-code-helpers/self-defending/SelfDefendingCodeHelper.ts",
-            "line": 7,
-            "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
-          },
-          {
-            "file": "src/custom-nodes/string-array-nodes/StringArrayCallNode.ts",
-            "line": 13,
-            "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
-          },
-          {
-            "file": "src/interfaces/options/IOptions.ts",
-            "line": 10,
-            "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
-          },
-          {
-            "file": "src/node-transformers/control-flow-transformers/control-flow-replacers/StringArrayCallControlFlowReplacer.ts",
-            "line": 7,
-            "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
-          },
-          {
-            "file": "src/node-transformers/preparing-transformers/ObfuscatingGuardsTransformer.ts",
             "line": 8,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
           {
+            "file": "src/custom-nodes/string-array-nodes/StringArrayCallNode.ts",
+            "line": 14,
+            "column": 1,
+            "message": "All imports in the declaration are only used as types. Use `import type`."
+          },
+          {
+            "file": "src/interfaces/options/IOptions.ts",
+            "line": 12,
+            "column": 1,
+            "message": "All imports in the declaration are only used as types. Use `import type`."
+          },
+          {
+            "file": "src/node-transformers/control-flow-transformers/control-flow-replacers/StringArrayCallControlFlowReplacer.ts",
+            "line": 8,
+            "column": 1,
+            "message": "All imports in the declaration are only used as types. Use `import type`."
+          },
+          {
+            "file": "src/node-transformers/preparing-transformers/ObfuscatingGuardsTransformer.ts",
+            "line": 10,
+            "column": 1,
+            "message": "All imports in the declaration are only used as types. Use `import type`."
+          },
+          {
             "file": "src/node-transformers/string-array-transformers/StringArrayTransformer.ts",
-            "line": 6,
+            "line": 4,
             "column": 1,
             "message": "All imports in the declaration are only used as types. Use `import type`."
           },
@@ -576,7 +582,7 @@
         "samples": []
       },
       "default": {
-        "count": 281,
+        "count": 282,
         "samples": [
           {
             "file": "src/ASTParserFacade.ts",
@@ -597,13 +603,13 @@
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "src/custom-code-helpers/string-array/templates/string-array-rotate-function/StringArrayRotateFunctionTemplate.ts",
+            "file": "src/custom-code-helpers/string-array/templates/string-array/StringArrayTemplate.ts",
             "line": 4,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "src/enums/custom-nodes/ObjectExpressionKeysTransformerCustomNode.ts",
+            "file": "src/enums/custom-nodes/StringArrayCustomNode.ts",
             "line": 1,
             "column": 1,
             "message": "Prefer default export on a file with single export."
@@ -737,7 +743,7 @@
         ]
       },
       "tab": {
-        "count": 362,
+        "count": 363,
         "samples": [
           {
             "file": ".eslintrc.js",
@@ -758,14 +764,14 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/enums/custom-nodes/ControlFlowCustomNode.ts",
+            "file": "src/enums/custom-nodes/DeadCodeInjectionCustomNode.ts",
             "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/interfaces/analyzers/number-numerical-expression-analyzer/INumberNumericalExpressionAnalyzer.ts",
-            "line": 6,
+            "file": "src/interfaces/analyzers/scope-analyzer/IScopeAnalyzer.ts",
+            "line": 10,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -804,7 +810,7 @@
     },
     "quotes": {
       "double": {
-        "count": 3918,
+        "count": 3934,
         "samples": [
           {
             "file": ".eslintrc.js",
@@ -814,50 +820,50 @@
           },
           {
             "file": "src/ASTParserFacade.ts",
-            "line": 59,
-            "column": 35,
+            "line": 112,
+            "column": 30,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/cli/utils/IdentifierNamesCacheFileUtils.ts",
-            "line": 4,
-            "column": 39,
+            "line": 85,
+            "column": 17,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/container/modules/storages/StoragesModule.ts",
-            "line": 14,
-            "column": 36,
+            "line": 19,
+            "column": 42,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "src/custom-nodes/control-flow-flattening-nodes/control-flow-storage-nodes/ControlFlowStorageNode.ts",
-            "line": 17,
+            "file": "src/custom-nodes/control-flow-flattening-nodes/control-flow-storage-nodes/ExpressionWithOperatorControlFlowStorageCallNode.ts",
+            "line": 2,
             "column": 36,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/generators/identifier-names-generators/MangledIdentifierNamesGenerator.ts",
-            "line": 4,
-            "column": 39,
+            "line": 13,
+            "column": 41,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "src/node-transformers/converting-transformers/NumberLiteralTransformer.ts",
-            "line": 16,
+            "file": "src/node-transformers/converting-transformers/NumberToNumericalExpressionTransformer.ts",
+            "line": 6,
+            "column": 48,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "src/node-transformers/rename-properties-transformers/replacer/RenamePropertiesReplacer.ts",
+            "line": 18,
             "column": 29,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "src/node-transformers/simplifying-transformers/AbstractStatementSimplifyTransformer.ts",
-            "line": 1,
-            "column": 52,
-            "message": "Strings must use doublequote."
-          },
-          {
             "file": "src/pro-api/ProApiClient.ts",
-            "line": 199,
-            "column": 57,
+            "line": 165,
+            "column": 38,
             "message": "Strings must use doublequote."
           },
           {
@@ -959,7 +965,7 @@
         "samples": []
       },
       "never": {
-        "count": 6569,
+        "count": 6657,
         "samples": [
           {
             "file": ".eslintrc.js",
@@ -975,44 +981,44 @@
           },
           {
             "file": "src/custom-code-helpers/console-output/group/ConsoleOutputCodeHelperGroup.ts",
-            "line": 90,
-            "column": 107,
+            "line": 116,
+            "column": 80,
             "message": "Extra semicolon."
           },
           {
             "file": "src/custom-nodes/string-array-nodes/AbstractStringArrayCallNode.ts",
-            "line": 4,
+            "line": 53,
+            "column": 63,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "src/node-transformers/control-flow-transformers/FunctionControlFlowTransformer.ts",
+            "line": 5,
             "column": 33,
             "message": "Extra semicolon."
           },
           {
-            "file": "src/node-transformers/control-flow-transformers/BlockStatementControlFlowTransformer.ts",
-            "line": 65,
-            "column": 105,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "src/node-transformers/converting-transformers/TemplateLiteralTransformer.ts",
-            "line": 162,
-            "column": 61,
+            "file": "src/node-transformers/converting-transformers/object-expression-extractors/BasePropertiesExtractor.ts",
+            "line": 159,
+            "column": 25,
             "message": "Extra semicolon."
           },
           {
             "file": "src/node-transformers/rename-identifiers-transformers/ScopeThroughIdentifiersTransformer.ts",
-            "line": 31,
-            "column": 105,
+            "line": 60,
+            "column": 40,
             "message": "Extra semicolon."
           },
           {
             "file": "src/node/NodeGuards.ts",
-            "line": 630,
-            "column": 57,
+            "line": 534,
+            "column": 50,
             "message": "Extra semicolon."
           },
           {
             "file": "src/storages/ArrayStorage.ts",
-            "line": 142,
-            "column": 37,
+            "line": 114,
+            "column": 28,
             "message": "Extra semicolon."
           },
           {

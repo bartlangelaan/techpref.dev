@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "700cafd2612c1e5031f56dc3069b35f336a57dc4",
-  "analyzedCommitDate": "2026-12-06T11:12:55.000Z",
+  "analyzedCommit": "c60334b64cc3e36834589eb914fc56e3923bcf66",
+  "analyzedCommitDate": "2026-12-28T15:53:13.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -52,61 +52,61 @@
         ]
       },
       "generic": {
-        "count": 439,
+        "count": 487,
         "samples": [
           {
             "file": "packages/admin-cli/src/commands/storage/access.ts",
-            "line": 90,
+            "line": 98,
             "column": 60,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "packages/admin-cli/src/commands/storage/view-helpers.ts",
-            "line": 56,
-            "column": 67,
-            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
-          },
-          {
-            "file": "packages/config/src/address.ts",
-            "line": 91,
-            "column": 20,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
-            "file": "packages/core/types/src/manifest.ts",
-            "line": 125,
-            "column": 17,
-            "message": "Array type using 'Person[]' is forbidden. Use 'Array<Person>' instead."
-          },
-          {
-            "file": "packages/plugins/auth-memory/test/index.spec.ts",
-            "line": 126,
+            "file": "packages/admin-cli/src/commands/storage/view.ts",
+            "line": 145,
             "column": 30,
+            "message": "Array type using 'ViewEntry[]' is forbidden. Use 'Array<ViewEntry>' instead."
+          },
+          {
+            "file": "packages/config/src/user.ts",
+            "line": 30,
+            "column": 62,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "packages/plugins/package-filter/src/filtering/matcher.ts",
-            "line": 222,
-            "column": 24,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
-          },
-          {
-            "file": "packages/store/src/stage-storage.ts",
-            "line": 298,
-            "column": 56,
-            "message": "Array type using 'StageRecord[]' is forbidden. Use 'Array<StageRecord>' instead."
-          },
-          {
-            "file": "packages/store/test/upload-tarball.spec.ts",
-            "line": 65,
+            "file": "packages/core/types/src/search.ts",
+            "line": 22,
             "column": 17,
-            "message": "Array type using 'Buffer[]' is forbidden. Use 'Array<Buffer>' instead."
+            "message": "Array type using 'PublisherMaintainer[]' is forbidden. Use 'Array<PublisherMaintainer>' instead."
           },
           {
-            "file": "packages/ui-components/src/sections/Stage/useStage.test.tsx",
+            "file": "packages/plugins/local-storage/src/utils.ts",
             "line": 17,
-            "column": 24,
-            "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
+            "column": 61,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+          },
+          {
+            "file": "packages/store/src/features/cached-packages/index.ts",
+            "line": 42,
+            "column": 30,
+            "message": "Array type using 'readonly string[]' is forbidden. Use 'ReadonlyArray<string>' instead."
+          },
+          {
+            "file": "packages/store/src/storage.ts",
+            "line": 893,
+            "column": 50,
+            "message": "Array type using 'readonly string[]' is forbidden. Use 'ReadonlyArray<string>' instead."
+          },
+          {
+            "file": "packages/tools/plugin-verifier/src/types.ts",
+            "line": 82,
+            "column": 17,
+            "message": "Array type using 'DiagnosticStep[]' is forbidden. Use 'Array<DiagnosticStep>' instead."
+          },
+          {
+            "file": "packages/ui-components/src/utils/utils.ts",
+            "line": 123,
+            "column": 53,
+            "message": "Array type using 'Time[]' is forbidden. Use 'Array<Time>' instead."
           },
           {
             "file": "packages/web/test/web-assets.test.ts",
@@ -119,41 +119,41 @@
     },
     "consistent-generic-constructors": {
       "constructor": {
-        "count": 1,
+        "count": 2,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
             "line": 1,
             "column": 19,
             "message": "Unexpected token"
+          },
+          {
+            "file": "packages/plugins/memory/src/memory-handler.ts",
+            "line": 31,
+            "column": 31,
+            "message": "The generic type arguments should be specified as part of the constructor type arguments."
           }
         ]
       },
       "type-annotation": {
-        "count": 38,
+        "count": 49,
         "samples": [
           {
             "file": "packages/admin-cli/src/commands/storage/access.ts",
-            "line": 91,
+            "line": 99,
             "column": 24,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "packages/api/src/stage.ts",
-            "line": 228,
-            "column": 36,
-            "message": "The generic type arguments should be specified as part of the type annotation."
-          },
-          {
-            "file": "packages/api/test/integration/package.spec.ts",
-            "line": 156,
+            "file": "packages/api/src/v1/search.ts",
+            "line": 99,
             "column": 36,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
             "file": "packages/api/test/integration/search-pagination.spec.ts",
-            "line": 362,
-            "column": 34,
+            "line": 343,
+            "column": 38,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
@@ -163,33 +163,39 @@
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "packages/logger/test/logger-runtime-errors.spec.ts",
-            "line": 166,
-            "column": 30,
+            "file": "packages/logger/src/logger.ts",
+            "line": 133,
+            "column": 39,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "packages/plugins/local-storage/tests/upload-failure.test.ts",
-            "line": 89,
-            "column": 40,
+            "file": "packages/plugins/memory/src/local-memory.ts",
+            "line": 32,
+            "column": 39,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
             "file": "packages/plugins/package-filter/test/matcher.test.ts",
-            "line": 114,
+            "line": 142,
             "column": 26,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "packages/store/src/storage.ts",
-            "line": 323,
-            "column": 27,
+            "file": "packages/store/src/features/cached-packages/index.ts",
+            "line": 28,
+            "column": 46,
             "message": "The generic type arguments should be specified as part of the type annotation."
           },
           {
-            "file": "packages/store/test/upload-tarball.spec.ts",
-            "line": 79,
-            "column": 40,
+            "file": "packages/store/src/storage.ts",
+            "line": 1336,
+            "column": 28,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "packages/ui-components/src/store/storage.ts",
+            "line": 3,
+            "column": 24,
             "message": "The generic type arguments should be specified as part of the type annotation."
           }
         ]
@@ -201,13 +207,13 @@
         "samples": [
           {
             "file": "packages/config/src/package-access.ts",
-            "line": 11,
+            "line": 10,
             "column": 3,
             "message": "A record is preferred over an index signature."
           },
           {
             "file": "packages/core/types/src/configuration.ts",
-            "line": 236,
+            "line": 245,
             "column": 3,
             "message": "A record is preferred over an index signature."
           },
@@ -243,7 +249,7 @@
           },
           {
             "file": "packages/proxy/src/proxy.ts",
-            "line": 51,
+            "line": 50,
             "column": 3,
             "message": "A record is preferred over an index signature."
           },
@@ -255,14 +261,14 @@
           },
           {
             "file": "packages/ui-components/src/types/packageMeta.ts",
-            "line": 115,
+            "line": 121,
             "column": 3,
             "message": "A record is preferred over an index signature."
           }
         ]
       },
       "index-signature": {
-        "count": 51,
+        "count": 57,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -277,20 +283,20 @@
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "packages/core/core/src/warning-utils.ts",
-            "line": 20,
-            "column": 17,
+            "file": "packages/core/core/src/pkg-utils.ts",
+            "line": 62,
+            "column": 76,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "packages/plugins/audit/src/audit.ts",
-            "line": 54,
-            "column": 22,
+            "file": "packages/logger/test/prettify.spec.ts",
+            "line": 146,
+            "column": 45,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "packages/plugins/local-storage/src/local-database.ts",
-            "line": 35,
+            "line": 34,
             "column": 23,
             "message": "An index signature is preferred over a record."
           },
@@ -301,26 +307,26 @@
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "packages/tools/helpers/src/generateTarball.ts",
-            "line": 8,
-            "column": 46,
+            "file": "packages/store/test/uplink-forwarded-for.spec.ts",
+            "line": 66,
+            "column": 50,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "packages/ui-components/src/components/AppRoute/AppRoute.test.tsx",
-            "line": 24,
-            "column": 40,
+            "file": "packages/ui-components/src/components/AppRoute/AppRoute.stories.tsx",
+            "line": 61,
+            "column": 24,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "packages/ui-components/src/providers/VersionProvider/VersionProvider.tsx",
-            "line": 38,
+            "line": 37,
             "column": 17,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "packages/ui-components/src/utils/url.test.ts",
-            "line": 53,
+            "line": 99,
             "column": 39,
             "message": "An index signature is preferred over a record."
           }
@@ -329,7 +335,7 @@
     },
     "consistent-type-definitions": {
       "interface": {
-        "count": 76,
+        "count": 79,
         "samples": [
           {
             "file": "packages/api/src/abort-on-response-close.ts",
@@ -339,8 +345,8 @@
           },
           {
             "file": "packages/core/core/src/search-utils.ts",
-            "line": 14,
-            "column": 8,
+            "line": 21,
+            "column": 1,
             "message": "Use `interface` instead of `type`."
           },
           {
@@ -351,50 +357,50 @@
           },
           {
             "file": "packages/core/types/src/search.ts",
-            "line": 1,
-            "column": 8,
-            "message": "Use `interface` instead of `type`."
-          },
-          {
-            "file": "packages/middleware/src/middlewares/web/utils/manifest.ts",
-            "line": 3,
-            "column": 8,
-            "message": "Use `interface` instead of `type`."
-          },
-          {
-            "file": "packages/store/src/lib/storage-utils.ts",
-            "line": 609,
-            "column": 8,
-            "message": "Use `interface` instead of `type`."
-          },
-          {
-            "file": "packages/ui-components/src/components/ActionBar/ActionBar.tsx",
-            "line": 10,
-            "column": 8,
-            "message": "Use `interface` instead of `type`."
-          },
-          {
-            "file": "packages/ui-components/src/components/Provenance/Provenance.tsx",
-            "line": 57,
-            "column": 1,
-            "message": "Use `interface` instead of `type`."
-          },
-          {
-            "file": "packages/ui-components/src/providers/PersistenceSettingProvider/PersistenceSettingProvider.tsx",
             "line": 6,
+            "column": 8,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
+            "file": "packages/middleware/test/token-auth.spec.ts",
+            "line": 10,
             "column": 1,
             "message": "Use `interface` instead of `type`."
           },
           {
-            "file": "packages/ui-components/src/types/packageMeta.ts",
-            "line": 15,
+            "file": "packages/store/src/storage.ts",
+            "line": 121,
+            "column": 1,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
+            "file": "packages/ui-components/src/components/Engines/Engines.tsx",
+            "line": 16,
+            "column": 1,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
+            "file": "packages/ui-components/src/components/Search/SearchItem.tsx",
+            "line": 12,
+            "column": 1,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
+            "file": "packages/ui-components/src/providers/TranslatorProvider/TranslatorProvider.tsx",
+            "line": 8,
+            "column": 8,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
+            "file": "packages/ui-components/src/utils/schemas.ts",
+            "line": 3,
             "column": 8,
             "message": "Use `interface` instead of `type`."
           }
         ]
       },
       "type": {
-        "count": 241,
+        "count": 248,
         "samples": [
           {
             "file": "packages/admin-cli/src/commands/storage/access.ts",
@@ -404,56 +410,56 @@
           },
           {
             "file": "packages/config/src/package-access.ts",
-            "line": 10,
+            "line": 9,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/core/types/src/configuration.ts",
-            "line": 246,
+            "line": 263,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
             "file": "packages/core/types/src/manifest.ts",
-            "line": 68,
+            "line": 73,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "packages/plugins/auth-memory/src/types/index.ts",
+            "file": "packages/plugins/htpasswd/src/utils.ts",
+            "line": 19,
+            "column": 8,
+            "message": "Use `type` instead of `interface`."
+          },
+          {
+            "file": "packages/proxy/src/uplink-util.ts",
             "line": 6,
             "column": 8,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "packages/proxy/src/proxy.ts",
-            "line": 62,
-            "column": 8,
-            "message": "Use `type` instead of `interface`."
-          },
-          {
-            "file": "packages/ui-components/src/components/Developers/Title.tsx",
-            "line": 9,
+            "file": "packages/ui-components/src/components/ErrorBoundary/ErrorBoundary.tsx",
+            "line": 4,
             "column": 1,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "packages/ui-components/src/components/RegistryInfoDialog/types.ts",
-            "line": 3,
-            "column": 8,
+            "file": "packages/ui-components/src/components/SettingsMenu/SettingsMenu.tsx",
+            "line": 13,
+            "column": 1,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "packages/ui-components/src/sections/Header/HeaderRight.tsx",
+            "file": "packages/ui-components/src/sections/Header/HeaderToolTipIcon.tsx",
             "line": 11,
             "column": 1,
             "message": "Use `type` instead of `interface`."
           },
           {
-            "file": "packages/web/src/provenance-utils.ts",
-            "line": 19,
-            "column": 8,
+            "file": "packages/web/test/api.search-cancellation.spec.ts",
+            "line": 75,
+            "column": 1,
             "message": "Use `type` instead of `interface`."
           }
         ]
@@ -496,7 +502,7 @@
         ]
       },
       "no-type-imports": {
-        "count": 635,
+        "count": 692,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -505,50 +511,50 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/api/src/v1/search.ts",
+            "file": "packages/api/src/v1/signatures.ts",
+            "line": 7,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "packages/core/tarball/src/convertDistRemoteToLocalTarballUrls.ts",
+            "line": 2,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "packages/middleware/test/renderHTML.test.ts",
             "line": 1,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/core/core/src/stream-utils.ts",
-            "line": 1,
+            "file": "packages/plugins/package-filter/test/matcher.test.ts",
+            "line": 8,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/middleware/src/middlewares/validation.ts",
-            "line": 1,
+            "file": "packages/store/src/storage.ts",
+            "line": 65,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/plugins/package-filter/src/config/parser.ts",
+            "file": "packages/ui-components/src/components/Author/Author.tsx",
+            "line": 2,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "packages/ui-components/src/components/Provenance/Provenance.test.tsx",
             "line": 5,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "packages/store/src/lib/storage-utils.ts",
-            "line": 18,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "packages/ui-components/src/Theme/ResetStyles.tsx",
-            "line": 4,
-            "column": 1,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "packages/ui-components/src/components/LoginForm/useLoginForm.ts",
-            "line": 3,
-            "column": 10,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "packages/ui-components/src/sections/Header/Header.stories.tsx",
-            "line": 11,
+            "file": "packages/ui-components/src/sections/Header/styles.ts",
+            "line": 8,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -563,7 +569,7 @@
     },
     "func-style": {
       "expression": {
-        "count": 780,
+        "count": 860,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -572,50 +578,50 @@
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/api/test/integration/require-otp.spec.ts",
-            "line": 20,
+            "file": "packages/api/test/integration/registry-signing.spec.ts",
+            "line": 33,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/config/src/parse.ts",
-            "line": 73,
+            "file": "packages/config/src/uplinks.ts",
+            "line": 53,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/core/url/src/index.ts",
-            "line": 16,
+            "file": "packages/hooks/src/notify-request.ts",
+            "line": 35,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/middleware/src/middlewares/web/render-web.ts",
-            "line": 17,
+            "file": "packages/plugins/htpasswd/src/utils.ts",
+            "line": 44,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/proxy/test/headers.auth.spec.ts",
-            "line": 24,
+            "file": "packages/store/src/features/cached-packages/package-summaries.ts",
+            "line": 32,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/store/test/uplink-forwarded-for.spec.ts",
-            "line": 30,
-            "column": 1,
+            "file": "packages/store/test/upload-tarball.integration.spec.ts",
+            "line": 173,
+            "column": 3,
             "message": "Expected a function expression."
           },
           {
-            "file": "packages/ui-components/src/components/Search/utils.ts",
-            "line": 75,
-            "column": 1,
+            "file": "packages/ui-components/src/i18n/loadTranslationFile.ts",
+            "line": 15,
+            "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "packages/verdaccio/test/disabled_test/__helper/api.ts",
-            "line": 53,
+            "line": 165,
             "column": 8,
             "message": "Expected a function expression."
           },
@@ -628,7 +634,7 @@
         ]
       },
       "declaration": {
-        "count": 572,
+        "count": 622,
         "samples": [
           {
             "file": "cypress/e2e/13-change-password.cy.ts",
@@ -637,50 +643,50 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/auth/test/auth.spec.ts",
-            "line": 606,
+            "file": "packages/config/src/config-path.ts",
+            "line": 181,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "packages/plugins/htpasswd/tests/htpasswd.passwords.test.ts",
+            "line": 90,
             "column": 13,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/plugins/htpasswd/tests/htpasswd.adduser.test.ts",
-            "line": 77,
-            "column": 15,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "packages/search/test/search-pages.test.ts",
-            "line": 8,
+            "file": "packages/store/src/features/cached-packages/package-summaries.ts",
+            "line": 56,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/ui-components/src/components/Dependencies/DependencyBlock.test.tsx",
-            "line": 13,
+            "file": "packages/ui-components/src/components/CopyClipboard/CopyToClipBoard.tsx",
+            "line": 51,
+            "column": 9,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "packages/ui-components/src/components/LoginDialog/LoginDialog.test.tsx",
+            "line": 152,
+            "column": 11,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "packages/ui-components/src/components/Search/Search.tsx",
+            "line": 25,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/ui-components/src/components/Loading/VersionSkeleton.tsx",
-            "line": 10,
+            "file": "packages/ui-components/src/sections/Detail/Detail.stories.tsx",
+            "line": 21,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "packages/ui-components/src/components/Search/Search.stories.tsx",
-            "line": 99,
-            "column": 7,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "packages/ui-components/src/routes/SecurityRoutes.tsx",
-            "line": 8,
-            "column": 7,
-            "message": "Expected a function declaration."
-          },
-          {
-            "file": "packages/ui-components/src/sections/Security/Login.tsx",
-            "line": 29,
+            "file": "packages/ui-components/src/sections/SideBar/Sidebar.tsx",
+            "line": 18,
             "column": 7,
             "message": "Expected a function declaration."
           },
@@ -695,7 +701,7 @@
     },
     "import-export-preference": {
       "named": {
-        "count": 322,
+        "count": 323,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -710,32 +716,32 @@
             "message": "Prefer named exports"
           },
           {
-            "file": "packages/plugins/ui-theme/src/components/Contributors/index.ts",
+            "file": "packages/plugins/ui-theme/src/components/Support/Support.tsx",
+            "line": 76,
+            "column": 8,
+            "message": "Prefer named exports"
+          },
+          {
+            "file": "packages/ui-components/src/components/CopyClipboard/CopyToClipBoard.tsx",
+            "line": 84,
+            "column": 8,
+            "message": "Prefer named exports"
+          },
+          {
+            "file": "packages/ui-components/src/components/Help/index.ts",
             "line": 1,
             "column": 10,
             "message": "Prefer named exports"
           },
           {
-            "file": "packages/ui-components/src/components/CopyClipboard/CopyToClipBoard.stories.tsx",
-            "line": 5,
+            "file": "packages/ui-components/src/components/MenuItem/MenuItem.tsx",
+            "line": 21,
             "column": 8,
             "message": "Prefer named exports"
           },
           {
-            "file": "packages/ui-components/src/components/Help/Help.tsx",
-            "line": 274,
-            "column": 8,
-            "message": "Prefer named exports"
-          },
-          {
-            "file": "packages/ui-components/src/components/Logo/Logo.tsx",
-            "line": 55,
-            "column": 8,
-            "message": "Prefer named exports"
-          },
-          {
-            "file": "packages/ui-components/src/components/SideBarTitle/SideBarTitle.stories.tsx",
-            "line": 11,
+            "file": "packages/ui-components/src/components/SideBarTitle/SideBarTitle.tsx",
+            "line": 88,
             "column": 8,
             "message": "Prefer named exports"
           },
@@ -746,8 +752,8 @@
             "message": "Prefer named exports"
           },
           {
-            "file": "packages/ui-components/src/store/storage.ts",
-            "line": 30,
+            "file": "packages/ui-components/src/test/i18n-config.ts",
+            "line": 20,
             "column": 8,
             "message": "Prefer named exports"
           },
@@ -760,11 +766,11 @@
         ]
       },
       "default": {
-        "count": 111,
+        "count": 117,
         "samples": [
           {
             "file": "packages/admin-cli/src/cli.ts",
-            "line": 17,
+            "line": 18,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
@@ -775,50 +781,50 @@
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/core/file-locking/src/lockfile.ts",
-            "line": 8,
+            "file": "packages/core/tarball/src/getLocalRegistryTarballUri.ts",
+            "line": 14,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/middleware/src/middlewares/rate-limit.ts",
-            "line": 5,
+            "file": "packages/middleware/src/middlewares/request-options.ts",
+            "line": 7,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/plugins/package-filter/src/filtering/deprecated.ts",
+            "file": "packages/plugins/package-filter/src/filtering/publishDate.ts",
             "line": 13,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/tools/helpers/src/actions.ts",
-            "line": 11,
-            "column": 1,
-            "message": "Prefer default export on a file with single export."
-          },
-          {
-            "file": "packages/tools/plugin-verifier/src/verify-plugin.ts",
-            "line": 29,
-            "column": 1,
-            "message": "Prefer default export on a file with single export."
-          },
-          {
-            "file": "packages/ui-components/src/components/Icons/Managers/Bun.tsx",
+            "file": "packages/tools/helpers/src/addNewVersion.ts",
             "line": 5,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/ui-components/src/configuration.ts",
-            "line": 15,
+            "file": "packages/ui-components/src/components/Dependencies/utils.ts",
+            "line": 1,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           },
           {
-            "file": "packages/verdaccio/test/disabled_test/__helper/index.ts",
-            "line": 3,
+            "file": "packages/ui-components/src/components/Icons/Managers/Pnpm.tsx",
+            "line": 5,
+            "column": 1,
+            "message": "Prefer default export on a file with single export."
+          },
+          {
+            "file": "packages/ui-components/src/i18n/translationProgress.ts",
+            "line": 26,
+            "column": 1,
+            "message": "Prefer default export on a file with single export."
+          },
+          {
+            "file": "packages/web/src/features/cached-packages/cursor.ts",
+            "line": 19,
             "column": 1,
             "message": "Prefer default export on a file with single export."
           }
@@ -838,7 +844,7 @@
         ]
       },
       "4-space": {
-        "count": 897,
+        "count": 939,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -847,50 +853,50 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/auth/test/partials/plugin/verdaccio-access-ok/access.js",
-            "line": 2,
+            "file": "packages/auth/test/package-rules.spec.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/core/types/src/commons.ts",
+            "file": "packages/core/types/src/configuration.ts",
+            "line": 11,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "packages/middleware/test/render.spec.ts",
+            "line": 15,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "packages/proxy/src/registry-keys.ts",
             "line": 9,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/middleware/test/log.spec.ts",
-            "line": 14,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "packages/plugins/ui-theme/tools/verdaccio.js",
-            "line": 10,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "packages/tools/plugin-verifier/tests/fixtures/verdaccio-async-adduser-plugin/index.js",
+            "file": "packages/tools/plugin-verifier/tests/fixtures/verdaccio-valid-filter-plugin/index.js",
             "line": 2,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/ui-components/src/components/Icons/Law.tsx",
-            "line": 6,
+            "file": "packages/ui-components/src/components/Install/Install.stories.tsx",
+            "line": 8,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/ui-components/src/components/UpLinks/styles.ts",
-            "line": 9,
+            "file": "packages/ui-components/src/features/cached-packages/PageControls.test.tsx",
+            "line": 12,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "packages/ui-components/src/store/storage.ts",
-            "line": 5,
+            "file": "packages/ui-components/src/utils/__partials__/packageMeta.ts",
+            "line": 2,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -903,7 +909,7 @@
         ]
       },
       "tab": {
-        "count": 897,
+        "count": 939,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -912,50 +918,50 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/auth/test/partials/plugin/verdaccio-access-ok/access.js",
-            "line": 2,
+            "file": "packages/auth/test/package-rules.spec.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/core/types/src/commons.ts",
+            "file": "packages/core/types/src/configuration.ts",
+            "line": 11,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "packages/middleware/test/render.spec.ts",
+            "line": 15,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "packages/proxy/src/registry-keys.ts",
             "line": 9,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/middleware/test/log.spec.ts",
-            "line": 14,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "packages/plugins/ui-theme/tools/verdaccio.js",
-            "line": 10,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "packages/tools/plugin-verifier/tests/fixtures/verdaccio-async-adduser-plugin/index.js",
+            "file": "packages/tools/plugin-verifier/tests/fixtures/verdaccio-valid-filter-plugin/index.js",
             "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/ui-components/src/components/Icons/Law.tsx",
-            "line": 6,
+            "file": "packages/ui-components/src/components/Install/Install.stories.tsx",
+            "line": 8,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/ui-components/src/components/UpLinks/styles.ts",
-            "line": 9,
+            "file": "packages/ui-components/src/features/cached-packages/PageControls.test.tsx",
+            "line": 12,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "packages/ui-components/src/store/storage.ts",
-            "line": 5,
+            "file": "packages/ui-components/src/utils/__partials__/packageMeta.ts",
+            "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -970,7 +976,7 @@
     },
     "quotes": {
       "double": {
-        "count": 29636,
+        "count": 32214,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -980,50 +986,50 @@
           },
           {
             "file": "packages/api/test/integration/stage.spec.ts",
-            "line": 356,
-            "column": 64,
+            "line": 297,
+            "column": 46,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/core/core/src/warning-utils.ts",
-            "line": 51,
-            "column": 5,
+            "file": "packages/core/core/test/auth-utils.spec.ts",
+            "line": 145,
+            "column": 47,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/middleware/src/middlewares/final.ts",
-            "line": 7,
-            "column": 89,
+            "file": "packages/middleware/test/antiLoop.spec.ts",
+            "line": 53,
+            "column": 46,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/plugins/package-filter/test/manifests.ts",
-            "line": 153,
-            "column": 14,
+            "file": "packages/plugins/package-filter/test/packageFilter.test.ts",
+            "line": 592,
+            "column": 72,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/store/src/storage.ts",
-            "line": 1847,
-            "column": 13,
+            "file": "packages/store/test/registry-signing.spec.ts",
+            "line": 155,
+            "column": 7,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/tools/plugin-verifier/tests/diagnostics.spec.ts",
-            "line": 20,
-            "column": 35,
+            "file": "packages/tools/plugin-verifier/vite.config.mjs",
+            "line": 54,
+            "column": 27,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "packages/ui-components/src/components/Repository/Repository.tsx",
-            "line": 30,
-            "column": 12,
+            "file": "packages/ui-components/src/components/Search/styles.ts",
+            "line": 22,
+            "column": 16,
             "message": "Strings must use doublequote."
           },
           {
             "file": "packages/ui-components/src/utils/__partials__/packageMeta.ts",
-            "line": 41,
-            "column": 5,
+            "line": 255,
+            "column": 16,
             "message": "Strings must use doublequote."
           },
           {
@@ -1035,59 +1041,59 @@
         ]
       },
       "single": {
-        "count": 345,
+        "count": 358,
         "samples": [
           {
             "file": "packages/admin-cli/src/cli.ts",
-            "line": 26,
+            "line": 27,
             "column": 18,
             "message": "Strings must use singlequote."
           },
           {
             "file": "packages/admin-cli/src/commands/storage/cache.ts",
-            "line": 114,
+            "line": 129,
             "column": 33,
             "message": "Strings must use singlequote."
           },
           {
             "file": "packages/admin-cli/src/commands/storage/migrate.ts",
-            "line": 46,
+            "line": 53,
+            "column": 37,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/admin-cli/src/commands/storage/storage-copy.ts",
+            "line": 165,
+            "column": 50,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/api/test/integration/tarball-metadata.spec.ts",
+            "line": 133,
+            "column": 71,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "packages/cli/src/cli.ts",
+            "line": 40,
             "column": 18,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/admin-cli/src/commands/storage/view.ts",
-            "line": 92,
-            "column": 18,
+            "file": "packages/loaders/src/plugin-async-loader.ts",
+            "line": 129,
+            "column": 38,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "packages/auth/src/auth.ts",
-            "line": 383,
-            "column": 11,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "packages/cli/src/commands/init.ts",
-            "line": 36,
-            "column": 8,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "packages/loaders/test/utils.spec.ts",
-            "line": 216,
-            "column": 7,
-            "message": "Strings must use singlequote."
-          },
-          {
-            "file": "packages/plugins/ui-theme/src/components/Support/Support.tsx",
-            "line": 68,
-            "column": 44,
+            "file": "packages/plugins/package-filter/test/packageFilter.test.ts",
+            "line": 111,
+            "column": 12,
             "message": "Strings must use singlequote."
           },
           {
             "file": "packages/ui-components/src/components/AppRoute/AppRoute.stories.tsx",
-            "line": 158,
+            "line": 133,
             "column": 36,
             "message": "Strings must use singlequote."
           },
@@ -1102,7 +1108,7 @@
     },
     "react-destructuring-assignment": {
       "never": {
-        "count": 112,
+        "count": 119,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
@@ -1111,8 +1117,8 @@
             "message": "Unexpected token"
           },
           {
-            "file": "packages/ui-components/src/components/Deprecated/Deprecated.tsx",
-            "line": 8,
+            "file": "packages/ui-components/src/components/Developers/Developers.tsx",
+            "line": 34,
             "column": 37,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
@@ -1123,27 +1129,27 @@
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
-            "file": "packages/ui-components/src/components/Install/Install.test.tsx",
-            "line": 12,
-            "column": 93,
+            "file": "packages/ui-components/src/components/Install/Install.tsx",
+            "line": 43,
+            "column": 34,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
-            "file": "packages/ui-components/src/components/LoginForm/Login.tsx",
-            "line": 35,
-            "column": 30,
+            "file": "packages/ui-components/src/components/LoginForm/UsernameField.tsx",
+            "line": 21,
+            "column": 34,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
             "file": "packages/ui-components/src/components/Provenance/Provenance.tsx",
-            "line": 77,
-            "column": 71,
+            "line": 173,
+            "column": 6,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
-            "file": "packages/ui-components/src/components/SettingsMenu/SettingsMenu.tsx",
-            "line": 20,
-            "column": 39,
+            "file": "packages/ui-components/src/components/SideBarTitle/SideBarTitle.tsx",
+            "line": 45,
+            "column": 45,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
@@ -1153,9 +1159,9 @@
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
-            "file": "packages/ui-components/src/sections/Header/HeaderLeft.tsx",
-            "line": 12,
-            "column": 37,
+            "file": "packages/ui-components/src/sections/Header/HeaderGreetings.tsx",
+            "line": 11,
+            "column": 42,
             "message": "Must never use destructuring props assignment in SFC argument"
           },
           {
@@ -1200,13 +1206,13 @@
           },
           {
             "file": "packages/ui-components/src/components/RawViewer/RawViewer.tsx",
-            "line": 20,
+            "line": 19,
             "column": 9,
             "message": "Must destructure props in the function signature."
           },
           {
             "file": "packages/ui-components/src/sections/Header/HeaderSettingsDialog.tsx",
-            "line": 32,
+            "line": 31,
             "column": 9,
             "message": "Must destructure props in the function signature."
           }
@@ -1226,7 +1232,7 @@
     },
     "react-function-component-definition": {
       "function-declaration": {
-        "count": 180,
+        "count": 184,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
@@ -1236,14 +1242,14 @@
           },
           {
             "file": "packages/ui-components/src/components/Dependencies/DependencyBlock.tsx",
-            "line": 37,
+            "line": 38,
             "column": 64,
             "message": "Function component is not a function declaration"
           },
           {
-            "file": "packages/ui-components/src/components/Engines/Engines.tsx",
-            "line": 54,
-            "column": 33,
+            "file": "packages/ui-components/src/components/Forbidden/Forbidden.tsx",
+            "line": 22,
+            "column": 29,
             "message": "Function component is not a function declaration"
           },
           {
@@ -1260,14 +1266,14 @@
           },
           {
             "file": "packages/ui-components/src/components/Provenance/Provenance.tsx",
-            "line": 96,
-            "column": 69,
+            "line": 219,
+            "column": 6,
             "message": "Function component is not a function declaration"
           },
           {
-            "file": "packages/ui-components/src/components/UpLinks/Uplinks.stories.tsx",
-            "line": 9,
-            "column": 32,
+            "file": "packages/ui-components/src/components/Versions/HistoryList.tsx",
+            "line": 34,
+            "column": 46,
             "message": "Function component is not a function declaration"
           },
           {
@@ -1291,7 +1297,7 @@
         ]
       },
       "arrow-function": {
-        "count": 34,
+        "count": 40,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
@@ -1306,25 +1312,19 @@
             "message": "Function component is not an arrow function"
           },
           {
-            "file": "packages/ui-components/src/components/Icons/DevsIcons/ES6Module.tsx",
+            "file": "packages/ui-components/src/components/Icons/DevsIcons/NodeJS.tsx",
             "line": 5,
             "column": 8,
             "message": "Function component is not an arrow function"
           },
           {
-            "file": "packages/ui-components/src/components/Icons/Earth.tsx",
+            "file": "packages/ui-components/src/components/Icons/Law.tsx",
             "line": 5,
-            "column": 15,
+            "column": 13,
             "message": "Function component is not an arrow function"
           },
           {
-            "file": "packages/ui-components/src/components/Icons/Managers/Bun.tsx",
-            "line": 5,
-            "column": 8,
-            "message": "Function component is not an arrow function"
-          },
-          {
-            "file": "packages/ui-components/src/components/Icons/Managers/Yarn.tsx",
+            "file": "packages/ui-components/src/components/Icons/Managers/Pnpm.tsx",
             "line": 5,
             "column": 8,
             "message": "Function component is not an arrow function"
@@ -1336,8 +1336,14 @@
             "message": "Function component is not an arrow function"
           },
           {
-            "file": "packages/ui-components/src/providers/VersionProvider/VersionProvider.test.tsx",
-            "line": 26,
+            "file": "packages/ui-components/src/features/cached-packages/PackageOrigin.tsx",
+            "line": 18,
+            "column": 1,
+            "message": "Function component is not an arrow function"
+          },
+          {
+            "file": "packages/ui-components/src/providers/ManifestsProvider/ManifestsProvider.test.tsx",
+            "line": 20,
             "column": 1,
             "message": "Function component is not an arrow function"
           },
@@ -1358,7 +1364,7 @@
     },
     "react-jsx-boolean-value": {
       "never": {
-        "count": 85,
+        "count": 83,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
@@ -1373,44 +1379,44 @@
             "message": "Value must be omitted for boolean attribute `withText`"
           },
           {
-            "file": "packages/ui-components/src/components/Loading/PackageListSkeleton.tsx",
-            "line": 13,
-            "column": 7,
-            "message": "Value must be omitted for boolean attribute `aria-busy`"
+            "file": "packages/ui-components/src/components/Help/Help.tsx",
+            "line": 255,
+            "column": 50,
+            "message": "Value must be omitted for boolean attribute `withWaitStep`"
           },
           {
-            "file": "packages/ui-components/src/components/LoginForm/UsernameField.tsx",
-            "line": 28,
+            "file": "packages/ui-components/src/components/LoginForm/PasswordField.tsx",
+            "line": 39,
             "column": 7,
-            "message": "Value must be omitted for boolean attribute `fullWidth`"
+            "message": "Value must be omitted for boolean attribute `required`"
           },
           {
             "file": "packages/ui-components/src/components/Provenance/Provenance.test.tsx",
-            "line": 123,
+            "line": 178,
             "column": 9,
             "message": "Value must be omitted for boolean attribute `showDetails`"
           },
           {
-            "file": "packages/ui-components/src/components/Repository/Repository.tsx",
-            "line": 58,
-            "column": 7,
-            "message": "Value must be omitted for boolean attribute `dense`"
+            "file": "packages/ui-components/src/components/RegistryInfoDialog/RegistryInfoDialog.test.tsx",
+            "line": 27,
+            "column": 46,
+            "message": "Value must be omitted for boolean attribute `open`"
           },
           {
             "file": "packages/ui-components/src/components/SideBarTitle/SideBarTitle.stories.tsx",
-            "line": 74,
+            "line": 73,
             "column": 7,
-            "message": "Value must be omitted for boolean attribute `isLatest`"
+            "message": "Value must be omitted for boolean attribute `hasTypes`"
           },
           {
-            "file": "packages/ui-components/src/sections/Header/LanguageSwitch.tsx",
-            "line": 46,
-            "column": 21,
-            "message": "Value must be omitted for boolean attribute `noWrap`"
+            "file": "packages/ui-components/src/sections/Header/HeaderSettingsDialog.test.tsx",
+            "line": 30,
+            "column": 38,
+            "message": "Value must be omitted for boolean attribute `isOpen`"
           },
           {
             "file": "packages/ui-components/src/sections/Security/ChangePassword.tsx",
-            "line": 175,
+            "line": 165,
             "column": 13,
             "message": "Value must be omitted for boolean attribute `required`"
           },
@@ -1423,13 +1429,25 @@
         ]
       },
       "always": {
-        "count": 2,
+        "count": 4,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
             "line": 1,
             "column": 19,
             "message": "Unexpected token"
+          },
+          {
+            "file": "packages/ui-components/src/components/ActionBar/ActionBar.load-error.test.tsx",
+            "line": 28,
+            "column": 82,
+            "message": "Value must be set for boolean attribute `showRaw`"
+          },
+          {
+            "file": "packages/ui-components/src/components/ActionBar/ActionBar.tsx",
+            "line": 73,
+            "column": 22,
+            "message": "Value must be set for boolean attribute `isOpen`"
           },
           {
             "file": "packages/ui-components/src/components/Logo/Logo.test.tsx",
@@ -1453,7 +1471,7 @@
         ]
       },
       "element": {
-        "count": 41,
+        "count": 45,
         "samples": [
           {
             "file": "packages/config/test/partials/config/js/invalid.js",
@@ -1462,57 +1480,57 @@
             "message": "Unexpected token"
           },
           {
-            "file": "packages/plugins/ui-theme/src/components/Contributors/Contributors.tsx",
-            "line": 12,
+            "file": "packages/plugins/ui-theme/src/components/Support/Support.tsx",
+            "line": 45,
             "column": 5,
             "message": "Prefer React.Fragment over fragment shorthand"
           },
           {
-            "file": "packages/ui-components/src/components/Dependencies/DependencyBlock.test.tsx",
-            "line": 35,
+            "file": "packages/ui-components/src/components/Developers/Developers.tsx",
+            "line": 62,
+            "column": 5,
+            "message": "Prefer React.Fragment over fragment shorthand"
+          },
+          {
+            "file": "packages/ui-components/src/components/Icons/Icons.test.tsx",
+            "line": 41,
             "column": 7,
             "message": "Prefer React.Fragment over fragment shorthand"
           },
           {
-            "file": "packages/ui-components/src/components/Help/Help.tsx",
-            "line": 153,
-            "column": 9,
-            "message": "Prefer React.Fragment over fragment shorthand"
-          },
-          {
             "file": "packages/ui-components/src/components/Provenance/Provenance.tsx",
-            "line": 83,
-            "column": 5,
+            "line": 241,
+            "column": 15,
             "message": "Prefer React.Fragment over fragment shorthand"
           },
           {
             "file": "packages/ui-components/src/components/SideBarTitle/SideBarTitle.tsx",
-            "line": 59,
+            "line": 62,
             "column": 11,
             "message": "Prefer React.Fragment over fragment shorthand"
           },
           {
             "file": "packages/ui-components/src/components/Versions/Versions.tsx",
-            "line": 71,
-            "column": 11,
+            "line": 74,
+            "column": 13,
             "message": "Prefer React.Fragment over fragment shorthand"
           },
           {
-            "file": "packages/ui-components/src/sections/Header/Header.tsx",
-            "line": 81,
+            "file": "packages/ui-components/src/sections/Footer/Footer.tsx",
+            "line": 68,
+            "column": 15,
+            "message": "Prefer React.Fragment over fragment shorthand"
+          },
+          {
+            "file": "packages/ui-components/src/sections/Header/HeaderRight.tsx",
+            "line": 121,
+            "column": 9,
+            "message": "Prefer React.Fragment over fragment shorthand"
+          },
+          {
+            "file": "packages/ui-components/src/sections/Stage/StageActions.tsx",
+            "line": 67,
             "column": 5,
-            "message": "Prefer React.Fragment over fragment shorthand"
-          },
-          {
-            "file": "packages/ui-components/src/sections/Home/Home.test.tsx",
-            "line": 84,
-            "column": 11,
-            "message": "Prefer React.Fragment over fragment shorthand"
-          },
-          {
-            "file": "packages/ui-components/vitest/react-markdown.tsx",
-            "line": 6,
-            "column": 61,
             "message": "Prefer React.Fragment over fragment shorthand"
           }
         ]
@@ -1531,7 +1549,7 @@
         ]
       },
       "never": {
-        "count": 34092,
+        "count": 36996,
         "samples": [
           {
             "file": "cypress.config.ts",
@@ -1541,50 +1559,50 @@
           },
           {
             "file": "packages/api/test/integration/search.spec.ts",
-            "line": 252,
-            "column": 54,
+            "line": 243,
+            "column": 53,
             "message": "Extra semicolon."
           },
           {
-            "file": "packages/config/test/config.path.spec.ts",
-            "line": 27,
-            "column": 23,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/middleware/src/middlewares/error.ts",
-            "line": 27,
-            "column": 44,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/plugins/local-storage/tests/upload-failure.test.ts",
-            "line": 186,
-            "column": 36,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/server/express/test/server.spec.ts",
-            "line": 160,
-            "column": 45,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/store/test/uplink-304-cache.spec.ts",
-            "line": 191,
-            "column": 25,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/ui-components/src/components/Package/Package.test.tsx",
-            "line": 17,
-            "column": 32,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "packages/ui-components/src/sections/Security/Login.test.tsx",
-            "line": 201,
+            "file": "packages/config/test/config.spec.ts",
+            "line": 149,
             "column": 7,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "packages/middleware/src/middlewares/web/utils/ui-options.ts",
+            "line": 40,
+            "column": 82,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "packages/plugins/memory/test/memory-handler.spec.ts",
+            "line": 126,
+            "column": 26,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "packages/store/src/storage.ts",
+            "line": 371,
+            "column": 6,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "packages/store/test/upload-tarball.integration.spec.ts",
+            "line": 22,
+            "column": 48,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "packages/ui-components/src/components/RawViewer/RawViewer.test.tsx",
+            "line": 62,
+            "column": 58,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "packages/ui-components/src/sections/Stage/Stage.test.tsx",
+            "line": 31,
+            "column": 4,
             "message": "Extra semicolon."
           },
           {

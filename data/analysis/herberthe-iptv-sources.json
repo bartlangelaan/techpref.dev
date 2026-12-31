@@ -1,16 +1,22 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "437c95c762faa6d35f8e5fa58f1d1c677dd9c6c6",
-  "analyzedCommitDate": "2025-02-17T15:08:52.000Z",
+  "analyzedCommit": "35d17a579ca83cd1a2c4614bd35de1101afac941",
+  "analyzedCommitDate": "2026-12-30T05:47:51.000Z",
   "checks": {
     "array-type": {
       "array": {
-        "count": 4,
+        "count": 5,
         "samples": [
           {
             "file": "src/channels.ts",
             "line": 35,
             "column": 18,
+            "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
+          },
+          {
+            "file": "src/channels.ts",
+            "line": 37,
+            "column": 16,
             "message": "Array type using 'Array<T>' is forbidden. Use 'T[]' instead."
           },
           {
@@ -34,7 +40,7 @@
         ]
       },
       "generic": {
-        "count": 28,
+        "count": 31,
         "samples": [
           {
             "file": "src/channels.ts",
@@ -49,40 +55,40 @@
             "message": "Array type using 'TEPGSource[]' is forbidden. Use 'Array<TEPGSource>' instead."
           },
           {
-            "file": "src/readme.ts",
-            "line": 15,
-            "column": 33,
-            "message": "Array type using 'TEPGSource[]' is forbidden. Use 'Array<TEPGSource>' instead."
-          },
-          {
-            "file": "src/sources/iptv_org.ts",
-            "line": 15,
-            "column": 18,
+            "file": "src/index.ts",
+            "line": 26,
+            "column": 83,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "src/task/custom/define.ts",
-            "line": 15,
-            "column": 14,
-            "message": "Array type using 'ICustomRuleReplacerItem[]' is forbidden. Use 'Array<ICustomRuleReplacerItem>' instead."
+            "file": "src/readme.ts",
+            "line": 29,
+            "column": 19,
+            "message": "Array type using 'Array<string>[]' is forbidden. Use 'Array<Array<string>>' instead."
+          },
+          {
+            "file": "src/sources/utils.ts",
+            "line": 17,
+            "column": 24,
+            "message": "Array type using 'ISource[]' is forbidden. Use 'Array<ISource>' instead."
           },
           {
             "file": "src/task/custom/define.ts",
-            "line": 22,
+            "line": 21,
             "column": 15,
             "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
-            "file": "src/task/custom/handler.ts",
-            "line": 36,
-            "column": 17,
-            "message": "Array type using 'ICustomRuleReplacerItem[]' is forbidden. Use 'Array<ICustomRuleReplacerItem>' instead."
+            "file": "src/task/custom/define.ts",
+            "line": 28,
+            "column": 12,
+            "message": "Array type using 'ICustomRule[]' is forbidden. Use 'Array<ICustomRule>' instead."
           },
           {
             "file": "src/tvbox/utils.ts",
-            "line": 13,
-            "column": 15,
-            "message": "Array type using 'ITvBoxLiveChannel[]' is forbidden. Use 'Array<ITvBoxLiveChannel>' instead."
+            "line": 8,
+            "column": 11,
+            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
           },
           {
             "file": "src/tvbox/utils.ts",
@@ -134,8 +140,21 @@
     },
     "consistent-type-definitions": {
       "interface": {
-        "count": 0,
-        "samples": []
+        "count": 2,
+        "samples": [
+          {
+            "file": "src/index.ts",
+            "line": 26,
+            "column": 1,
+            "message": "Use `interface` instead of `type`."
+          },
+          {
+            "file": "src/index.ts",
+            "line": 27,
+            "column": 1,
+            "message": "Use `interface` instead of `type`."
+          }
+        ]
       },
       "type": {
         "count": 23,
@@ -205,34 +224,10 @@
     },
     "consistent-type-imports": {
       "type-imports": {
-        "count": 8,
+        "count": 4,
         "samples": [
           {
-            "file": "src/rollback.ts",
-            "line": 3,
-            "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
-          },
-          {
-            "file": "src/rollback.ts",
-            "line": 5,
-            "column": 1,
-            "message": "All imports in the declaration are only used as types. Use `import type`."
-          },
-          {
-            "file": "src/sources/cymz6_lives.ts",
-            "line": 2,
-            "column": 1,
-            "message": "Imports ISource are only used as type."
-          },
-          {
             "file": "src/sources/fanmingming_live.ts",
-            "line": 2,
-            "column": 1,
-            "message": "Imports ISource are only used as type."
-          },
-          {
-            "file": "src/sources/joevess_iptv.ts",
             "line": 2,
             "column": 1,
             "message": "Imports ISource are only used as type."
@@ -258,7 +253,7 @@
         ]
       },
       "no-type-imports": {
-        "count": 16,
+        "count": 22,
         "samples": [
           {
             "file": "src/epgs/index.ts",
@@ -267,14 +262,20 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "src/file.ts",
-            "line": 7,
-            "column": 1,
+            "file": "src/fetch.ts",
+            "line": 1,
+            "column": 22,
             "message": "Use an `import` instead of an `import type`."
           },
           {
             "file": "src/file.ts",
             "line": 8,
+            "column": 1,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "src/index.ts",
+            "line": 19,
             "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
@@ -291,21 +292,15 @@
             "message": "Use an `import` instead of an `import type`."
           },
           {
-            "file": "src/sources/fanmingming_live.ts",
-            "line": 2,
-            "column": 31,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "src/sources/joevess_iptv.ts",
-            "line": 2,
-            "column": 31,
-            "message": "Use an `import` instead of an `import type`."
-          },
-          {
-            "file": "src/sources/yang_m3u.ts",
+            "file": "src/sources/freetv.ts",
             "line": 2,
             "column": 22,
+            "message": "Use an `import` instead of an `import type`."
+          },
+          {
+            "file": "src/sources/iptv_org.ts",
+            "line": 3,
+            "column": 1,
             "message": "Use an `import` instead of an `import type`."
           },
           {
@@ -325,11 +320,18 @@
     },
     "func-style": {
       "expression": {
-        "count": 0,
-        "samples": []
+        "count": 1,
+        "samples": [
+          {
+            "file": "tests/update.test.mjs",
+            "line": 16,
+            "column": 1,
+            "message": "Expected a function expression."
+          }
+        ]
       },
       "declaration": {
-        "count": 52,
+        "count": 63,
         "samples": [
           {
             "file": "scripts/release.js",
@@ -338,38 +340,38 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/file.ts",
-            "line": 20,
+            "file": "src/fetch.ts",
+            "line": 30,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
             "file": "src/file.ts",
-            "line": 104,
+            "line": 102,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/readme.ts",
-            "line": 17,
+            "file": "src/matrix.ts",
+            "line": 10,
+            "column": 7,
+            "message": "Expected a function declaration."
+          },
+          {
+            "file": "src/rollback.ts",
+            "line": 11,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/sources/epg_pw.ts",
+            "file": "src/sources/iptv_org.ts",
             "line": 5,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/sources/utils.ts",
-            "line": 21,
-            "column": 14,
-            "message": "Expected a function declaration."
-          },
-          {
             "file": "src/task/custom/handler.ts",
-            "line": 34,
+            "line": 27,
             "column": 7,
             "message": "Expected a function declaration."
           },
@@ -380,15 +382,15 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/utils/handlers.ts",
-            "line": 63,
+            "file": "src/utils/id.ts",
+            "line": 3,
             "column": 14,
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/utils/trim.ts",
-            "line": 1,
-            "column": 14,
+            "file": "tests/update.test.mjs",
+            "line": 42,
+            "column": 11,
             "message": "Expected a function declaration."
           }
         ]
@@ -471,14 +473,8 @@
         "samples": []
       },
       "4-space": {
-        "count": 2,
+        "count": 1,
         "samples": [
-          {
-            "file": "src/sources/cymz6_lives.ts",
-            "line": 5,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
           {
             "file": "src/sources/fanmingming_live.ts",
             "line": 5,
@@ -488,7 +484,7 @@
         ]
       },
       "tab": {
-        "count": 34,
+        "count": 36,
         "samples": [
           {
             "file": "scripts/release.js",
@@ -497,8 +493,8 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/file.ts",
-            "line": 11,
+            "file": "src/fetch.ts",
+            "line": 8,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -509,38 +505,38 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/sources/epg_pw.ts",
-            "line": 6,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "src/sources/joevess_iptv.ts",
+            "file": "src/sources/fanmingming_live.ts",
             "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/sources/yang_m3u.ts",
+            "file": "src/sources/qwerttvv_bj_iptv.ts",
             "line": 5,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/task/env/define.ts",
+            "file": "src/sources/yuechan_live.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "src/task/env/handler.ts",
+            "line": 9,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "src/utils/from.ts",
             "line": 2,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/utils/const.ts",
+            "file": "src/utils/m3u2txt.ts",
             "line": 2,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "src/utils/id.ts",
-            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -555,30 +551,42 @@
     },
     "quotes": {
       "double": {
-        "count": 3,
+        "count": 5,
         "samples": [
           {
             "file": "src/index.ts",
-            "line": 153,
-            "column": 21,
+            "line": 112,
+            "column": 17,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/index.ts",
-            "line": 163,
-            "column": 21,
+            "line": 119,
+            "column": 17,
             "message": "Strings must use doublequote."
           },
           {
             "file": "src/utils/handlers.ts",
             "line": 60,
-            "column": 32,
+            "column": 30,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "tests/mock-fetch.mjs",
+            "line": 7,
+            "column": 13,
+            "message": "Strings must use doublequote."
+          },
+          {
+            "file": "tests/mock-fetch.mjs",
+            "line": 8,
+            "column": 13,
             "message": "Strings must use doublequote."
           }
         ]
       },
       "single": {
-        "count": 1467,
+        "count": 1575,
         "samples": [
           {
             "file": "scripts/release.js",
@@ -587,51 +595,51 @@
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/serve.ts",
-            "line": 7,
+            "file": "src/rollback.ts",
+            "line": 5,
+            "column": 33,
+            "message": "Strings must use singlequote."
+          },
+          {
+            "file": "src/task/custom/handler.ts",
+            "line": 53,
             "column": 24,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/task/const.ts",
-            "line": 9,
-            "column": 54,
-            "message": "Strings must use singlequote."
-          },
-          {
             "file": "src/utils/const.ts",
-            "line": 127,
+            "line": 154,
             "column": 5,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/utils/const.ts",
-            "line": 290,
+            "line": 329,
             "column": 5,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/utils/const.ts",
-            "line": 452,
+            "line": 503,
             "column": 5,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/utils/const.ts",
-            "line": 615,
+            "line": 678,
             "column": 5,
             "message": "Strings must use singlequote."
           },
           {
             "file": "src/utils/const.ts",
-            "line": 778,
+            "line": 853,
             "column": 5,
             "message": "Strings must use singlequote."
           },
           {
-            "file": "src/utils/const.ts",
-            "line": 941,
-            "column": 5,
+            "file": "src/utils/from.ts",
+            "line": 43,
+            "column": 23,
             "message": "Strings must use singlequote."
           },
           {
@@ -693,7 +701,7 @@
     },
     "semi": {
       "always": {
-        "count": 593,
+        "count": 700,
         "samples": [
           {
             "file": "scripts/release.js",
@@ -703,50 +711,50 @@
           },
           {
             "file": "src/file.ts",
-            "line": 35,
-            "column": 20,
+            "line": 8,
+            "column": 47,
             "message": "Missing semicolon."
           },
           {
             "file": "src/index.ts",
-            "line": 84,
-            "column": 41,
+            "line": 59,
+            "column": 76,
             "message": "Missing semicolon."
           },
           {
             "file": "src/readme.ts",
-            "line": 14,
-            "column": 45,
+            "line": 27,
+            "column": 52,
             "message": "Missing semicolon."
           },
           {
             "file": "src/serve.ts",
-            "line": 16,
-            "column": 30,
+            "line": 95,
+            "column": 50,
             "message": "Missing semicolon."
           },
           {
-            "file": "src/sources/fanmingming_live.ts",
-            "line": 17,
-            "column": 58,
-            "message": "Missing semicolon."
-          },
-          {
-            "file": "src/sources/yang_m3u.ts",
+            "file": "src/sources/utils.ts",
             "line": 1,
-            "column": 74,
+            "column": 23,
             "message": "Missing semicolon."
           },
           {
             "file": "src/task/custom/handler.ts",
-            "line": 129,
-            "column": 39,
+            "line": 118,
+            "column": 45,
             "message": "Missing semicolon."
           },
           {
             "file": "src/utils/from.ts",
-            "line": 68,
-            "column": 2,
+            "line": 67,
+            "column": 16,
+            "message": "Missing semicolon."
+          },
+          {
+            "file": "tests/mock-fetch.mjs",
+            "line": 19,
+            "column": 63,
             "message": "Missing semicolon."
           },
           {

@@ -1,7 +1,7 @@
 {
   "analyzedVersion": "96d58f23c7cc",
-  "analyzedCommit": "05e20b6698228090ed3d86039db75a81eca2a673",
-  "analyzedCommitDate": "2026-11-20T23:18:43.000Z",
+  "analyzedCommit": "5b9d295bb4eea324d040c11ae74a07b18bf734d7",
+  "analyzedCommitDate": "2027-01-01T13:21:52.000Z",
   "checks": {
     "array-type": {
       "array": {
@@ -22,7 +22,7 @@
         ]
       },
       "generic": {
-        "count": 374,
+        "count": 402,
         "samples": [
           {
             "file": "benchmarks/compile-time/shared.ts",
@@ -31,50 +31,50 @@
             "message": "Array type using 'Comment[]' is forbidden. Use 'Array<Comment>' instead."
           },
           {
-            "file": "src/types/DistributeUnions.ts",
-            "line": 191,
+            "file": "src/types/ExtractPreciseValue.ts",
+            "line": 120,
+            "column": 13,
+            "message": "Array type using 'aItem[]' is forbidden. Use 'Array<aItem>' instead."
+          },
+          {
+            "file": "tests/deep-exclude.test.ts",
+            "line": 252,
+            "column": 31,
+            "message": "Array type using 'number[]' is forbidden. Use 'Array<number>' instead."
+          },
+          {
+            "file": "tests/extract-precise-value.test.ts",
+            "line": 222,
+            "column": 7,
+            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
+          },
+          {
+            "file": "tests/generics.test.ts",
+            "line": 43,
             "column": 44,
-            "message": "Array type using 'readonly any[]' is forbidden. Use 'ReadonlyArray<any>' instead."
+            "message": "Array type using 'a[]' is forbidden. Use 'Array<a>' instead."
           },
           {
-            "file": "src/types/helpers.ts",
-            "line": 229,
-            "column": 44,
-            "message": "Array type using 'readonly any[]' is forbidden. Use 'ReadonlyArray<any>' instead."
-          },
-          {
-            "file": "tests/exhaustive-match.test.ts",
-            "line": 917,
-            "column": 22,
-            "message": "Array type using 'readonly B[]' is forbidden. Use 'ReadonlyArray<B>' instead."
-          },
-          {
-            "file": "tests/find-selected.test.ts",
-            "line": 312,
-            "column": 32,
-            "message": "Array type using 'readonly any[]' is forbidden. Use 'ReadonlyArray<any>' instead."
-          },
-          {
-            "file": "tests/lists.test.ts",
-            "line": 63,
-            "column": 42,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+            "file": "tests/multiple-patterns.test.ts",
+            "line": 230,
+            "column": 47,
+            "message": "Array type using 'number[]' is forbidden. Use 'Array<number>' instead."
           },
           {
             "file": "tests/select.test.ts",
-            "line": 186,
-            "column": 51,
-            "message": "Array type using 'string[][]' is forbidden. Use 'Array<string[]>' instead."
+            "line": 56,
+            "column": 44,
+            "message": "Array type using 'T[]' is forbidden. Use 'Array<T>' instead."
           },
           {
-            "file": "tests/types-catalog/definition.ts",
-            "line": 230,
-            "column": 13,
-            "message": "Array type using 'string[]' is forbidden. Use 'Array<string>' instead."
+            "file": "tests/type-is-matching.test.ts",
+            "line": 349,
+            "column": 37,
+            "message": "Array type using 'number[]' is forbidden. Use 'Array<number>' instead."
           },
           {
             "file": "tests/variadic-tuples.test.ts",
-            "line": 88,
+            "line": 34,
             "column": 24,
             "message": "Array type using 'unknown[]' is forbidden. Use 'Array<unknown>' instead."
           },
@@ -93,8 +93,27 @@
         "samples": []
       },
       "type-annotation": {
-        "count": 0,
-        "samples": []
+        "count": 3,
+        "samples": [
+          {
+            "file": "tests/maps.test.ts",
+            "line": 19,
+            "column": 26,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "tests/maps.test.ts",
+            "line": 41,
+            "column": 26,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          },
+          {
+            "file": "tests/sets.test.ts",
+            "line": 16,
+            "column": 26,
+            "message": "The generic type arguments should be specified as part of the type annotation."
+          }
+        ]
       }
     },
     "consistent-indexed-object-style": {
@@ -134,7 +153,7 @@
         ]
       },
       "index-signature": {
-        "count": 61,
+        "count": 73,
         "samples": [
           {
             "file": "benchmarks/compile-time/shared.ts",
@@ -144,20 +163,20 @@
           },
           {
             "file": "src/patterns.ts",
-            "line": 380,
-            "column": 27,
+            "line": 390,
+            "column": 29,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "src/types/FindSelected.ts",
-            "line": 11,
-            "column": 25,
+            "line": 120,
+            "column": 9,
             "message": "An index signature is preferred over a record."
           },
           {
-            "file": "tests/record.test.ts",
-            "line": 32,
-            "column": 26,
+            "file": "tests/match-pattern-fast-paths.test.ts",
+            "line": 266,
+            "column": 21,
             "message": "An index signature is preferred over a record."
           },
           {
@@ -168,25 +187,25 @@
           },
           {
             "file": "tests/record.test.ts",
-            "line": 287,
-            "column": 33,
-            "message": "An index signature is preferred over a record."
-          },
-          {
-            "file": "tests/record.test.ts",
-            "line": 416,
-            "column": 33,
-            "message": "An index signature is preferred over a record."
-          },
-          {
-            "file": "tests/record.test.ts",
-            "line": 468,
+            "line": 313,
             "column": 47,
             "message": "An index signature is preferred over a record."
           },
           {
             "file": "tests/record.test.ts",
-            "line": 530,
+            "line": 500,
+            "column": 21,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "tests/record.test.ts",
+            "line": 595,
+            "column": 33,
+            "message": "An index signature is preferred over a record."
+          },
+          {
+            "file": "tests/record.test.ts",
+            "line": 668,
             "column": 34,
             "message": "An index signature is preferred over a record."
           },
@@ -201,7 +220,7 @@
     },
     "consistent-type-definitions": {
       "interface": {
-        "count": 93,
+        "count": 94,
         "samples": [
           {
             "file": "benchmarks/compile-time/shared.ts",
@@ -217,19 +236,19 @@
           },
           {
             "file": "tests/find-selected.test.ts",
-            "line": 444,
+            "line": 479,
             "column": 9,
             "message": "Use `interface` instead of `type`."
           },
           {
             "file": "tests/intersection-and-union.test.ts",
-            "line": 469,
+            "line": 510,
             "column": 7,
             "message": "Use `interface` instead of `type`."
           },
           {
             "file": "tests/invert-pattern.test.ts",
-            "line": 395,
+            "line": 399,
             "column": 5,
             "message": "Use `interface` instead of `type`."
           },
@@ -247,7 +266,7 @@
           },
           {
             "file": "tests/types-catalog/definition.ts",
-            "line": 310,
+            "line": 295,
             "column": 1,
             "message": "Use `interface` instead of `type`."
           },
@@ -465,7 +484,7 @@
     },
     "func-style": {
       "expression": {
-        "count": 35,
+        "count": 38,
         "samples": [
           {
             "file": "benchmarks/compile-time/discriminated-union-exhaustive.ts",
@@ -474,50 +493,50 @@
             "message": "Expected a function expression."
           },
           {
-            "file": "examples/gif-fetcher/src/searchGif.ts",
-            "line": 6,
-            "column": 8,
-            "message": "Expected a function expression."
-          },
-          {
-            "file": "scripts/completions/run.mjs",
-            "line": 83,
+            "file": "benchmarks/node-read-count.mjs",
+            "line": 7,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "scripts/completions/run.mjs",
-            "line": 169,
+            "line": 35,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/patterns.ts",
-            "line": 136,
+            "file": "scripts/completions/run.mjs",
+            "line": 88,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
-            "file": "src/patterns.ts",
-            "line": 575,
+            "file": "src/match.ts",
+            "line": 32,
             "column": 8,
             "message": "Expected a function expression."
           },
           {
             "file": "src/patterns.ts",
-            "line": 747,
+            "line": 580,
+            "column": 8,
+            "message": "Expected a function expression."
+          },
+          {
+            "file": "src/patterns.ts",
+            "line": 824,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "src/patterns.ts",
-            "line": 759,
+            "line": 840,
             "column": 1,
             "message": "Expected a function expression."
           },
           {
             "file": "src/patterns.ts",
-            "line": 1256,
+            "line": 1337,
             "column": 8,
             "message": "Expected a function expression."
           },
@@ -530,7 +549,7 @@
         ]
       },
       "declaration": {
-        "count": 271,
+        "count": 293,
         "samples": [
           {
             "file": "benchmarks/always-last-digit.ts",
@@ -539,51 +558,51 @@
             "message": "Expected a function declaration."
           },
           {
-            "file": "src/internals/helpers.ts",
-            "line": 120,
-            "column": 14,
+            "file": "examples/one-file-demo/one-file-demo.ts",
+            "line": 91,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "src/patterns.ts",
-            "line": 1040,
+            "line": 967,
             "column": 7,
             "message": "Expected a function declaration."
           },
           {
             "file": "tests/chainable.test.ts",
-            "line": 218,
+            "line": 63,
             "column": 13,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/instance-of.test.ts",
-            "line": 13,
+            "file": "tests/extract-precise-value.test.ts",
+            "line": 531,
             "column": 11,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/not.test.ts",
-            "line": 7,
-            "column": 11,
+            "file": "tests/match-pattern-fast-paths.test.ts",
+            "line": 16,
+            "column": 7,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/output-type.test.ts",
-            "line": 8,
+            "file": "tests/objects.test.ts",
+            "line": 76,
             "column": 13,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/return-type.test.ts",
-            "line": 20,
+            "file": "tests/record.test.ts",
+            "line": 213,
             "column": 11,
             "message": "Expected a function declaration."
           },
           {
-            "file": "tests/types.test.ts",
-            "line": 295,
-            "column": 11,
+            "file": "tests/types-catalog/utils.ts",
+            "line": 4,
+            "column": 14,
             "message": "Expected a function declaration."
           },
           {
@@ -673,7 +692,7 @@
         "samples": []
       },
       "4-space": {
-        "count": 86,
+        "count": 90,
         "samples": [
           {
             "file": "benchmarks/always-last-digit.ts",
@@ -682,50 +701,50 @@
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "examples/gif-fetcher/src/searchGif.ts",
+            "file": "benchmarks/random-digit.ts",
             "line": 7,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "src/types/BuildMany.ts",
-            "line": 5,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "src/types/Pattern.ts",
-            "line": 7,
-            "column": 1,
-            "message": "Expected 4-space indentation, but file uses 2-space indentation."
-          },
-          {
-            "file": "tests/extract-precise-value.test.ts",
+            "file": "src/match.ts",
             "line": 8,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "tests/is-matching.test.ts",
-            "line": 5,
+            "file": "src/types/Match.ts",
+            "line": 20,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "tests/objects.test.ts",
-            "line": 5,
+            "file": "tests/exhaustive-match.test.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "tests/real-world.test.ts",
+            "file": "tests/invert-pattern.test.ts",
+            "line": 3,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "tests/not.test.ts",
             "line": 6,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
           {
-            "file": "tests/type-error.test.ts",
-            "line": 8,
+            "file": "tests/readonly.test.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected 4-space indentation, but file uses 2-space indentation."
+          },
+          {
+            "file": "tests/type-error-messages.test.ts",
+            "line": 14,
             "column": 1,
             "message": "Expected 4-space indentation, but file uses 2-space indentation."
           },
@@ -738,7 +757,7 @@
         ]
       },
       "tab": {
-        "count": 86,
+        "count": 90,
         "samples": [
           {
             "file": "benchmarks/always-last-digit.ts",
@@ -747,50 +766,50 @@
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "examples/gif-fetcher/src/searchGif.ts",
+            "file": "benchmarks/random-digit.ts",
             "line": 7,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "src/types/BuildMany.ts",
-            "line": 5,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "src/types/Pattern.ts",
-            "line": 7,
-            "column": 1,
-            "message": "Expected tabs for indentation, but found spaces."
-          },
-          {
-            "file": "tests/extract-precise-value.test.ts",
+            "file": "src/match.ts",
             "line": 8,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "tests/is-matching.test.ts",
-            "line": 5,
+            "file": "src/types/Match.ts",
+            "line": 20,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "tests/objects.test.ts",
-            "line": 5,
+            "file": "tests/exhaustive-match.test.ts",
+            "line": 4,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "tests/real-world.test.ts",
+            "file": "tests/invert-pattern.test.ts",
+            "line": 3,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "tests/not.test.ts",
             "line": 6,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
           {
-            "file": "tests/type-error.test.ts",
-            "line": 8,
+            "file": "tests/readonly.test.ts",
+            "line": 5,
+            "column": 1,
+            "message": "Expected tabs for indentation, but found spaces."
+          },
+          {
+            "file": "tests/type-error-messages.test.ts",
+            "line": 14,
             "column": 1,
             "message": "Expected tabs for indentation, but found spaces."
           },
@@ -805,7 +824,7 @@
     },
     "quotes": {
       "double": {
-        "count": 6063,
+        "count": 6504,
         "samples": [
           {
             "file": "benchmarks/always-last-digit.ts",
@@ -815,50 +834,50 @@
           },
           {
             "file": "benchmarks/compile-time/shared.ts",
-            "line": 164,
+            "line": 213,
             "column": 5,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/chainable.test.ts",
-            "line": 76,
-            "column": 28,
+            "file": "tests/branded-nominal-types.test.ts",
+            "line": 58,
+            "column": 15,
             "message": "Strings must use doublequote."
           },
           {
             "file": "tests/distribute-unions.test.ts",
-            "line": 904,
+            "line": 957,
             "column": 22,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/extract-precise-value.test.ts",
-            "line": 542,
-            "column": 21,
+            "file": "tests/find-selected.test.ts",
+            "line": 68,
+            "column": 25,
             "message": "Strings must use doublequote."
           },
           {
             "file": "tests/large-exhaustive.test.ts",
-            "line": 181,
-            "column": 31,
+            "line": 243,
+            "column": 11,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/optional.test.ts",
-            "line": 14,
-            "column": 49,
+            "file": "tests/objects.test.ts",
+            "line": 91,
+            "column": 10,
             "message": "Strings must use doublequote."
           },
           {
             "file": "tests/select.test.ts",
-            "line": 232,
-            "column": 16,
+            "line": 22,
+            "column": 42,
             "message": "Strings must use doublequote."
           },
           {
-            "file": "tests/types-catalog/definition.ts",
-            "line": 202,
-            "column": 5,
+            "file": "tests/type-is-matching.test.ts",
+            "line": 322,
+            "column": 39,
             "message": "Strings must use doublequote."
           },
           {
@@ -892,7 +911,7 @@
           },
           {
             "file": "tests/exhaustive-match.test.ts",
-            "line": 970,
+            "line": 1026,
             "column": 8,
             "message": "Strings must use singlequote."
           },
@@ -904,7 +923,7 @@
           },
           {
             "file": "tests/record.test.ts",
-            "line": 481,
+            "line": 619,
             "column": 8,
             "message": "Strings must use singlequote."
           },
@@ -1027,7 +1046,7 @@
         "samples": []
       },
       "never": {
-        "count": 4365,
+        "count": 4999,
         "samples": [
           {
             "file": "benchmarks/always-last-digit.ts",
@@ -1036,51 +1055,51 @@
             "message": "Extra semicolon."
           },
           {
-            "file": "src/patterns.ts",
-            "line": 494,
-            "column": 42,
+            "file": "src/match.ts",
+            "line": 84,
+            "column": 30,
             "message": "Extra semicolon."
           },
           {
-            "file": "tests/deep-exclude.test.ts",
-            "line": 41,
-            "column": 6,
+            "file": "tests/chainable.test.ts",
+            "line": 54,
+            "column": 34,
             "message": "Extra semicolon."
           },
           {
-            "file": "tests/extract-precise-value.test.ts",
-            "line": 217,
-            "column": 6,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "tests/intersection-and-union.test.ts",
-            "line": 721,
-            "column": 12,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "tests/not.test.ts",
-            "line": 65,
-            "column": 59,
-            "message": "Extra semicolon."
-          },
-          {
-            "file": "tests/readonly.test.ts",
-            "line": 57,
+            "file": "tests/exhaustive-match.test.ts",
+            "line": 1126,
             "column": 24,
             "message": "Extra semicolon."
           },
           {
-            "file": "tests/strings.test.ts",
-            "line": 35,
-            "column": 50,
+            "file": "tests/intersection-and-union.test.ts",
+            "line": 747,
+            "column": 73,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "tests/matcher-protocol.test.ts",
+            "line": 122,
+            "column": 20,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "tests/output-type.test.ts",
+            "line": 165,
+            "column": 7,
+            "message": "Extra semicolon."
+          },
+          {
+            "file": "tests/select.test.ts",
+            "line": 407,
+            "column": 24,
             "message": "Extra semicolon."
           },
           {
             "file": "tests/types.test.ts",
-            "line": 381,
-            "column": 6,
+            "line": 171,
+            "column": 20,
             "message": "Extra semicolon."
           },
           {
